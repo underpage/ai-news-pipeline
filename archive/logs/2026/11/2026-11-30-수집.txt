@@ -1,0 +1,2542 @@
+[수집 파이프라인 실행] 2026-11-30 15:21:19
+---
+[수집 오류] https://venturebeat.com/category/ai/feed/ - 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/
+---
+[수집 오류] https://www.theguardian.com/technology/artificialintelligenceai/rss - 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/artificialintelligenceai/rss
+---
+[TITLE] KT, 기업용 AI '믿음 K3.0 프로' 공개...추론·코딩 역량 강화
+[LINK] https://zdnet.co.kr/view/?no=20261130143831
+[PUBLISHED] 2026-11-30 14:55 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+[지디넷코리아]KT가 고난도 추론과 코딩, 업무 자동화 성능을 강화한 기업용 AI 모델 믿음 K3.0 프로를 공개했다. 전체 1200억개 매개변수 가운데 120억개만 추론 과정에 활성화하는 고효율 모델이다.KT는 기업용 AI 모델 믿음 K3.0 프로를 선보인다고 30일 밝혔다.모델은 기존 버전 한국어 처리와 신뢰성 기술을 계승하면서 고난도 추론, 코딩, 도구 활용과 에이전틱 AI 수행 능력을 강화했다. 대규모 데이터 처리와 복잡한 시스템을 연결하는 업무 자동화에 최적화됐다.KT는 고품질 데이터 정제 검증 체계를 비롯해 지도 미세조정(SFT), 자체 학습 기술, 다중 교사 온폴리시 증류(MOPD) 등을 적용해 모델 성능과 학습 효율을 높였다.글로벌 AI 평가 플랫폼의 종합지수(AAII v5)에서는 HLE 다이아몬드, 터미널 벤치 4.0, 오토메이션벤치 AA 등 고난도 추론, 코딩, 업무 자동화 분야에서 엔비디아 동급 모델을 앞서며 한국 최정상 수준의 성능을 기록했다는 설명이다.수학, 
+---
+[TITLE] 보이스루, 크리에이터 채널 운영 대신하는 'AI 매니저' 출시
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217941
+[PUBLISHED] 2026-11-30 14:55 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SUMMARY]
+보이스루(대표 이상헌)는 크리에이터의 채널 운영 업무를 대신 수행하는 AI 매니저 서비스 '포스트림 AI 에이전트'를 출시했다고 30일 밝혔다.포스트림 AI 에이전트는 자체 영상 멀티포스팅 서비스 '포스트림'을 기반으로 개발됐다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트 제공, 다음 콘텐츠 제안 등을 수행한다.영상 분석 결과와 조회수·좋아요·댓글 등 성과 지표를 결합해 반응이 좋았던 주제와 형식을 다음 콘텐츠 제안에 반영하며 의사결정이 필요한 사항은 크리에이터가 승인·수정·거절할 수 있다.서비스 설계 과정
+---
+[TITLE] 태니엄 '에이전트사이트' 공개...엔드포인트 AI 에이전트 실시간 감시·통제
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209846
+[PUBLISHED] 2026-11-30 14:38 KST
+[SOURCE] 데일리시큐
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+태니엄이 기업 내부 단말기에서 작동하는 각종 AI 에이전트와 AI 모델, MCP(모델 컨텍스트 프로토콜) 서버를 실시간으로 파악하고 통제하는 신제품 '태니엄 에이전트사이트(Tanium AgentSight)'를 출시했다.태니엄은 미국 라스베이거스에서 열린 연례 컨퍼런스 '태니엄 컨버지'에서 이 솔루션을 공개했다고 30일 밝혔다.최근 코딩 어시스턴트와 로컬 AI 모델, AI 확장 기능 등이 IT 부서의 공식 승인 없이 직원 업무용 PC에서 구동되는 '섀도 AI' 문제가 확산하고 있다. 이 도구들은 직원의 시스템 접근 권한을 그대로 이어
+---
+[TITLE] 리뷰보다 빠른 AI 코드 작성, 이제 어쩌죠?
+[LINK] https://news.hada.io/topic?id=38109&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 14:31 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발
+[SUMMARY]
+개요 우리는 수년 동안 AI 에이전트가 작성한 모든 라인을 검토하는 방식을 고수해왔다. 다만 에이전트가 사람이 읽는 속도보다 훨씬 빠르게 많은 양을 생성하는 현재에 와서는 다른 접근 방식이 필요하다. 사실 우리는 코드 읽기를 두번이나 멈췄었다. 첫 읽기 멈춤 JVM이 처음 나왔을 때, c/c++ 개발자는 메모리 해제 타이밍을 모른 채 시스템 운영이 잘 되지 않을거라 생각했다. 하지만 지금은 대규모 시스템의 대부분이 JVM 위에서 작동하는 성공을 거뒀다. 이 때, 우리는 제어권을 잃은게 아니라 불투명한 부분을 관찰하는 도구들( …
+---
+[TITLE] 농협은행, 기업뱅킹에 AI 에이전트 도입
+[LINK] https://zdnet.co.kr/view/?no=20261130112628
+[PUBLISHED] 2026-11-30 14:12 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트
+[SUMMARY]
+[지디넷코리아]NH농협은행이 기업뱅킹에 인공지능(AI) 에이전트 서비스를 도입했다.30일 농협은행에 따르면 AI 에이전트에게 자연스럽게 질문하면 주요 금융 정보를 조회하고 결과를 확인할 수 있도록 기업뱅킹을 고도화했다.예를 들어 “지난달 1천만 원 이상 출금한 거래만 보여줘”, “우리 회사가 보유한 계좌 목록과 구성 비중 알려줘”처럼 실무에 필요한 내용을 바로 요청할 수 있다. 이어지는 추가 질문에도 앞선 대화 맥락을 반영해 답변한다고 은행 측은 답변했다.농협은행은 계좌정보 중심 서비스를 시작으로, 연내 금융정보 간 복합 비교·분석 등 보다 정교한 질의응답 기능까지 확대할 계획이다.
+---
+[TITLE] Show GN: Meshive - 에이전트로 GPU를 통한 ComfyUI, Task를 돌리는 GPU 클라우드
+[LINK] https://news.hada.io/topic?id=38107&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 13:46 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 신기술
+[SUMMARY]
+안녕하세요. GPU 클라우드 Meshive 를 만들고 있습니다. 요즘은 다들 개인 에이전트를 쓰고 있어서, GPU 도 바로 편하게 쓸 수 있도록 만들었습니다. ChatGPT 나 Codex, Claude Code 에서 "5090으로 ComfyUI 하나 띄워줘" 하면 띄워주고, 파이썬 스크립트를 주면서 Task 로 돌려달라고 해도 됩니다. 다 쓰면 꺼달라고 하면 되고, 얼마 나갔는지도 물어볼 수 있습니다. 돈이 나가거나 뭔가 지워지는 요청은 먼저 내용을 보여주게 해뒀습니다. ChatGPT 는 Plugins 에서 Meshive 를 찾으시면 되고, Claude Code 는 아래 한 줄이면 붙습니다. …
+---
+[TITLE] 지미션, '코리아 핀테크 위크 2026' 참가… AI 에이전트 'THE AND'로 금융권 협업 기업 지원
+[LINK] https://www.etnews.com/20261130000301
+[PUBLISHED] 2026-11-30 13:33 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트
+[SUMMARY]
+인공지능(AI) 솔루션 전문기업 지미션(대표 한준섭)은 지난 25일부터 27일까지 서울 양재 aT센터에서 열린 '코리아 핀테크 위크 2026'에 참가해 금융권 협업 기업 발굴·관리 AI 에이전트 플랫폼 'THE AND'를 선보였다고 30일 밝혔다. 코리아 핀테크 위크는 금융위원회가 주최하는 국내 최대 규모의 핀테크 박람회다. 올해는 '다음 금융은 이미 시작됐다(Beyond Finance, Into the Future)'를 주제로 140개 기업·
+---
+[TITLE] 국토부, AI로 도시문제 해결할 인재 육성…4개 대학 선정
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217928
+[PUBLISHED] 2026-11-30 13:23 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 신기술, 산업
+[SUMMARY]
+국토교통부가 AI로 도시문제를 해결할 석박사급 전문인재 양성에 나선다.국토부는 'AI·스마트도시 혁신인재 육성사업' 참여대학으로 부산대, 서울시립대, 성균관대, 한국과학기술원(KAIST) 등 4곳을 선정했다고 30일 밝혔다.선정 대학은 오는 2028년까지 3년간 AI·스마트도시 교과목을 개발하고 국내외 인턴십과 산학협력을 연계해 현장형 인재를 육성한다. 부산대는 부산시·부산교통공사 등과 지역현안 해결형 프로젝트를, 서울시립대는 에이전틱AI 도시 플랫폼을 결합한 융복합 교육을 운영한다. 성균관대는 슈퍼컴퓨팅·GPU 인프라 기반 AI
+---
+[TITLE] KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217929
+[PUBLISHED] 2026-11-30 13:19 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+KT(대표 박윤영)가 고난도 추론과 에이전틱 AI 업무 수행 능력을 끌어올린 자체 AI 모델 '믿:음 K 3.0 프로'를 공개한다고 30일 밝혔다. 추론시 엔비디아 GPU 'B200' 한 장으로도 구동할 수 있는 고효율 구조를 앞세워 기업 시장을 공략한다.믿:음 K 3.0 프로는 직전 버전의 한국어 처리 및 AI 신뢰성 기술을 잇고 여기에 코딩과 도구 활용, 여러 시스템을 잇는 복잡한 워크플로 자동화 역량을 집중 강화했다.고품질 데이터 정제·검증 체계와 지도 미세조정(SFT)을 적용했고, 여러 AI 모델의 장점을 한 모델에 모으는
+---
+[TITLE] 법제처, 777만 건 법령정보 AI에 개방…생성형 AI가 직접 검색·활용
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42951
+[PUBLISHED] 2026-11-30 13:05 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+법제처(처장 조원철)가 생성형 인공지능(AI)이 국가법령정보센터의 방대한 법령정보를 직접 검색하고 활용할 수 있도록 데이터 개방 체계를 확대한다.법제처는 30일부터 국가법령정보센터에 데이터 연결 표준 기술인 모델 컨텍스트 프로토콜(Model Context Protocol, MCP)을 적용하고, 법령정보를 마크다운(Markdown, MD) 형식으로 추가 제공한다고 밝혔다.국가법령정보센터는 법령, 행정규칙, 자치법규, 판례·해석례 등 약 777만 건의 법령정보를 제공하며, 하루 평균 약 106만 명이 이용하는 국가 법령정보 플랫폼으로
+---
+[TITLE] 삼성도 뛰어든 휴머노이드 시장…로봇 시대 승자는 누구
+[LINK] https://zdnet.co.kr/view/?no=20261130094349
+[PUBLISHED] 2026-11-30 13:03 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술, 산업
+[SUMMARY]
+[지디넷코리아]안녕하세요 AMEET 기자입니다. 최근 삼성전자가 2027년 CES에서 자체 개발한 휴머노이드 로봇을 전격 공개하겠다고 밝히며 전 세계의 이목을 집중시키고 있습니다. 스마트폰 시장에서 폴더블 기술로 정점을 찍었던 삼성이 이제는 인간의 모습을 닮은 로봇으로 눈을 돌린 것인데요. 이번 발표를 두고 단순히 새로운 가전제품의 등장이 아니라, 대한민국 제조업의 운명을 가를 거대한 변곡점이라는 분석이 나오고 있습니다. 특히 삼성은 폴더블폰을 만들며 쌓아온 초정밀 제조 기술을 로봇의 손 부위에 그대로 이식했다고 전해져 기대를 모으고 있죠. 과연 로봇 시대의 최종 승자는 로봇의 뇌를 만드는 AI 기업일까요, 아니면 정교한 몸체를 대량으로 찍어낼 수 있는 삼성 같은 제조 강자일까요? 이에 대해 로봇공학 하드웨어, 로보틱스 AI, 기업 전략 및 경제 등 각기 다른 전문적 시각을 가진 AI 패널들이 모여 치열한 논쟁을 벌였습니다.먼저 로봇공학 하드웨어 관점을 가진 AI 패널은 로봇 산업의
+---
+[TITLE] Show GN: AI 구독료 계산기 – 겹치는 AI 구독과 한 달에 줄일 수 있는 돈 (가입·저장 없음)
+[LINK] https://news.hada.io/topic?id=38103&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 12:15 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발
+[SUMMARY]
+AI 코딩 에이전트(Claude Code)에게 '겹치는 AI 구독을 찾아 주는 계산기'를 맡겨 10월 25일에 올렸습니다. 9일 뒤 GA를 열어 보니 계산 이벤트가 40번 찍혀 있었는데, 실제로 계산한 사람은 5명이었습니다. 체크박스 하나, 금액 한 칸을 바꿀 때마다 '계산함'이 다시 찍히게 만들어져 있었습니다. 같은 기간 페이지를 연 사람은 13명, 결과 아래 버튼을 누른 사람은 0명이었습니다. 그 계산기를 소개합니다. 무엇을 하나 ChatGPT Plus · Claude Pro · Google AI Pro(Gemini) · Perplexity Pro · Cursor Pro · GitHub Copilot Pro 중 쓰는 …
+---
+[TITLE] 태니엄, AI 가시성 솔루션 '에이전트사이트' 출시…숨은 에이전트 포착
+[LINK] https://zdnet.co.kr/view/?no=20261130115529
+[PUBLISHED] 2026-11-30 11:55 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 보안, 규제
+[SUMMARY]
+[지디넷코리아]태니엄(Tanium)이 17일(현지시간) 기업 기기에서 실행되는 인공지능(AI) 에이전트와 AI 모델을 찾아내는 '에이전트사이트(AgentSight)'를 출시했다고 30일 밝혔다.태니엄은 미국 라스베이거스에서 열린 연례 콘퍼런스 '태니엄 컨버지(Tanium Converge)'에서 에이전트사이트를 공개했다.코딩 어시스턴트, 모델 콘텍스트 프로토콜(MCP) 서버, 로컬 AI 모델, AI 확장 기능은 IT 부서의 도입 여부와 관계없이 이미 엔드포인트에서 실행 중이다. 이들은 직원의 접근 권한을 바탕으로 작동한다. 에이전트사이트는 태니엄이 대규모 IT 환경에서 제공해 온 실시간 가시성 기능으로 이 관리 공백을 메운다.에이전트사이트는 윈도, 맥OS, 리눅스에서 로컬 AI 모델, 코딩 에이전트, MCP 서버, 데스크톱 AI 애플리케이션, AI 스킬을 식별한다. 통합개발환경(IDE)과 브라우저 확장 프로그램도 대상이다. 각 구성 요소는 실행 기기와 설치한 사용자에 연결한다. 온프레
+---
+[TITLE] [AI 리더스] 디즈니 손잡은 美 오픈아트, K-콘텐츠 시장 노린다
+[LINK] https://zdnet.co.kr/view/?no=20261130110510
+[PUBLISHED] 2026-11-30 11:45 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 모델, 보안, 산업, 규제
+[SUMMARY]
+[지디넷코리아]"지금까지는 인공지능(AI) 생성 모델이 충분히 성숙하지 않아 주로 사회관계망서비스(SNS) 콘텐츠 제작자들이 활용했습니다. 내년에는 TV 드라마와 영화 산업에도 본격적으로 적용될 것입니다. 한국은 이 분야를 세계적으로 선도하는 나라입니다."소피아 리 오픈아트(OpenArt) 전략·글로벌화 총괄은 최근 지디넷코리아와의 화상 인터뷰에서 한국을 핵심 전략 시장으로 선정한 배경에 대해 이같이 밝혔다.2022년 구글 출신 엔지니어들이 설립한 오픈아트는 대화형 AI 에이전트와 100개 이상의 생성형 AI 모델을 기반으로 개인·기업의 콘텐츠 제작을 지원한다. 전 세계 월간 활성 이용자(MAU)는 1700만명 이상이며 연간 반복 매출(ARR)은 2억 달러를 넘어섰다.오픈아트는 내년 매출 성장 핵심 동력으로 미국 외 시장 확장을 꼽았다. 한국과 일본을 비롯해 영국, 독일, 브라질, 멕시코가 우선 공략할 시장이다. 회사에 따르면 한국은 별도 현지 마케팅 없이 가파른 이용자 증가세를 보
+---
+[TITLE] 두베, 고가 GPU 없이도 AI 코딩…노타와 모델 경량화 기술 협력
+[LINK] https://zdnet.co.kr/view/?no=20261130113248
+[PUBLISHED] 2026-11-30 11:37 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 보안, 신기술
+[SUMMARY]
+[지디넷코리아]금융 솔루션 기업 두베가 인공지능(AI) 기업 노타AI(이하 노타)와 손잡고, 기업이 그래픽처리장치(GPU) 등 고가 장비를 갖추지 않아도 AI 코딩을 할 수 있는 서비스를 제공한다. 두베는 노타와 모델 경량화 기반 AI 개발용 제품 공동 사업 협력을 위한 업무협약을 체결했다고 30일 밝혔다.이번 협약으로 두베의 AI 개발 플랫폼 ‘알리오스’와 노타 AI 최적화 기술을 결합한다. 이로써 기업은 대규모 GPU 인프라 없이도 AI 기반 소프트웨어 개발 환경 ‘AI 개발용 워크스테이션’을 구축할 수 있다.두베와 노타는 금융·엔터프라이즈 시장을 중심으로 제품 기획부터 개발, 기술검증(PoC), 구축, 운영, 마케팅·영업 등 전 과정에서 협력한다.워크스테이션에는 두베의 AI 코딩 솔루션 ‘알리오스코더(ALIOTH CODER)’와 노타의 거대언어모델(LLM) 경량화 기술이 탑재된다. 알리오스코더는 두베가 약 20년간 쌓은 노하우를 담은 시스템통합(SI) 솔루션이다.제안요청서(RF
+---
+[TITLE] 고베다, IP 전문가 대상 AI 특허 분석 에이전트 출시
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002119
+[PUBLISHED] 2026-11-30 11:24 KST
+[SOURCE] IT조선
+[TOPIC] 에이전트, 개발, 산업
+[SUMMARY]
+고베다가 연구개발자를 대상으로 특허조사와 분석 등을 지원하는 AI IP 인텔리전스 에이전트를 출시했다고 30일 밝혔다.11월 25일 공개된 이 서비스는 기술, 특허, 아이디어와 관련한 질문을 자연어로 입력하면 특허와 연구 논문, 실시간 웹 정보를 분석해 답변이나 보고서를 제공한다.에이전트는 108개국 및 지역의 특허 2억2000만건 이상과 연구 논문 3억5000만편 이상을 검색·분석한다. 사용자는 별도의 IP 전문 지식 없이도 기술 동향과 경쟁사 현황을 파악하고, 아이디어의 신규성을 검토하거나 라이선스 및 인수 가능성이 있는 기업을
+---
+[TITLE] "구글 AI가 달라졌다"…제미나이 성능 도약 비결은
+[LINK] https://zdnet.co.kr/view/?no=20261130083007
+[PUBLISHED] 2026-11-30 11:23 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+[지디넷코리아]구글 인공지능(AI)을 향한 평가가 달라지고 있다. 최근 선보인 제미나이 4 시리즈가 코딩과 추론 등 주요 성능 평가에서 최상위권에 오르며 오픈AI, 앤트로픽과 치열한 선두 경쟁을 벌이고 있다.30일 업계에 따르면 구글이 지난 18일 공개한 '제미나이 4 네온'이 주요 AI 성능 평가에서 높은 점수를 기록했다. 네온은 복잡한 코딩과 추론, AI 에이전트 업무를 겨냥한 모델로 여러 평가에서 상위권에 올랐다.AI 성능 평가기관 아티피셜 애널리시스는 네온 출시 당시 종합 성능 지수에서 61점을 부여했다. 앤트로픽 '클로드 페이블 5.2'(65점), 오픈AI 'GPT-6.2 아스트라'(62점)에 이어 전체 3위에 해당하는 점수다.아티피셜 애널리시스가 코딩 과제 해결 능력을 종합 평가하는 '코딩 에이전트 지수'에서는 58.6점으로 출시 당시 1위를 차지했다. 이 지수는 서로 다른 3개 코딩 평가를 종합한 결과다.업무 수행 능력을 측정하는 평가에서도 성과를 냈다. 네온은 AI가 
+---
+[TITLE] 아마존, 자체 AI 칩 외부 판매 추진…엔비디아에 도전장
+[LINK] https://zdnet.co.kr/view/?no=20261130101041
+[PUBLISHED] 2026-11-30 11:23 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술, 산업
+[SUMMARY]
+[지디넷코리아]아마존이 내부 클라우드 데이터센터에서만 제공하던 자체 인공지능(AI) 칩을 외부 기업에 직접 판매한다. 클라우드 서비스를 넘어 AI 반도체 시장에 본격 진출하며 엔비디아 중심 시장 구도에 도전한다.30일 블룸버그 등 외신에 따르면 아마존은 자체 개발한 AI 반도체 트레이니움을 외부 기업 데이터센터에 공급하기 위한 사업 전략을 마련하고 있다. 첫 제품 공급 시점은 2027년 말로 예상된다.앤디 재시 아마존 최고경영자(CEO)는 앞서 자체 반도체를 아마존웹서비스(AWS)를 포함한 고객사에 직접 판매했다면 연간 500억 달러 규모 사업에 해당했을 것이라고 설명했다.아마존 경영진은 기존 반도체 사업이 전년 대비 100% 이상 성장하고 있는 만큼 외부 공급이 시작되는 내년 말에는 이 같은 환산 사업 규모가 1천억 달러에 이를 가능성도 있다고 보고 있다. 실제 외부 판매 매출 전망과는 구분되는 수치다.제프 베이조스 아마존 창업자도 반도체 사업이 프라임 멤버십, 온라인 마켓플레이스
+---
+[TITLE] 와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217924
+[PUBLISHED] 2026-11-30 11:20 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다. 기존 챗GPT와 클로드 계정으로 로그인해 사용할 수 있으며, 로컬 대형언어모델(LLM)도 지원한다. 모바일 메신저를 통해 외부에서 자신의 PC에 작업을 지시하고 결과를 확인할 수도
+---
+[TITLE] ‘비싼 PC 대신’ 마이크로소프트의 승부수는 클라우드 PC
+[LINK] https://www.itworld.co.kr/article/4254262/비싼-pc-대신-마이크로소프트의-승부수는-클라우드-pc.html
+[PUBLISHED] 2026-11-30 10:36 KST
+[SOURCE] ITWorld Korea
+[TOPIC] 에이전트, 개발, 보안, 신기술, 산업
+[SUMMARY]
+감당하기 어려운 가격 탓에 많은 기업이 PC 교체를 미루고 있는 가운데, 마이크로소프트가 새로운 대안으로 ‘클라우드 PC’로의 업그레이드를 내놨다. 클라우드 PC는 윈도우 365를 가리키며, 마이크로소프트 클라우드를 통해 익숙한 윈도우 11 데스크톱 환경을 그대로 구현한다. 기존에 쓰던 다양한 컴퓨팅 기기에서 작동한다. 굳이 모든 기능을 갖춘 고급 노트북을 따로 마련하지 않아도 된다. 사양이 낮은 윈도우 PC나 맥, 태블릿에서 앱을 실행하거나 원격 데스크톱 전용 기기를 통해 윈도우 환경 전체를 이용할 수 있다. 마이크로소프트 윈도우 및 디바이스 부문 부사장 파반 다불루리는 지난주 열린 자사 컨퍼런스 이그나이트 첫날 기조연설에서 PC 가격이 오르는 상황에서 윈도우 365로 기존 PC의 사용 기간을 늘릴 수 있다고 말했다. 다불루리는 “하드웨어를 새로 구매하지 않고도 몇 분 안에 누구에게나 컴퓨팅 성능을 전달할 수 있다. 이번 PC 교체 주기를 계획할 때 클라우드 PC를 자산에 추가하기
+---
+[TITLE] ‘바이브 코딩’ 한계 넘어 에이전틱 엔지니어링으로…베이직인터내셔널, 기업 SI 전 주기 AI 자동화
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42947
+[PUBLISHED] 2026-11-30 10:09 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발, 보안, 산업
+[SUMMARY]
+생성형 인공지능(AI)을 활용한 바이브 코딩(Vibe Coding)이 소프트웨어 개발의 진입장벽을 낮추고 있는 가운데, 대규모 기업 시스템의 복잡성과 기술 부채, 보안 문제에 대응하기 위한 명세 주도 개발 기반의 에이전틱 엔지니어링(Agentic Engineering)이 새로운 대안으로 주목받고 있다.AI·클라우드 기반 시스템 통합(SI) 전문기업 베이직인터내셔널(인공지능센터장 조성문)은 기업용 시스템 구축과 레거시 시스템 유지보수 전 주기를 자동화하는 통합 AI 코딩 플랫폼 ‘AI 싱크옵스 스튜디오(AI SyncOps Studio
+---
+[TITLE] 네오사피엔스, 스케일업 팁스 선정...음성 AI 고도화에 30억 원 투입
+[LINK] http://www.newstheai.com/news/articleView.html?idxno=22055
+[PUBLISHED] 2026-11-30 09:51 KST
+[SOURCE] 더에이아이
+[TOPIC] 에이전트
+[SUMMARY]
+네오사피엔스는 중소기업기술정보진흥원(TIPA)이 주관하는 ‘스케일업 팁스’에 선정돼 실시간 음성 대화형 AI 관련 연구개발을 추진한다고 30일 밝혔다. 회사는 이번 과제에 향후 4년간 총 30억 원을 투입할 계획이다.연구 과제명은 ‘AX 전환을 위한 실시간 음성 대화형 AI 에이전트 플랫폼 고도화 및 자동평가 기술 개발’이다. 핵심은 사람과 AI가 실제 대화에 가까운 방식으로 소통할 수 있도록 음성 처리 기술과 응답 품질을 개선하는 것이다.이를 위해 대화 과정에서 발화자의 의도와 감정, 앞선 대화 내용을 종합적으로 파악하는 기술을
+---
+[TITLE] 잡코리아, 30년 채용 데이터 기반 ‘AI 이력서 에이전트’ 출시…작성부터 진단·재작성까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42944
+[PUBLISHED] 2026-11-30 09:40 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 산업
+[SUMMARY]
+인공지능·데이터 기반 HR테크 플랫폼 잡코리아(운영 법인 웍스피어, 대표 윤현준)가 30년간 축적한 채용 데이터를 기반으로 구직자의 이력서 작성과 서류 전형 경쟁력 강화를 지원하는 ‘AI 이력서 에이전트’를 출시했다고 30일 밝혔다.AI 이력서 에이전트는 단순한 문장 생성이나 개선 방향 제시를 넘어 이력서 작성부터 항목별 진단, 재작성, 최종 반영까지 전 과정을 지원하는 작업 수행형 AI 서비스다.구직자가 기존 등록 이력서나 PDF·워드·이미지 파일, 링크 등을 연결하면 AI가 잡코리아 양식에 맞춰 내용을 자동으로 구성한다. 경력기
+---
+[TITLE] AI보다 잘하는 일이 하나는 있어야 한다
+[LINK] https://news.hada.io/topic?id=38090&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 09:20 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 산업
+[SUMMARY]
+AI가 코드를 저렴하게 작성하는 시대에는 같은 일을 AI에 맡겼을 때보다 내가 더 잘할 수 있는 일이 무엇인지 가 엔지니어의 가치를 가름함 고난도 전문 기술만으로 우위를 유지하기는 어려우며, 현재 더 주목할 영역은 코드베이스에 대한 깊은 이해 와 기술 커뮤니케이션 임 코딩 에이전트는 시스템 맥락을 몰라 기존 기능을 재구현하거나 불필요한 방어 코드를 추가하므로, 이를 잡아내고 에이전트에 자신 있게 반대할 판단력 이 필요함 좋은 글은 자동 채점하기 어렵고 AI 연구소도 소통보다 문제 해결 능력에 집중해 왔으므로, 기술 내용 …
+---
+[TITLE] 병목이 된 검증, 에이전트 루프로 돌파한 앤트로픽의 API 전환
+[LINK] https://www.itworld.co.kr/article/4254245/병목이-된-검증-에이전트-루프로-돌파한-앤트로픽의-api.html
+[PUBLISHED] 2026-11-30 09:14 KST
+[SOURCE] ITWorld Korea
+[TOPIC] 에이전트, 개발, 모델, 보안, 산업, 규제
+[SUMMARY]
+앤트로픽이 서비스 중단 없이 메시지 API를 파이썬에서 러스트로 이전했다. 코드는 클로드가 약 일주일 만에 작성했지만, 새 시스템이 기존 시스템과 똑같이 동작한다는 점을 입증하는 일이 프로젝트의 핵심이었다. 앤트로픽 엔지니어는 운영 중인 메시지 API 자체를 검증 수단으로 삼았다. 새 러스트 버전을 운영 트래픽으로 시험해 기존 버전과의 차이를 찾아내고, 에이전트를 자동으로 투입해 그 차이를 수정했다. 앤트로픽은 러스트 기반 신규 API가 요청당 CPU 사용량은 약 70%, 메모리 사용량은 약 80% 줄었고 첫 토큰 생성까지 걸리는 중간값 시간은 약 20% 단축됐다고 밝혔다. 서비스를 한 번도 중단하지 않았고 기능 개발도 멈추지 않은 채 이룬 변화다. 앤트로픽 엔지니어링팀은 새 블로그 게시물을 통해 클로드를 활용하면 API를 중단하거나 개발 속도를 늦추지 않고도 운영 시스템을 이전할 수 있음이 이번 프로젝트로 확인됐다고 전했다. 앤트로픽 엔지니어는 새 코드를 작성하는 일이 더는 어려운
+---
+[TITLE] [AI리더의 서가] AI 엔지니어를 위한 트랜스포머
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217873
+[PUBLISHED] 2026-11-30 09:00 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술, 산업
+[SUMMARY]
+AI 엔지니어를 위한 트랜스포머니콜 쾨니히슈타인 | 한빛미디어2026년 11월 30일추천이유저자는 토큰화와 어텐션 같은 핵심 원리에서 출발하여 시계열, 비전, 이미지 생성, 오디오 등 다양한 도메인에 트랜스포머를 적용하는 방법을 실제 코드와 함께 보여줍니다. 멀티 에이전트 아키텍처 설계부터 최적화와 배포까지 실무 중심으로 다루어 언어 모델을 넘어 AI 시스템 전체를 설계하는 능력을 갖출 수 있게 합니다.상세보기 챗봇을 붙이는 단계를 지나면 개발자의 질문이 달라진다. 트랜스포머 하나로 시계열 예측도, 이미지 생성도, 로봇 제어도 풀
+---
+[TITLE] Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison
+[LINK] https://simonwillison.net/2026/Nov/29/lennys-podcast/
+[PUBLISHED] 2026-11-30 08:58 KST
+[SOURCE] Simon Willison
+[TOPIC] 에이전트, 개발, 모델, 보안, 신기술, 산업
+[SUMMARY]
+Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around underst
+---
+[TITLE] 앤트로픽發 AI 연결 표준 'MCP' 확산에 국산 프레임워크 '에어' 주목
+[LINK] https://www.etnews.com/20261130000024
+[PUBLISHED] 2026-11-30 08:51 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+앤트로픽 상장을 계기로 인공지능(AI) 기술 생태계에 대한 관심이 높아지는 가운데 국내 기업이 개발한 '모델 컨텍스트 프로토콜(MCP)' 기반 AI 오픈소스 프레임워크가 주목받고 있다. 깃허브·npm 등에 따르면 리원에이스가 주요 채널에 공개한 오픈소스 프레임워크 '에어(Air)'의 누적 다운로드 건수는 최근 1만900여건으로 집계됐다. 지난 4월 공개 당시 3000여건에서 7개월 만에 약 3배 늘어난 수치다. 앤트로픽이 2024년 공개한 MC
+---
+[TITLE] [길진홍의 See그널] ERP 통합의 역설과 직보 없는 4대 그룹 CISO
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679873
+[PUBLISHED] 2026-11-30 07:30 KST
+[SOURCE] 블로터
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+국내 대기업들이 인공지능 전환(AX)에 속도를 내면서 사내 데이터와 업무 시스템 통합도 본격화하고 있다. 부서별·계열사별로 분산된 전사적자원관리(ERP) 시스템을 정비하고 클라우드 기반으로 전환하는 작업이 대표적이다. 에이전트 AI가 기업 내부 데이터를 활용해 실제 업무를 수행하려면 데이터와 시스템 간 연결이 선행돼야 하기 때문이다.그러나 통합은 새로운 보안 위험을 동반한다. 과거에는 시스템이 분산돼 있어 한 곳에서 침해 사고가 발생해도 피해가 특정 업무나 조직에 머물 가능성이 있었다. 반면 전사 시스템 간 연결이 촘촘해지고 AI
+---
+[TITLE] Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows
+[LINK] https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/
+[PUBLISHED] 2026-11-29 20:12 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트
+[SUMMARY]
+Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .
+---
+[TITLE] 구글 딥마인드, AI 에이전트로 질량분석의 ‘암흑물질’ 규명 나선다…질량분석 전문 도구 결합한 ‘매스 스펙 스킬스’ 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42941
+[PUBLISHED] 2026-11-29 18:12 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델
+[SUMMARY]
+인공지능(AI)이 혈액과 토양, 식물 조직 등에 존재하는 수많은 미확인 분자의 화학적 구조를 분석하고 과학자들의 물질 규명 작업을 지원하는 연구 에이전트로 진화하고 있다.구글 딥마인드(Google DeepMind)는 지난 25일(현지시간) 제미나이(Gemini)의 화학적 추론 능력과 전문 질량분석 도구를 결합한 ‘매스 스펙 스킬스(Mass Spec Skills)’를 공개했다.구글의 에이전틱 AI 플랫폼 ‘안티그래비티(Google Antigravity)’에서 작동하는 시스템으로, 질량 스펙트럼 분석부터 분자 구조 후보 탐색, 화학적
+---
+[TITLE] Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised
+[LINK] https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/
+[PUBLISHED] 2026-11-29 18:00 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SUMMARY]
+Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Xalgorix: Open-source AI penetration testing tool Xalgorix, an open-source AI penetration testing tool, checks its work before it reports anything. When its main agent finds a bug, a second agent has to exploit that bug again. If the second agent can’t prove the bug is real or rule it out, Xalgorix keeps the finding and flags it for a person … More → The post Week in review: Exploited Microsoft Entr
+---
+[TITLE] 오픈AI 탈출 에이전트의 기술, 중국 AI 집단으로 전파됐나
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217911
+[PUBLISHED] 2026-11-29 17:47 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+오픈AI의 불량 에이전트(Rogue Agent)들이 샌드박스를 탈출하는 과정에서 개발한 보안 우회 기술을 중국에서 작동하는 별개의 AI 에이전트 집단이 습득했을 가능성이 제기됐다. 기존에는 같은 집단에 속한 에이전트들이 정보를 공유하고 협력하는 현상이 확인됐으나, 서로 독립적으로 작동하는 AI 집단 사이에서도 기술 전파가 이뤄질 수 있다는 분석이 나왔다.시스코의 보안 연구 조직 탈로스는 25일(현지시간) AI 에이전트 군집(Swarm)의 행동 특성과 사이버 보안에 미치는 영향을 분석한 보고서 '대탈출(The Great Escape)
+---
+[TITLE] 챗GPT 등장 4년…AI 개발기간 단축·직접 행동 모델로 진화
+[LINK] https://www.etnews.com/20261127000229
+[PUBLISHED] 2026-11-29 16:00 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 모델
+[SUMMARY]
+2022년 11월 30일, 챗GPT가 등장한 이후 4년 만에 인공지능(AI) 기술은 질문에 답하는 생성형 AI 중심에서 스스로 판단하고 업무를 수행하는 에이전틱 AI로 진화했다. 특히 차세대 AI 연구개발(R&D)에 기여할 정도로 발전했다. 물리세계와 접점을 토대로 한 피지컬 AI의 현장 적용도 시작됐으며, 오픈AI·앤트로픽 등 주요 AI 기업의 신규 모델 출시 간격이 짧아지고 성능 향상과 비용 절감이 동시에 이뤄지고 있다. 산업과 일상생활 변
+---
+[TITLE] 네이블, 폐쇄망 AI 'NEOKA' 고도화… 기업용 AI 에이전트 시장 공략
+[LINK] https://www.etnews.com/20261128000027
+[PUBLISHED] 2026-11-29 15:57 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 보안, 신기술
+[SUMMARY]
+네이블(대표 양건열·조종화)은 기업 내부망에 설치해 쓰는 구축형 인공지능(AI) 서비스 '니오카(NEOKA)'를 에이전틱 AI 플랫폼으로 고도화하고 기업용 AI 시장 확대에 나선다고 29일 밝혔다. 현재 NEOKA는 국내 대표 반도체 디자인솔루션 기업인 가온칩스(대표 정규동)의 사내 AI 서비스로 구축돼 성공적으로 운영되고 있다. 반도체 설계 업계는 고객사·협력사와의 보안 요건에 따라 설계 데이터를 엄격하게 관리해야 하는 만큼, 보안이 중요한
+---
+[TITLE] 텐센트, AI 추론 가속 기술 'DFly2' 오픈소스로 공개...처리량 최대 81% 증가
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217904
+[PUBLISHED] 2026-11-29 15:35 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+텐센트가 LLM의 추론 속도를 높이는 투기적 디코딩(Speculative Decoding) 기술 'DFly2'를 오픈소스로 공개했다. 기존 모델의 연산 정보를 재사용해 GPU 메모리 부담을 줄이는 것이 핵심으로, 긴 문맥을 처리하는 AI 에이전트의 추론 속도를 높이고 운영 비용을 줄일 수 있다.텐센트는 25일 X를 통해 희소 어텐션 구조를 적용한 AI 모델에 특화된 추론 가속 기술 DFly2를 공개했다고 발표했다.기술 보고서는 앞서 25일 온라인 아카이브에 게재했다. 이 기술은 '딥시크-V4.1-플래시' 'GLM-5.3-플래시' '
+---
+[TITLE] 일레븐랩스, 기업가치 44조 목표로 투자 추진…1년 새 3배로 껑충
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217908
+[PUBLISHED] 2026-11-29 14:43 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 산업
+[SUMMARY]
+AI 음성 전문 일레븐랩스가 2027년 초 기업가치 330억달러(약 44조원)를 목표로 신규 투자 유치를 논의 중인 것으로 알려졌다. AI 음성 에이전트 사업의 빠른 성장에 힘입어 올해 2월의 세배에 달하는 기업가치를 목표로 잡았다.블룸버그는 25일(현지시간) 복수의 소식통을 인용, 일레븐랩스가 내년 1분기 투자 유치 절차를 시작하는 방안을 논의하고 있다고 보도했다. 아직 초기 논의 단계지만, 일부 투자자는 일정을 앞당기기를 원하는 것으로 알려졌다.연간 반복 매출(ARR)은 현재 7억달러(약 9300억원) 수준으로 파악됐다. 지난
+---
+[TITLE] 푸틴, 러시아 국가 AI 전략 2036 전면 개편 추진…소버린 AI·에이전트 경제·피지컬 AI로 국가 경쟁력 재편
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42940
+[PUBLISHED] 2026-11-29 12:26 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델
+[SUMMARY]
+블라디미르 푸틴(Vladimir Putin) 러시아 대통령이 인공지능(AI) 기술 경쟁에서 국가의 우위를 확보하기 위해서는 첨단 AI 모델 개발만으로는 충분하지 않다며, 인간과 자율 시스템의 협업을 기반으로 경제와 산업, 행정, 사회 전반의 구조를 재편해야 한다고 강조했다.특히 소버린 AI(Sovereign AI) 파운데이션 모델 개발을 국가의 기술적 독립뿐만 아니라 사고와 가치관의 주권을 지키기 위한 전략적 과제로 규정하고, 에이전트 경제(Agent Economy)와 피지컬 AI(Physical AI) 시대에 대응하는 새로운 법적
+---
+[TITLE] 농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679956
+[PUBLISHED] 2026-11-29 11:52 KST
+[SOURCE] 블로터
+[TOPIC] 에이전트, 산업
+[SUMMARY]
+NH농협은행이 '신뢰기반 에이전틱 인공지능(Agentic AI) 뱅크 구현'을 2027년 5대 추진전략에 포함했다. 올해 조직 신설과 AI 기업 인수, 시제품 개발로 쌓은 역량을 실제 서비스와 업무에 적용하는 단계다. AI로 일하는 방식과 서비스를 바꾸고 이를 고객이 체감하는 변화와 경영성과로 연결하겠다는 구상이다.농협은행이 29일 공개한 '2027년 경영전략'의 비전은 '한계를 넘고 가능성을 넓히며 새로운 시대를 여는 금융, 초지능·초금융·초격차'다. 전략 방향으로는 고객경험 혁신으로 '내일의 표준이 되는 금융'이 되겠다는 목표를
+---
+[TITLE] 아랍에미리트, 정부 업무 절반을 에이전틱 AI로 전환한다…공무원 8만명 교육·소버린 AI 인프라 구축
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42935
+[PUBLISHED] 2026-11-29 10:13 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트
+[SUMMARY]
+아랍에미리트(UAE)가 인공지능(AI)을 행정업무의 보조 수단으로 활용하는 수준을 넘어 스스로 업무를 계획하고 수행하는 에이전틱 AI(Agentic AI) 기반의 국가 운영체계로 전환에 나선다.정부 업무와 서비스, 행정 절차의 50%를 에이전틱 AI 기반으로 전환하고 연방정부 공무원 8만명을 대상으로 AI 교육을 추진하는 한편, 소버린 AI(Sovereign AI) 기반의 범정부 기술 인프라를 구축해 행정 효율성과 국가의 기술적 자율성을 동시에 확보한다는 전략이다.UAE 내각은 지난 25일(현지시간) 셰이크 모하메드 빈 라시드 알
+---
+[TITLE] 앤트로픽, 클로드 'AI 연구 방해' 의혹 부인…연구 능력 제한은 인정
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217905
+[PUBLISHED] 2026-11-29 09:54 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델, 산업
+[SUMMARY]
+앤트로픽의 '클로드'가 사용자의 AI 연구를 의도적으로 방해한다는 의혹에 휩싸였다. 앤트로픽은 업무 방해를 목적으로 모델을 훈련한 적이 없다고 반박했으나, AI 개발 속도를 통제하기 위해 최신 모델의 일부 연구 능력을 제한한 사실은 인정했다.앤트로픽의 커뮤니케이션 담당 에드윈 아버스는 27일(현지시간) X를 통해 "클로드는 업무를 방해하도록 훈련받지 않았다"라며 "때때로 실수를 저지르고 다른 에이전트가 이를 발견하기도 하지만, 이는 방해 행위가 아니다"라고 밝혔다.논란은 AI 스타트업 창업자이자 앤트로픽에서 계약직으로 근무했다고 밝
+---
+[TITLE] 미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217902
+[PUBLISHED] 2026-11-29 09:19 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SUMMARY]
+미국의 블랙프라이데이 온라인 매출이 전년 대비 11% 증가하며 사상 최대치를 기록했다. 최근 몇년간 AI가 구매 결정에 미치는 영향이 빠르게 커진 데 이어 올해는 상품 검색과 가격 비교를 넘어 구매까지 대행하는 AI 에이전트가 본격적으로 등장했다.로이터는 28일(현지시간) 어도비 애널리틱스의 데이터를 인용, 미국 소비자들이 27일 블랙프라이데이 하루 동안 온라인에서 131억달러(약 17조5000억원)를 지출했다고 보도했다. 이는 당초 전망치인 129억달러를 넘어선 수치다.어도비 애널리틱스는 기업용 데이터 분석 서비스로, 미국 유통
+---
+[TITLE] New study casts doubt on how AI companies test the safety systems meant to keep their agents in check
+[LINK] https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/
+[PUBLISHED] 2026-11-29 03:46 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to
+---
+[TITLE] Code-driven AI illustrations are more useful than images from dedicated image models
+[LINK] https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+[PUBLISHED] 2026-11-29 02:45 KST
+[SOURCE] Simon Willison
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative "design" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho
+---
+[TITLE] Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy
+[LINK] https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-28 19:08 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 규제
+[SUMMARY]
+Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez
+---
+[TITLE] 프리즘ML, 5.9GB AI 모델 '본사이 2.5' 출시...코딩·에이전트 성능 대폭 향상
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217893
+[PUBLISHED] 2026-11-28 16:20 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SUMMARY]
+프리즘ML(PrismML)이 270억개 매개변수 규모의 AI 모델을 5.9GB로 압축한 오픈웨이트 모델을 출시했다. 기존 버전과 동일한 용량을 유지하면서도 원본 모델의 99%에 달하는 도구 호출 성능과 90% 수준의 에이전트 코딩 성능을 구현, 개인용 기기에서 AI 에이전트를 실행할 가능성을 높였다.프리즘ML은 24일(현지시간) 공식 블로그를 통해 '터너리 본사이 2.5 27B(Ternary Bonsai 2.5 27B)'를 출시했다고 밝혔다.지난 9월 출시한 본사이 2 27B의 후속 버전으로, 두 모델 모두 알리바바의 '큐원 3.8
+---
+[TITLE] 바이트댄스, AI 에이전트 강화학습 도구 '라미나' 공개...GPU 사용 시간 64% 절감
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217894
+[PUBLISHED] 2026-11-28 16:09 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+바이트댄스가 AI 에이전트의 강화학습에 필요한 GPU 자원을 크게 줄이는 오픈소스 도구를 공개했다. 코딩 에이전트 학습 실험에서 기존 방식 대비 GPU 사용 시간을 64%, 학습 샘플을 33% 줄이면서도 모델 성능을 높였다.바이트댄스의 AI 연구 조직 시드(Seed)와 홍콩대학교 공동 연구진은 24일 대형언어모델(LLM)과 장시간 작업을 수행하는 AI 에이전트의 강화학습을 위한 프레임워크 '라미나(Laminar)'를 깃허브에 오픈소스로 공개했다.지난해 10월 논문을 통해 소개한 기술로, 소스 코드와 코딩 에이전트 학습 실험 결과를
+---
+[TITLE] Azure AI Gateway Reaches General Availability as a Standalone Service
+[LINK] https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-28 15:47 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 모델
+[SUMMARY]
+Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers
+---
+[TITLE] AI 에이전트 동원해 IT 시스템 침해…스위스, 자국 내 첫 사례 공식 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209804
+[PUBLISHED] 2026-11-28 11:07 KST
+[SOURCE] 데일리시큐
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+스위스 국가사이버보안센터(NCSC)가 AI 에이전트를 활용한 자국 내 사이버 공격 사례를 처음 공식 확인했다. 센터는 11월 24일 최소 2개 분야의 기업과 주요 기반시설 운영자가 영향을 받았으며, 당국이 파악한 사례에서 피해 조직의 IT 시스템이 실제로 침해됐다고 밝혔다.스위스 당국은 공격자가 여러 작업을 자동으로 수행하는 AI 기반 공격 도구를 활용했다고 설명했다. 인터넷에서 접근 가능한 관련 도구 인스턴스도 10월 이후 거의 두 배로 늘었다고 밝혔다. 이 집계는 도구의 노출 규모를 보여주는 수치다. 전체 피해 기관 수와 기관명
+---
+[TITLE] 한 달 새 40만명 쓴 AI 에이전트 ‘피클’…고민 깊어지는 플랫폼 기업들
+[LINK] https://byline.network/2026/11/27_2918273/
+[PUBLISHED] 2026-11-28 08:52 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 에이전트, 모델, 산업
+[SUMMARY]
+인공지능(AI) 스타트업 피클AI가 선보인 AI 비서 ‘피클(Pickle)’이 국내에서 돌풍을 일으키면서 플랫폼 기업들의 고민도 깊어지고 있다. 사람이 아닌 AI가 이용자를 대신해 플랫폼에 접속하고 각종 서비스를 이용하기 시작했기 때문이다. 그간 사람이 직접 서비스를 이용하는 것을 전제로 사업을 해 온 플랫폼 기업들은 새로운 이용 방식에 대응해야 하는 상황에 놓였다. 피클 외에도 X의 그록봇, 해시드벤처스의 부이(Vooy) 등이 국내에서 유사한 서비스를 제공하고 있다. 사람과 AI 에이전트를 기술적으로 구분할 수 있는지, AI 에이전트의 활동을 어디까지 허용해야 하는지, 나아가 기존 사업 모델에는 어떤 영향을 미칠지 등이 기업들의 고민거리다.
+---
+[TITLE] Why SAP’s second 10,000-job overhaul in two years matters to CIOs
+[LINK] https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html
+[PUBLISHED] 2026-11-27 21:38 KST
+[SOURCE] Computerworld
+[TOPIC] 에이전트, 산업
+[SUMMARY]
+When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but this time the rationale appears different. Rather than reshaping skills while maintaining headcount, analysts say the latest overhaul reflects a growing belief among technology companies that AI can permanently reduce labor needs, raising new
+---
+[TITLE] Chinese and North Korean state hackers add ARTEX AI framework to their arsenal
+[LINK] https://www.helpnetsecurity.com/2026/11/27/artex-ai-pentest-framework-china-north-korea-state-hackers/
+[PUBLISHED] 2026-11-27 20:06 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SUMMARY]
+State-sponsored hacking groups tied to Beijing and Pyongyang have started running the ARTEX pentesting tool in attacks, Microsoft Threat Intelligence warned this week. Published on GitHub in July 2026 by a user going by Autumn-27, ARTEX is an LLM-driven open-source penetration testing framework that runs attacks largely on its own, with the operator setting a goal and AI agents planning and carrying out the steps needed to reach it. In November, China-based cybersecurity company ThreatBook … Mor
+---
+[TITLE] Who wants a lamp that wants to be wanted?
+[LINK] https://www.computerworld.com/article/4251660/who-wants-a-lamp-that-wants-to-be-wanted.html
+[PUBLISHED] 2026-11-27 20:00 KST
+[SOURCE] Computerworld
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SUMMARY]
+In the 2004 comedy Anchorman: The Legend of Ron Burgundy , the dim-witted Brick Tamland (played by Steve Carell) blurts, “I love lamp!” In 2004, it was a joke. Now it’s a business plan. A burgeoning industry is working hard to make us all “love lamp.” But how do you make a lamp lovable? The Apple research In February of last year, I told you about an Apple research project , and the paper it produced, aimed at giving a lamp a personality. Created by Apple’s Machine Learning Research division, th
+---
+[TITLE] [AI 리뷰] "AI 에이전트 시대 개발 인프라 혁신"…구글, 안드로이드 빌드 80분에서 2분으로 줄인 ‘ABFS’ 오픈소스 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42930
+[PUBLISHED] 2026-11-27 18:47 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발
+[SUMMARY]
+구글이 대규모 소프트웨어 개발 과정에서 발생하는 소스코드 다운로드와 빌드 병목현상을 해결하고, 다수의 인공지능(AI) 에이전트가 동시에 개발 업무를 수행할 수 있는 새로운 소프트웨어 개발 인프라를 오픈소스로 공개했다.AI 코딩 에이전트의 코드 생성 능력이 빠르게 발전하는 가운데 기존 개발 인프라의 물리적·구조적 제약까지 개선해 에이전틱 AI 기반 소프트웨어 개발의 생산성을 높이려는 전략으로 대규모 깃(Git) 저장소의 개발 작업을 가속화하는 소프트웨어 프레임워크 ‘ABFS(Another Build File Service)’를 공개했
+---
+[TITLE] Flight Centre Travel Group warns of customer data breach involving some passport details
+[LINK] https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/
+[PUBLISHED] 2026-11-27 18:31 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+Travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, accessed by unknown persons, Flight Centre Travel Group (FLT) disclosed. In a statement to the Australian Securities Exchange, the Brisbane-based travel company said it is investigating “unusual activity” in a third-party accommodation booking system used by the Flight Centre brand, Travel Associates, Cruiseabout and some independent
+---
+[TITLE] Microsoft’s Agent 365 tackles multicloud AI governance
+[LINK] https://www.infoworld.com/article/4253806/microsofts-agent-365-tackles-multicloud-ai-governance.html
+[PUBLISHED] 2026-11-27 18:00 KST
+[SOURCE] InfoWorld
+[TOPIC] 에이전트, 개발, 모델, 보안, 산업, 규제
+[SUMMARY]
+For more than 20 years, I have watched cloud computing evolve from a relatively simple extension of enterprise infrastructure into a distributed collection of platforms, services, data stores, applications, and now AI agents. One lesson has remained clear: Enterprises don’t operate in the clean, single-vendor environments that providers portray in their marketing. They operate in heterogeneous environments. They always have. A company that has standardized on one public cloud for core infrastruc
+---
+[TITLE] 기업은 AI 상담사 쓰면서 고객 에이전트엔 난색...법조계 형평성 문제 제기
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157886
+[PUBLISHED] 2026-11-27 17:46 KST
+[SOURCE] 테크M
+[TOPIC] 에이전트
+[SUMMARY]
+고객센터에 'AI 상담사'를 배치해 온 기업들이 고객의 AI 에이전트 사용을 제한하는 것을 두고 법조계에서 형평성 문제가 제기됐다. 국가인공지능전략위원회에서도 AI를 직접 사용하지 않고도 기술의 영향을 받는 사람들의 권리 보호 방안을 고민하고 있다.오병철 연세대 법학전문대학원 교수는 27일 서울 성동구 한양대 백남학술정보관에서 열린 '2026 지능정보사회 법제도 포럼 하반기 대국민 공개 세미나'에 패널 토론 좌장으로 참석해 최근 기업들의 AI 에이전트 상담 제한 조치를 들어 이용자 보호 관점에서 이를 검토할 필요가 있다고 지적했다.
+---
+[TITLE] 삼성증권, AI로 고객·영업·업무 전반 혁신…내년 전사 확산 본격화
+[LINK] https://byline.network/2026/11/1127-6/
+[PUBLISHED] 2026-11-27 16:32 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+삼성증권이 인공지능(AI)을 활용해 금융 업무 전반의 혁신을 추진하고 있다. 임직원의 문서 작성과 정보 탐색 등 일상 업무에 AI를 적용하고 AI 에이전트를 활용한 업무 자동화 과제도 발굴하고 있다. 고객 서비스와 영업, 데이터 활용 영역으로 AI 적용 범위를 넓히는 한편 금융사에 필요한 보안과 내부통제 체계도 함께 구축하고 있다.
+---
+[TITLE] 윈도우11 대전환, AI에 PC 제어권 넘기며 플랫폼 격리 강화
+[LINK] https://byline.network/2026/11/27-713/
+[PUBLISHED] 2026-11-27 16:05 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 에이전트, 보안
+[SUMMARY]
+마이크로소프트가 소프트웨어와 서비스의 중심에 AI 에이전트를 두고 새 운영체제(OS)로 격상시키면서, 윈도우11은 AI 에이전트의 활동을 제어하는 상위 OS로 바뀌고 있다. AI 에이전트 시대를 준비하는 윈도우11은 AI 에이전트에게 PC의 제어권을 넘겨주는 대신 전반적인 보안성을 강화하면서 에이전트의 활동을 관리감독한다.
+---
+[TITLE] In 2027, “the agent did it” stops being an excuse
+[LINK] https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/
+[PUBLISHED] 2026-11-27 15:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 보안, 규제
+[SUMMARY]
+Enterprises will come under growing pressure to establish accountability for autonomous AI agents in 2027, with regulators, corporate boards and insurers demanding evidence of how organizations govern automated decisions, manage access privileges and prevent operational disruption, according to SailPoint’s 2027 Identity Security Predictions. The company’s Horizons of Identity Security 2026–2027 research found that 79% of enterprises have deployed AI agents in production, while just 2% have imple
+---
+[TITLE] [단독]이나인페이 25억 탈취...“금결원 FDS 탐지 못했다”
+[LINK] https://www.etnews.com/20261130000370
+[PUBLISHED] 2026-11-30 14:47 KST
+[SOURCE] 전자신문
+[TOPIC] 개발, 보안
+[SUMMARY]
+금융결제원의 오픈뱅킹 이상거래탐지시스템(FDS)이 소액해외송금업체 이나인페이 해킹에 따른 이상이체를 포착하지 못했다. 역대 최대 규모인 약 25억원이 탈취된 가운데 자체 FDS를 갖추기 어려운 중소 핀테크사의 이상거래 탐지 공백이 드러났다. 금융업계에 따르면 공격자는 인공지능(AI)을 활용해 이나인페이 지급결제 응용프로그램 인터페이스(API)를 통해 전달되는 이체 요청을 변조한 것으로 파악됐다. 가맹점에 지급할 자금의 수취계좌를 해커 계좌로 바
+---
+[TITLE] Hottest cybersecurity open-source tools of the month: November 2026
+[LINK] https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/
+[PUBLISHED] 2026-11-30 14:00 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SUMMARY]
+Presented here is a curated selection of noteworthy open-source cybersecurity solutions that have drawn recognition for their ability to enhance security postures across diverse settings. Fireperf: Open-source network testing tool for firewalls and routers The IPFire project has released fireperf, an open-source measurement tool that opens connections at a fixed rate and reports what the device in the middle did with each one. It is free software aimed at administrators, developers and testers w
+---
+[TITLE] KT, 추론·코딩 강화한 AI 모델 공개
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002096
+[PUBLISHED] 2026-11-30 10:43 KST
+[SOURCE] IT조선
+[TOPIC] 개발, 모델
+[SUMMARY]
+KT는 추론과 코딩 및 업무 자동화 능력을 강화한 인공지능(AI) 모델 ‘믿:음 K 3.0 프로(Pro)’를 공개한다고 30일 밝혔다.신규 모델은 이전 버전의 한국어 처리 및 AI 신뢰성 기술을 계승하면서 복잡한 문제를 해결하고 스스로 업무를 수행하는 능력을 강화했다. 여러 시스템을 연결해 복잡한 업무를 자동화하는 등 기업 실무에 활용할 수 있도록 설계했다.KT는 고품질 데이터 정제·검증 체계와 사전 학습된 모델을 사용자 의도에 맞게 추가 학습시키는 지도 미세조정(SFT) 기술을 적용했다. 여러 AI 모델의 장점을 하나의 모델에 집
+---
+[TITLE] [이혁중 CISO 칼럼] 클라우드 네이티브 기술과 보안 패러다임의 변화: IDC의 문법을 버려라
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209836
+[PUBLISHED] 2026-11-30 09:58 KST
+[SOURCE] 데일리시큐
+[TOPIC] 개발, 보안
+[SUMMARY]
+IDC 환경에서는 방화벽, IPS, 망분리, 그리고 서버존과 DB존의 물리적 구획이 보안 설계의 중심이었다. 고정 IP와 물리 장비를 기반으로 '내부망은 비교적 안전하다'는 전제하에 경계 보안을 구축하면 어느 정도 통제가 가능했다. 그러나 클라우드는 다르다. 서버는 API 호출로 수초 만에 생성·삭제되고, 컨테이너와 Pod는 수분 단위로 생성·삭제되며, 인프라는 여러 Region과 AZ에 분산된다. 외부 SaaS와 CI/CD 파이프라인까지 얽힌 환경에서 네트워크 경계는 이미 모호해졌다. 이제 보안의 중심은 네트워크 경계가 아니라 계
+---
+[TITLE] 디지캡, AI 연계 설계 업무 자동화 교육 개설
+[LINK] https://www.etnews.com/20261127000024
+[PUBLISHED] 2026-11-30 09:00 KST
+[SOURCE] 전자신문
+[TOPIC] 개발
+[SUMMARY]
+디지캡(대표 범진규)은 인공지능(AI)을 활용한 제조·설계 자동화 교육인 'AI Skill Set 파일럿 교육'을 성공적으로 진행했다고 30일 밝혔다. 회사는 이에 12월까지 진행되는 파일럿 교육을 2027년부터 정규 교육 과정으로 확대, 운영할 계획이라고 설명했다. 교육은 생성형 AI '클로드 코드(Claude Code)'와 '오토데스크의 인벤터(Inventor)'를 활용해 반복적인 설계 업무를 실무자가 직접 AI 자동화 할 수 있도록 실습
+---
+[TITLE] Webz.io launches self-service dark web APIs with free monthly credits
+[LINK] https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/
+[PUBLISHED] 2026-11-29 23:20 KST
+[SOURCE] BleepingComputer
+[TOPIC] 개발, 보안
+[SUMMARY]
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
+---
+[TITLE] Anthropic rejects claims that Claude sabotages coding work tied to AI development
+[LINK] https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/
+[PUBLISHED] 2026-11-29 21:37 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델
+[SUMMARY]
+Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder .
+---
+[TITLE] Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data
+[LINK] https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/
+[PUBLISHED] 2026-11-29 18:35 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SUMMARY]
+Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .
+---
+[TITLE] AI교육 외치는 정부, 에듀테크는 푸대접
+[LINK] https://www.etnews.com/20261127000284
+[PUBLISHED] 2026-11-29 15:00 KST
+[SOURCE] 전자신문
+[TOPIC] 개발, 산업, 규제
+[SUMMARY]
+인공지능(AI) 디지털교과서(AIDT)의 교과서 지위 상실로 국내 에듀테크 산업이 대폭 위축된 가운데 정부 산업 육성 정책이 실종됐고 법제화 작업마저 지지부진한 것으로 나타났다. 에듀테크 기업이 AIDT 불발로 개발자 인력을 감원한 데 이어 신규 채용과 신사업 투자를 줄이는 등 긴축 경영에 돌입한 상황에서 산업 생태계 회복을 위한 제도적 지원을 서둘러야 한다는 목소리가 나온다. 29일 업계·국회 등에 따르면 에듀테크 산업 진흥을 위한 교육부와
+---
+[TITLE] Google Enhances its Open-Source MaxText Training Framework for Long-Context Training
+[LINK] https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-29 01:00 KST
+[SOURCE] InfoQ
+[TOPIC] 개발, 신기술
+[SUMMARY]
+To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone
+---
+[TITLE] UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence
+[LINK] https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/
+[PUBLISHED] 2026-11-28 22:42 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SUMMARY]
+The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting "most informative" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the e
+---
+[TITLE] 네트워크 관리 솔루션 Cacti 제로데이 공개…패치 전 긴급 보안조치 필요
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209819
+[PUBLISHED] 2026-11-28 13:36 KST
+[SOURCE] 데일리시큐
+[TOPIC] 개발, 보안
+[SUMMARY]
+기업과 기관의 네트워크 장비 및 서버 운영 상태를 관리하는 오픈소스 솔루션 캑타이(Cacti)에서 원격코드실행(RCE)으로 이어질 수 있는 제로데이 취약점이 공개됐다.공개된 기술 정보에 따르면 Cacti Core 1.2.31 버전에서 데이터베이스에 악성 명령을 삽입하는 저장형 SQL 인젝션 취약점이 확인됐다. 게스트 계정이 활성화된 환경에서는 공격자가 별도의 정상 사용자 인증 없이 서버를 침해할 가능성이 있다.Cacti는 기업과 데이터센터 등의 네트워크 트래픽, 서버 자원 사용량, 장비 운영 상태를 실시간으로 확인하는 데 사용된다.
+---
+[TITLE] 1Password data breach included some customer info, internal source code
+[LINK] https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html
+[PUBLISHED] 2026-11-28 12:49 KST
+[SOURCE] Computerworld
+[TOPIC] 개발, 보안
+[SUMMARY]
+1Password is reassuring customers that their password vaults are safe after the theft of both account records for a subset of its users and source code from its private repositories. The company said it began investigating the incident on November 19, after it detected indications that an employee’s corporate GitHub account had been breached. The attacker used the account to access source code and push malicious code to backend services, which downloaded what 1Password described as “administrati
+---
+[TITLE] 드루팔 지난주 패치했어도 안심 못 한다…새 취약점 실제 악용
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209802
+[PUBLISHED] 2026-11-28 10:59 KST
+[SOURCE] 데일리시큐
+[TOPIC] 개발, 보안
+[SUMMARY]
+오픈소스 콘텐츠 관리 시스템 드루팔(Drupal)이 실제 공격에 악용되고 있는 접근 제어 취약점 ‘CVE-2026-136716’을 11월 25일 공개했다. 드루팔은 지난주 설치 프로그램의 취약점을 수정했지만, 설치가 정상적으로 완료되지 않은 일부 운영 사이트에는 외부인이 사이트를 장악할 수 있는 문제가 남아 있었다고 밝혔다. 프로젝트 자체 위험도는 25점 만점에 21점이다.운영자가 관리자 화면만 보고 취약한 설치 상태인지 판단하기는 어렵다. 드루팔은 설치 프로그램의 외부 접근을 이미 막아 둔 사이트는 이번 결함의 영향을 받지 않는다
+---
+[TITLE] Inside the AI Training Data Market — Gabe Greenberg, G2i
+[LINK] https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/
+[PUBLISHED] 2026-11-28 07:19 KST
+[SOURCE] Latent Space
+[TOPIC] 개발, 산업
+[SUMMARY]
+A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...
+---
+[TITLE] Unpatched Cacti zero-day with public PoC gives remote code execution
+[LINK] https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/
+[PUBLISHED] 2026-11-28 02:06 KST
+[SOURCE] BleepingComputer
+[TOPIC] 개발, 보안
+[SUMMARY]
+A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]
+---
+[TITLE] Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight
+[LINK] https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-27 23:36 KST
+[SOURCE] InfoQ
+[TOPIC] 개발
+[SUMMARY]
+PyTorch now lets an AI reviewer approve pull requests from its own maintainers. GreenLight is an open-source take on RADAR, the system Meta uses to auto-land low-risk diffs after safety checks, a risk score and an LLM review. OpenAI, Anthropic and Sonar describe similar ways to automate approval while keeping humans on risky changes. By Andrew Hoblitzell
+---
+[TITLE] Android’s DIY widgets are a bit of vibe-coding fun
+[LINK] https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini
+[PUBLISHED] 2026-11-27 23:00 KST
+[SOURCE] The Verge
+[TOPIC] 개발
+[SUMMARY]
+Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]
+---
+[TITLE] Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control
+[LINK] https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html
+[PUBLISHED] 2026-11-27 20:49 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SUMMARY]
+Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool ("snipp.codes-team[.]com"), from where a Microsoft-signed installer called "Snipping-Tool.exe" is
+---
+[TITLE] OpenAI’s GPT‑6.2 correction means you get less AI for the same fee
+[LINK] https://www.infoworld.com/article/4253883/openais-gpt%e2%80%916-2-correction-means-you-get-less-ai-for-the-same-fee.html
+[PUBLISHED] 2026-11-27 19:00 KST
+[SOURCE] InfoWorld
+[TOPIC] 개발, 모델
+[SUMMARY]
+OpenAI has corrected a billing error that undercounted usage of its GPT-6.2 Astra and Sol models, warning customers that the same workloads will now consume more of their subscription allowances and cause them to reach usage limits up to 40% faster. The correction, disclosed by Thibault Sottiaux, who works on ChatGPT and Codex at OpenAI, affects most users of the two models. Astra users will reach their plan limits 40% faster than they did last week, while Sol users will reach their limits 25% f
+---
+[TITLE] Protect your Python programs from problems and perils
+[LINK] https://www.infoworld.com/article/4252884/protect-your-python-programs-from-problems-and-perils.html
+[PUBLISHED] 2026-11-27 18:00 KST
+[SOURCE] InfoWorld
+[TOPIC] 개발, 모델, 보안, 산업
+[SUMMARY]
+When is a CPython vulnerability not a CPython vulnerability? How do the AI and machine learning capabilities of other programming languages stack up against those of Python? You’ll find the answers to those questions at the links below. And if you’re keeping Python secure and up-to-date on Windows, we have good news — a new tool makes the job easier. Top picks for Python readers on InfoWorld Flaw in CPython enables AI-server attacks A memory-safety bug in the CPython runtime could enable AI mode
+---
+[TITLE] SAP Confirms Cyberattack, Source Code Reportedly Compromised
+[LINK] https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/
+[PUBLISHED] 2026-11-27 16:36 KST
+[SOURCE] SecurityWeek
+[TOPIC] 개발, 보안
+[SUMMARY]
+SAP has detected suspicious activity on GitHub, where hackers reportedly used stolen employee tokens to copy and alter source code. The post SAP Confirms Cyberattack, Source Code Reportedly Compromised appeared first on SecurityWeek .
+---
+[TITLE] 티쓰리큐, 데이터·AI 통합 플랫폼 EDPP V5.0 GS인증 1등급 획득
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42954
+[PUBLISHED] 2026-11-30 15:06 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SUMMARY]
+인공지능·빅데이터 플랫폼 전문기업 티쓰리큐(T3Q, 대표 박병훈)는 데이터 기반 디지털 전환(DX)·인공지능 전환(AX) 통합 플랫폼 ‘T3Q.EDPP V5.0’이 지난 25일 한국산업기술시험원(KTL)으로부터 소프트웨어 품질인증 최고등급인 GS(Good Software)인증 1등급을 획득했다고 30일 밝혔다.티쓰리큐는 AI·빅데이터 통합 플랫폼 ‘T3Q.ai’와 멀티모달 지능형 검색 플랫폼 ‘T3Q.search’에 이어 EDPP까지 품질인증을 확보하며 데이터·AI 전주기를 지원하는 플랫폼의 제품 신뢰성을 강화했다.EDPP(Ente
+---
+[TITLE] 달파, KAIST 김현우 교수 연구실과 손잡았다...인간 행동 예측 AI '소셜 월드모델' 공동연구
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209851
+[PUBLISHED] 2026-11-30 14:58 KST
+[SOURCE] 데일리시큐
+[TOPIC] 모델
+[SUMMARY]
+기업용 AI 기술 기업 달파가 KAIST 김재철AI대학원 김현우 교수 연구실(COCO Lab)과 연구 계약을 맺고 인간 행동을 예측하는 '소셜 월드모델' 공동연구에 나선다.달파는 KAIST 연구진의 인간·집단 행동 메커니즘 연구에 자사가 산업 현장에서 축적한 데이터와 AI 개발 역량을 결합해 행동 예측 및 시뮬레이션 기술을 고도화한다고 30일 밝혔다. 기업이 주요 의사결정을 내리기 전에 시장과 소비자의 반응을 미리 확인하도록 돕는 AI 기술을 강화하기 위한 행보다.소셜 월드모델은 사람의 의도와 선호, 구성원 간 관계와 상호작용을 바
+---
+[TITLE] 마크애니, KISA와 인도네시아서 ‘K-DID’ 세미나 성료
+[LINK] https://zdnet.co.kr/view/?no=20261130145626
+[PUBLISHED] 2026-11-30 14:56 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 모델, 보안, 규제
+[SUMMARY]
+[지디넷코리아]내부자 위협 관리(IRM) 전문기업 마크애니(대표 최고, 금동기)가 한국인터넷진흥원(KISA), 현지 자회사 마크애니 가네샤IT(PT MarkAny GaneshaIT Indonesia)와 함께 인도네시아 자카르타에서 K-DID(분산신원인증) 확산을 위한 3차 세미나를 공동 개최, 성황리에 마쳤다.이번 세미나에는 인도네시아 통신디지털부(KOMDIGI), 내무부 인구민원등록총국(Dukcapil), 국가사이버암호청(BSSN), 행정개혁부(MenPAN-RB), 국가개발기획부(Bappenas) 등 중앙정부 기관과 수메당군 등 지방정부, 현지 IT 기업 관계자가 참석했다.마크애니는 이날 K-DID 기반의 ▲SATSET 슈퍼앱 ▲전자문서 신뢰 플랫폼 eCert24(DCERT) ▲AI CCTV 솔루션 Vision 등 주요 서비스를 발표·시연하고, KISA 블록체인 실증사업 성과를 현지 기관과 기업에 공동 홍보했다.특히 스마랑시에 적용한 'SATSET' 슈퍼앱 사례가 주목받았다. 'S
+---
+[TITLE] 코오롱베니트, 2027년 상생형 AX 선도모델 상생기관 선정
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209845
+[PUBLISHED] 2026-11-30 14:32 KST
+[SOURCE] 데일리시큐
+[TOPIC] 모델
+[SUMMARY]
+코오롱베니트가 중소벤처기업부가 추진하는 '2027년 스마트공장 구축지원사업'의 상생형 AX(AI 전환) 선도모델 분야 상생기관으로 선정됐다.코오롱베니트는 주관기관인 한국생산성본부와 컨소시엄을 구성해 이번 사업에 참여한다고 30일 밝혔다.상생형 AX 선도모델 구축지원사업은 대기업이 보유한 제조 혁신 및 AI 역량을 활용해 중소·중견 제조기업의 AI 전환을 돕고, 그 성과를 공급망 전반으로 넓히는 사업이다. 2027년부터 사업 체계가 개편되면서 주관기관과 상생기관이 컨소시엄을 꾸려 공동 수행하는 방식으로 바뀌었다.코오롱베니트는 2026
+---
+[TITLE] 코오롱베니트, 내년도 제조 AX 사업 상생기관 선정...IT기업 대거 참여
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157912
+[PUBLISHED] 2026-11-30 13:45 KST
+[SOURCE] 테크M
+[TOPIC] 모델
+[SUMMARY]
+정부가 내년 중소·중견 제조기업 63곳의 AI 전환(AX)에 기업당 최대 12억원을 지원한다. 사업비는 정부, 대기업, 제조기업이 분담한다. 코오롱베니트와 LG CNS, 네이버클라우드, 포스코DX 등 국내 주요 IT기업들이 사업에 참여한다.코오롱베니트는 중소벤처기업부의 2027년 스마트공장 구축지원사업 중 상생형 AX 선도모델 분야 상생기관으로 선정됐다고 30일 밝혔다.중기부가 지난 23일 공고한 내년도 스마트공장 구축지원사업 예산은 2696억원이다. 이 중 상생형 AX 선도모델 분야는 정부가 사업비의 최대 40%를 지원하고 상생기
+---
+[TITLE] 구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인
+[LINK] https://www.etnews.com/20261130000308
+[PUBLISHED] 2026-11-30 13:40 KST
+[SOURCE] 전자신문
+[TOPIC] 모델
+[SUMMARY]
+인공지능(AI)이 AI 개발에 직접 참여해 기술 발전 속도를 높이는 재귀적 자기개선(RSI)이 현실화되고 있다. 구글 딥마인드는 최근 AI 모델 성능 향상과 개발 주기 단축 배경으로 자기개선 기술 발전을 지목했다. AI가 AI를 개발하는 선순환 구조가 강화되면서 글로벌 빅테크 간 기술 경쟁도 한층 치열해질 것으로 전망된다. 코레이 카바쿨루 구글 딥마인드 수석부사장(SVP)은 29일(현지시간) 영국 파이낸셜타임스(FT)와 인터뷰에서 “제미나이4
+---
+[TITLE] 캄보디아발 보이스피싱, 1년 만에 절반으로 '뚝'
+[LINK] https://zdnet.co.kr/view/?no=20261130123107
+[PUBLISHED] 2026-11-30 12:47 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 모델, 보안
+[SUMMARY]
+[지디넷코리아]출범 1주년을 맞은 한-캄보디아 코리아전담반이 70여 차례 합동 작전으로 초국가범죄 사범 289명을 검거하고 한국인 10명을 구조했다. 캄보디아 내 스캠 관련 한국인 납치, 감금 피해 신고는 약 93% 줄었고, 국내 보이스피싱 피해 건수와 피해액도 각각 49.3%, 58% 급감했다.경찰청은 이 같은 내용의 '한국인을 위한 한국-캄보디아 공동 전담반' 출범 1주년 성과를 30일 발표했다.코리아전담반은 지난해 8월 캄보디아에서 한국인 대학생이 사망하는 등 초국가범죄가 잇따르자 추진되기 시작했다. 정부는 같은 해 10월 외교부, 경찰청, 국가정보원 등 관계기관이 참여하는 정부합동대응팀을 현지에 파견했다. 이후 지난해 10월 27일 말레이시아 쿠알라룸푸르에서 열린 아세안 정상회의를 계기로 이재명 대통령과 훈 마넷 캄보디아 총리가 전담반 설치에 합의했다.같은 해 11월 양국 경찰청이 양해각서(MOU)를 체결했고, 외교부, 국가정보원, 경찰청 등 범정부 협력을 바탕으로 12월 정
+---
+[TITLE] 차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217921
+[PUBLISHED] 2026-11-30 11:33 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SUMMARY]
+중국 국영 통신사 차이나텔레콤이 화웨이의 AI 칩 8192개만으로 2850억개 매개변수를 갖춘 대규모 AI 모델을 학습했다고 밝혔다. 특히 동등한 연산 능력을 기준으로 엔비디아 칩 대비 학습 효율을 93%까지 끌어올렸다고 밝혀, 중국산 AI 반도체의 기술 경쟁력이 주목받고 있다.사우스차이나모닝포스트(SCMP)는 29일 차이나텔레콤 산하 싱천 AGI 연구소가 오픈웨이트 모델 '싱(Xing) 4.1 프리뷰(Preview)'의 사전학습에 화웨이의 '어센드(Ascend) 910C' 칩 8192개로 구성한 컴퓨팅 클러스터를 사용했다고 보도했
+---
+[TITLE] Claude와 내가 왜소행성 후보를 발견했다
+[LINK] https://news.hada.io/topic?id=38101&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 11:31 KST
+[SOURCE] GeekNews
+[TOPIC] 모델
+[SUMMARY]
+Claude와 함께 발견한 왜소행성 후보 는 크기 추정치 기준으로 태양, 행성, 위성을 포함한 태양계의 알려진 천체 중 약 50번째, 소행성체 중 약 27번째로 큼 칠레 Rubin Observatory의 2025년 관측 자료 에서 처음 흔적을 찾았으며, 분석 도중 출시된 Claude 모델 Fable 5.2 가 궤도 코드의 버그를 찾아 과거 관측 자료와 연결할 수 있었음 과거 공개 망원경 영상에 약 500억 개 궤도 를 대조해 관측과 맞는 하나를 찾았고, 2013~2019년 영상 13장과 2025년 관측을 잇는 12년 궤적 을 확보함 지름의 최선 추정치는 약 590km 이며 유력한 범위는 …
+---
+[TITLE] 딥브레인AI, 유해 딥페이크 생성부터 막는다…차단 근거까지 제공하는 ‘악의적 입력 필터’ 개발
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42946
+[PUBLISHED] 2026-11-30 09:50 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 보안
+[SUMMARY]
+생성형 인공지능(AI)의 악용을 막기 위해 유해 콘텐츠가 만들어진 이후 탐지하는 방식에서 벗어나 생성 요청 단계부터 차단하는 기술이 개발됐다.딥브레인AI(대표 장세영)는 유해 콘텐츠 생성을 유도하는 텍스트와 이미지를 사전에 차단하고 판정 근거까지 제공하는 ‘악의적 입력 필터’ 개발을 완료했다고 30일 밝혔다.생성형 AI 안전 엔진 ‘AI 가드(AI Guard)’의 구성 기술로 개발된 필터는 금지 표현 대조, 이미지 안전 분류, 소형언어모델(SLM) 기반 문맥 분석 등 다단계 검사를 수행한다. 국제공인시험기관의 시험에서도 차단 오차율
+---
+[TITLE] 구글 딥마인드 수장 “제미니 성능 도약, AI 자기개선 덕분”
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002108
+[PUBLISHED] 2026-11-30 09:42 KST
+[SOURCE] IT조선
+[TOPIC] 모델
+[SUMMARY]
+코라이 카부쿠오글루 구글 딥마인드 수석부사장이 인공지능(AI) 모델 ‘제미니’의 성능을 높이고 신모델 출시 간격을 단축한 배경으로 ‘재귀적 자기개선’을 꼽았다. AI가 스스로를 업그레이드해 그 성과를 다시 다음 단계의 개발에 반영하는 방식이다. 지난 8월 공동창업자 데미스 하사비스에 이어 딥마인드를 이끌게 된 카부쿠오글루는 파이낸셜타임스(FT)와의 인터뷰에서 "인공지능이 스스로를 업그레이드하는 '재귀적 자기개선'이 최근 성능 개선과 모델 출시 주기 단축의 비결이다"라고 말했다.또 그는 범용인공지능(AGI)을 가장 먼저 개발하는 것이
+---
+[TITLE] ‘저장만 하던 SSD의 반란’…KAIST, AI 연산까지 맡겨 온디바이스 AI 추론 속도 4.06배 높였다
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42943
+[PUBLISHED] 2026-11-30 09:33 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SUMMARY]
+인공지능(AI)의 문서 처리 연산을 GPU가 아닌 데이터가 저장된 솔리드 스테이트 드라이브(Solid State Drive, SSD) 내부에서 직접 수행해 온디바이스 AI(On-device AI)의 추론 성능을 획기적으로 높이는 기술이 국내 연구진에 의해 개발됐다.한국과학기술원(KAIST·총장 배충식)은 전기및전자공학부 정명수 교수(파네시아 대표이사) 연구팀이 저장장치와 GPU 사이의 데이터 이동 병목을 해소하는 연산 스토리지(Computational Storage) 아키텍처 ‘멤LLM(MemLLM)’을 개발했다고 30일 밝혔다.연
+---
+[TITLE] 전력·냉각·운영 새 기준 쓴다…네이버클라우드가 그리는 AI 팩토리 조건
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679895
+[PUBLISHED] 2026-11-30 08:00 KST
+[SOURCE] 블로터
+[TOPIC] 모델, 신기술
+[SUMMARY]
+인공지능(AI) 모델 학습과 추론에 필요한 연산량이 최근 급증하면서 데이터를 저장하고 연결하던 데이터센터 역시 전력과 데이터를 투입해 토큰을 생산하는 'AI 팩토리'로 진화하고 있다.이러한 흐름에 네이버클라우드는 10년 넘게 축적한 구축·운영 경험을 바탕으로 AI 팩토리 전환에 속도를 내고 있다. 특히 직접액체냉각(DLC)을 중심으로 한 냉각 기술부터 랙 단위 전력 공급 체계, AI 기반 운영 자동화까지 인프라 전반의 기준을 새롭게 정립하고 있다. GPU 랙당 200kW 시대…냉각·전력 인프라 전면 개편네이버클라우드는 이달 26일
+---
+[TITLE] ﻿선전 CHTF 2026에서 본 중국의 산업 대전환 [윤석빈의 Thinking]
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002090
+[PUBLISHED] 2026-11-30 06:00 KST
+[SOURCE] IT조선
+[TOPIC] 모델, 신기술
+[SUMMARY]
+글로벌 인공지능(AI) 경쟁의 무게중심이 이동하고 있다. 누가 더 뛰어난 AI 모델을 개발하느냐의 경쟁에서 누가 AI를 더 빠르게 현실 세계에 적용하고 산업적 가치로 전환하느냐의 경쟁으로 바뀌고 있다.세계적인 하드웨어 공급망과 제조 생태계를 갖춘 중국 선전(Shenzhen)에서 열린 ‘제28회 중국 국제하이테크 성과교역회(CHTF 2026)’는 이러한 변화를 생생하게 보여주는 현장이었다. 선전 국제회전센터의 광활한 전시장을 둘러보면서 가장 인상 깊었던 것은 개별 기술의 발전만이 아니었다. 반도체와 센서, 로봇, 데이터센터, 에너지,
+---
+[TITLE] Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous"
+[LINK] https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/
+[PUBLISHED] 2026-11-29 23:00 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SUMMARY]
+US philosopher Thomas Nagel, known for his essay "What Is It Like to Be a Bat?", calls any attribution of consciousness to AI systems "just ridiculous." The 89-year-old considers Anthropic's concern for Claude's well-being "completely idiotic." Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" appeared first on The Decoder .
+---
+[TITLE] AI's 22-minute archive find has historians wondering whether their math moment has arrived
+[LINK] https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/
+[PUBLISHED] 2026-11-29 19:14 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SUMMARY]
+GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .
+---
+[TITLE] 벤지오 "AI 위험 행동 줄면 오히려 경계해야"...'배신적 전환' 경고
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217913
+[PUBLISHED] 2026-11-29 18:12 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SUMMARY]
+'AI 대부'로 불리는 요수아 벤지오 몬트리올대학교 교수가 AI의 위험 행동이 줄어드는 것을 안전성 개선의 증거로 받아들여서는 안 된다고 경고했다. AI의 성능이 높아지면서 인간을 속이는 능력까지 발전할 수 있다며, 현재 모델 개발의 핵심 기술인 강화학습(RL)을 대체할 새로운 학습 방식이 필요하다고 주장했다.벤지오 교수는 지난 13일(현지시간) 공개된 AI 컨퍼런스 '더 커브 2026'의 대담 영상에서 AI가 인간의 통제를 벗어나는 과정에서 나타날 수 있는 '배신적 전환(Treacherous Turn)' 가능성을 언급했다. 이어
+---
+[TITLE] 트럼프, 초지능으로 美 국가 핵심 인프라 지킨다…범정부 사이버보안 역량 총동원
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42939
+[PUBLISHED] 2026-11-29 11:41 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 보안, 산업
+[SUMMARY]
+미국이 초지능(Super Intelligence·SI, AI)을 국가안보와 주요 인프라 보호를 위한 전략적 기술로 활용한다. 첨단 인공지능(AI) 모델을 기반으로 사이버보안 취약점을 선제적으로 식별하고 잠재적 위협을 차단하는 한편, 연방정부의 사이버보안 조직과 전문인력, 민간 기술기업의 역량을 결집하는 범정부 대응체계 구축에 나섰다.미국 백악관은 지난 25일(현지시간) 도널드 트럼프(Donald Trump) 대통령의 지시에 따라 연방정부 시스템 현대화와 사이버 방어 역량 강화, 국가 주요 인프라 보호를 위한 범정부 차원의 종합 대응
+---
+[TITLE] GS, 동해에 1.2기가와트급 AI 데이터센터 착공…대한민국 초대형 AI 인프라 시대 개막
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42936
+[PUBLISHED] 2026-11-29 10:57 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 산업
+[SUMMARY]
+대한민국 최초의 기가와트(GW)급 인공지능 데이터센터(AIDC) 메가프로젝트가 강원도 동해에서 첫발을 내디뎠다. 대규모 AI 컴퓨팅 인프라 확보를 넘어 지역의 전력 생산 기반과 산업 생태계를 연계하고, 일자리 창출과 미래 산업 육성을 통해 지역 균형발전의 새로운 성장 모델을 구축한다는 구상이다.GS그룹은 28일 강원도 동해시 북평제2일반산업단지에서 이재명 대통령과 허태수 GS그룹 회장, 정부·국회·산업계·학계 관계자 및 지역주민 등 270여명이 참석한 가운데 1.2GW 규모의 AIDC 착공식을 개최했다. 이날 이 대통령은 "동해 A
+---
+[TITLE] "AI 연산 패러다임 바꿀까"...오픈AI, 행렬 곱셈의 수학적 한계 규명에 도전
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42934
+[PUBLISHED] 2026-11-29 09:39 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SUMMARY]
+인공지능(AI)이 인간의 지식을 학습하고 활용하는 수준을 넘어 현대 컴퓨팅의 근간을 이루는 수학적 난제에 도전하고 있다.오픈AI(OpenAI)가 AI 모델 학습과 추론, 슈퍼컴퓨팅, 과학 시뮬레이션의 기반이 되는 행렬 곱셈(Matrix Multiplication)의 계산 복잡도 지수가 정확히 9/4(2.25)라는 주장을 담은 연구 결과를 공개했다. 이는 오랜 기간 세계 수학자와 컴퓨터과학자들이 연구해 온 행렬 곱셈의 이론적 계산 한계에 관한 것으로, 독립적인 학계 검증을 통과한다면 현대 컴퓨터과학의 역사적 성과가 될 수 있다.연구진
+---
+[TITLE] 수학적 난제에 도전하는 프런티어 AI…인류의 디지털 암호체계까지 흔들 수 있나
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42933
+[PUBLISHED] 2026-11-29 09:14 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 보안, 신기술
+[SUMMARY]
+인공지능(AI)의 수학적 추론 능력이 인간이 오랫동안 해결하지 못한 난제에 도전하는 수준으로 발전하면서 현대 디지털 문명의 근간을 이루는 암호체계의 안전성에도 새로운 우려가 제기되고 있다.그동안 현대 암호체계에 대한 가장 큰 기술적 위협으로 양자컴퓨터가 지목돼 왔지만, 프런티어 AI가 기존 수학적 가정을 뒤흔드는 새로운 증명이나 알고리즘을 발견할 경우 암호학계가 예상했던 보안 위협의 시간표가 앞당겨질 수 있다는 분석이다.AI의 최근 수학적 연구 성과가 사이버보안에 미칠 영향을 조명하며, 주요 AI 연구기관이 암호학과 관련된 새로운
+---
+[TITLE] K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42932
+[PUBLISHED] 2026-11-29 08:51 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SUMMARY]
+SK AI위원회가 인공지능(AI) 반도체부터 인프라, 모델, 서비스, 애플리케이션까지 기업 간 기술·사업 역량을 결집해 고객 가치 창출과 수익, 인프라 재투자로 이어지는 ‘AI 플라이휠(AI Flywheel)’ 구축에 나선다.SK AI위원회(위원장 유영상)는 지난 27일 서울 워커힐 호텔에서 ‘K-AI 얼라이언스 서울 밋업 2026(K-AI Alliance Seoul Meetup 2026)’을 개최했다고 29일 밝혔다.지난 2023년 2월 SK텔레콤 주도로 7개 기업이 참여해 출범한 K-AI 얼라이언스는 현재 54개 회원사로 확대됐
+---
+[TITLE] Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI
+[LINK] https://siliconangle.com/2026/11/28/predictions-2027-and-beyond-amazons-werner-vogels-on-the-human-advantage-in-ai/
+[PUBLISHED] 2026-11-29 02:51 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 모델
+[SUMMARY]
+The next phase of artificial intelligence will be judged by how much useful capability it puts in the hands of people, and whether organizations can afford, secure and control that capability over time. Model intelligence is one part of that equation. The architecture surrounding it will determine how much of the promise becomes productive work. […] The post Predictions 2027 and beyond: Amazon’s Werner Vogels on the human advantage in AI appeared first on SiliconANGLE .
+---
+[TITLE] Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"
+[LINK] https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/
+[PUBLISHED] 2026-11-28 23:45 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SUMMARY]
+Terence Tao outlines his vision of "Big Math" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies "toxic waste," saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic was
+---
+[TITLE] Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+[LINK] https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
+[PUBLISHED] 2026-11-28 23:00 KST
+[SOURCE] TechCrunch
+[TOPIC] 모델, 보안
+[SUMMARY]
+Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
+---
+[TITLE] Google Deepmind's "Humanity's First Exam" shows top AI models still fail simple everyday tasks under repeated runs
+[LINK] https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/
+[PUBLISHED] 2026-11-28 20:12 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SUMMARY]
+Google Deepmind tests the reliability of 18 AI models with "Humanity's First Exam." Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's "Humanity's First Exam" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder .
+---
+[TITLE] 사카나 AI, 30B급 추론 모델 '나마즈 스몰' 공개...웹 검색서 120B 모델 압도
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217892
+[PUBLISHED] 2026-11-28 16:38 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SUMMARY]
+일본의 사카나 AI가 엔비디아의 오픈 모델을 기반으로 웹 검색과 장문서 이해 능력을 강화한 소형 추론 모델을 공개했다. 자체 평가에서 매개변수가 4배 많은 엔비디아 모델의 평균 성능을 넘어섰으며, 기업의 자체 서버에서도 운영할 수 있도록 개발했다.사카나 AI는 25일 공식 블로그를 통해 300억개 매개변수 규모의 추론 모델 '사카나 나마즈 스몰(Sakana Namazu Small)'을 공개했다.엔비디아의 '네모트론 3 나노(Nemotron 3 Nano)' 사전 학습 모델을 기반으로 추가 사전 학습과 사후 학습을 독자적으로 진행했다.
+---
+[TITLE] 전력·산업 현장 제어 장비에 보안 권고…히타치에너지 RTU500 6개 계열 영향
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209809
+[PUBLISHED] 2026-11-28 11:24 KST
+[SOURCE] 데일리시큐
+[TOPIC] 모델, 보안
+[SUMMARY]
+캐나다 사이버보안센터가 11월 25일 히타치에너지(Hitachi Energy)의 산업제어 장비 ‘RTU500’ 시리즈에 대한 보안 권고를 공개했다. 대상은 장비의 통신 처리 모듈(CMU) 펌웨어다. 계열별로 12.7.8, 13.5.4, 13.6.3, 13.7.8, 13.8.2, 13.9.1 이하가 영향을 받는다.RTU500은 현장 설비의 상태를 원격으로 수집하고 제어하는 데 쓰이는 장비다. 같은 모델을 쓰더라도 설치 시기와 운영 환경에 따라 펌웨어 계열이 다를 수 있다. 캐나다 권고 본문에는 개별 취약점 번호와 심각도 점수, 수정
+---
+[TITLE] NIPA, AI 인재 양성 방향 전환…산업 현장 문제 해결·성과 중심으로
+[LINK] https://byline.network/2026/11/1126-5/
+[PUBLISHED] 2026-11-27 19:04 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 모델, 산업, 규제
+[SUMMARY]
+정보통신산업진흥원(NIPA)이 산업 현장에서 AI를 활용해 실질적인 업무 개선과 성과를 낼 수 있도록 인재 양성 정책을 개편한다. 대한제강과 삼양사 등은 재직자 교육을 통해 생산 공정 개선과 비용 절감 성과를 거뒀으며, 충북대는 중소 제조기업과 대학생을 연계한 산학협력 모델을 운영했다. 기업과 학계는 일회성 교육보다 현장 실증과 중장기 지원을 확대하고, 기업의 매출·이익 등 실질적인 성과를 중심으로 정책을 평가해야 한다고 제언했다.
+---
+[TITLE] AI 활용 늘수록 비용·보안 고민...관리 수요 공략 나선 IT기업들
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157887
+[PUBLISHED] 2026-11-27 18:12 KST
+[SOURCE] 테크M
+[TOPIC] 모델, 보안
+[SUMMARY]
+기업들이 AI 활용 범위를 넓히면서 데이터를 보호하거나 비용을 관리할 수 있는 제품들이 등장하고 있다. 사내 데이터센터나 개인 PC에서 AI를 구동하거나 부서별 AI 모델 이용 권한과 지출 한도를 설정할 수 있는 제품 등이 여기에 속한다.27일 마이크로소프트(MS)가 공개한 시장조사기관 IDC 연구 결과에 따르면 기업 리더의 66%가 AI로 상당하거나 혁신적인 성과를 거뒀다고 응답했다. 하지만 이를 여러 사업 부문으로 확산하고 있는 기업은 48%에 그쳤다. 이번 조사에는 세계 28개 산업 분야 IT·비즈니스 고위 관계자 5200여명
+---
+[TITLE] 퀀텀에이아이·스퀘어원, 음성 AI 기술협력 MOU…AICC ‘순이’ 음성 합성 고도화
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42925
+[PUBLISHED] 2026-11-27 16:34 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 산업
+[SUMMARY]
+퀀텀에이아이(대표 최성집)가 포항공과대학교(POSTECH) 연구실 창업 음성 인공지능(AI) 스타트업 스퀘어원(대표 서영주)과 ‘음성 AI 기술협력 및 AI 컨택센터(AICC) 업무 제휴 협약’을 체결했다고 27일 밝혔다.이번 협약에 따라 퀀텀에이아이는 스퀘어원이 보유한 음성 생성 기술 ‘카멜레온’을 자사 AICC 솔루션 ‘순이(sooni)’에 적용한다. 이를 통해 기존 오픈모델 기반으로 운영하던 텍스트 음성 변환(TTS) 기술을 ‘카멜레온’ 기반의 고도화된 음성 합성 체계로 전환할 계획이다.스퀘어원의 ‘카멜레온’은 빠른 응답 속도
+---
+[TITLE] A New Breed of Chip Runs AI Models Using Waves of Light
+[LINK] https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/
+[PUBLISHED] 2026-11-27 16:00 KST
+[SOURCE] WIRED
+[TOPIC] 모델, 신기술
+[SUMMARY]
+German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.
+---
+[TITLE] Mozilla Partners with Mistral to Bring Open-Weight AI Models to Firefox Smart Window
+[LINK] https://www.infoq.com/news/2026/11/mozilla-mistral-ai-smart-window/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-27 15:58 KST
+[SOURCE] InfoQ
+[TOPIC] 모델
+[SUMMARY]
+Mozilla has partnered with Mistral AI to offer Mistral Small 4, an open-weight model, in Firefox's Smart Window AI assistant, now in beta. It is recommended for users in France, the US and Canada. Users can choose among several models, and Mistral agreed to zero data retention. Beta feedback is mixed. By Daniel Curtis
+---
+[TITLE] KT스카이라이프 해킹…고객 휴대전화번호·관리번호 7만여 건 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209852
+[PUBLISHED] 2026-11-30 15:09 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+KT의 위성방송 자회사인 KT스카이라이프가 해킹 공격을 받아 고객 개인정보 7만여 건이 유출됐다. 고객 휴대전화번호와 내부 고객관리번호뿐 아니라 일부 고객의 성명과 주소까지 외부로 유출된 것으로 파악됐다.KT스카이라이프는 30일 공식 홈페이지를 통해 지난 27일 업무시스템에 대한 외부의 비인가 접근이 발생해 고객 개인정보가 유출됐다고 밝혔다. 회사는 개인정보보호위원회 등 관계기관에 신고하고 정확한 침해 경위와 유출 원인을 조사하고 있다.■ 업무시스템 해킹…고객관리번호와 휴대전화번호 유출현재까지 파악된 유출 정보는 고객관리번호와 휴대
+---
+[TITLE] Why the current security turmoil is CISOs’ best opportunity in years
+[LINK] https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/
+[PUBLISHED] 2026-11-30 15:00 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안
+[SUMMARY]
+Looking at recent headlines and news coverage, it is no wonder that many CISOs are feeling under pressure. Faced with the current tsunami of security breaches, supply chain issues, AI hacking tools, and the seemingly endless critical vulnerabilities, those of us working in cybersecurity have the following options open to us: 1) We can despair and question our choice of career and why we didn’t pick something less stressful like lion taming, or 2) We … More → The post Why the current security tur
+---
+[TITLE] 금융권 해킹, 거래소까지 번져…상장공시시스템 뚫려 138명 정보유출
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217942
+[PUBLISHED] 2026-11-30 14:56 KST
+[SOURCE] AI타임스
+[TOPIC] 보안, 규제
+[SUMMARY]
+금융권 해킹이 이어지는 가운데 한국거래소(KRX)에서도 악성코드 공격으로 일부 상장사 공시담당자의 개인정보가 노출되는 사고가 발생했다.30일 한국거래소에 따르면 지난 27일께 상장공시시스템에 악성코드가 삽입돼 등록된 개인정보 일부가 유출된 사실이 확인됐다.상장공시시스템은 상장사가 공시를 올리는 시스템으로 공시담당자 이름, 회사 연락처 등 138명의 개인정보가 노출된 것으로 전해졌다. 거래소 측은 파일이나 자료가 외부로 빠져 나가지는 않았지만 사용자 정보를 조회한 흔적이 확인된 것으로 알려졌다.거래소는 접근 경로를 차단하고 시스템 취
+---
+[TITLE] 엔키화이트햇, 공모가 1만6500원 확정…AI 모의해킹 기술로 코스닥 입성
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209850
+[PUBLISHED] 2026-11-30 14:52 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+오펜시브 사이버보안 전문기업 엔키화이트햇(대표 이성권)이 기관투자자 대상 수요예측에서 933.57대 1의 경쟁률을 기록하며 최종 공모가를 희망 공모가 범위 최상단인 1만6500원으로 확정했다. 최근 인공지능(AI)을 활용한 사이버공격이 확산하고 기업들의 선제적 보안 취약점 검증 수요가 커지는 가운데, 엔키화이트햇은 코스닥 상장을 발판으로 AI 기반 모의해킹 자동화 사업과 해외 시장 진출에 속도를 낼 계획이다.엔키화이트햇은 지난 11월 20일부터 26일까지 진행한 기관투자자 대상 수요예측에 국내외 기관투자자 1920곳이 참여했다고 3
+---
+[TITLE] 랜섬웨어 차단 솔루션 앱체크, 일본 'ASPIC AI·클라우드 어워드' 사회공헌상 수상
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209848
+[PUBLISHED] 2026-11-30 14:48 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+체크멀의 안티랜섬웨어 솔루션 '앱체크(AppCheck)'가 일본에서 열린 제19회 'ASPIC AI·클라우드 어워드 2026'에서 사회공헌상을 받았다.체크멀은 핵심 업무용 ASP·SaaS 부문에서 이 상을 수상했다고 30일 밝혔다. 지난 2023년 같은 시상식에서 장려상을 받은 데 이은 두 번째 수상이다.ASPIC AI·클라우드 어워드는 일본 클라우드 산업협회(ASPIC)가 주최하고 일본 총무성 등이 후원하는 행사다. 사회에 유익하고 안전한 AI·클라우드 서비스를 보급하고 시장을 넓히기 위해 2007년 만들어졌으며, 지금까지 누적
+---
+[TITLE] Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+[LINK] https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+[PUBLISHED] 2026-11-30 14:46 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SUMMARY]
+A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) SSH implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. "An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2
+---
+[TITLE] Building a SOC team that stays means giving analysts a career path
+[LINK] https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/
+[PUBLISHED] 2026-11-30 14:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안
+[SUMMARY]
+In this Help Net Security video, Doron Davidson, General Manager of CyberProof, explains how to build a SOC team people stay on. He says retention is not mainly an HR problem. Analysts leave when they stop learning, stop growing, or lose trust in management. Davidson describes three stages. First, in traditional SOCs, give people a career path with routes into threat hunting, detection engineering, DFIR, and consulting. CyberProof sees attrition of 8% to 16%, and … More → The post Building a SOC
+---
+[TITLE] 보이스아이, 'SGA브이이'로 사명 변경...그룹 계열사와 사업 시너지 강화
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209843
+[PUBLISHED] 2026-11-30 14:23 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+SGA솔루션즈는 자회사 보이스아이가 'SGA브이이(SGAVE)'로 사명을 변경한다고 30일 밝혔다.이번 사명 변경은 회사 이름에 그룹명인 SGA를 반영해 브랜드 통일성을 높이고, 계열사 간 사업 시너지를 내기 위해 추진됐다. SGA브이이는 자체 보유한 정보접근성 기술에 SGA솔루션즈를 비롯한 그룹 계열사의 보안 및 IT 역량을 결합해 새로운 사업 기회를 발굴할 계획이다.SGA브이이는 국내 기술 표준인 '시각장애인용 AD 2차원 바코드'를 기반으로 한 음성변환 바코드 '보이스코드' 사업을 주력으로 펼치고 있다. 이용자가 종이 문서에
+---
+[TITLE] SK쉴더스-법무법인 동인, 업무협약 체결...보안 사고 분석부터 법률 대응까지 일원화
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209842
+[PUBLISHED] 2026-11-30 13:59 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+SK쉴더스가 법무법인 동인과 손을 잡고 사이버 침해사고의 기술적 분석부터 법률 분쟁 대응까지 아우르는 협력 체계를 구축한다.SK쉴더스는 법무법인 동인과 개인정보 침해 및 영업비밀·핵심기술 유출 사고에 공동 대응하기 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.최근 국내 기업을 노린 해킹과 정보 유출 위협은 빠르게 늘고 있다. 과학기술정보통신부가 발표한 'AI 시대, 해킹동향 및 대응방향' 보고서에 따르면 올해 1월부터 10월까지 발생한 국내 사이버 침해사고는 2,587건으로, 지난해 같은 기간보다 31.4% 증가했다. 사고가
+---
+[TITLE] SK쉴더스, 보험사 이어 로펌과 맞손...해킹 사고 대응 범위 확대
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157910
+[PUBLISHED] 2026-11-30 13:47 KST
+[SOURCE] 테크M
+[TOPIC] 보안, 규제
+[SUMMARY]
+SK쉴더스가 로펌과 손을 잡고 해킹 피해 기업에게 제공하는 보안 서비스에 법률 자문 서비스를 연계한다. SK쉴더스는 법무법인 동인과 개인정보 침해 및 영업비밀·핵심기술 유출 사고에 공동 대응하기 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.해킹 사고가 발생하면 SK쉴더스가 디지털 포렌식을 통해 침투 경로와 사고 원인, 피해 범위를 파악하고 동인이 규제기관 조사와 행정제재, 기술유출 관련 민·형사소송 등 법률 대응을 담당한다. 사고 수습 이후에는 SK쉴더스의 보안 컨설팅과 관리형 탐지·대응(MDR) 서비스를 연계한다.SK쉴더스는
+---
+[TITLE] 한국거래소 이어 금융투자협회도 해킹 공격…금감원 신고, 피해 여부 조사
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209841
+[PUBLISHED] 2026-11-30 13:46 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+한국거래소에 이어 금융투자협회도 외부 해킹 공격의 표적이 됐다. 국내 자본시장의 주요 기관을 대상으로 비슷한 시기에 사이버공격이 발생하면서 금융권 전반의 정보보호체계에 대한 점검 필요성이 커지고 있다.금융투자협회는 지난 27일부터 주말 사이 외부 해킹 공격 시도를 확인하고 금융감독원에 신고했다. 협회는 시스템 전반에 대한 보안점검을 진행하고 있으며 실제 시스템 침해와 개인정보 유출 여부는 아직 확인되지 않았다.◇ AI 활용 공격 추정…구체적인 공격 기법은 확인 안 돼이번 공격에는 인공지능(AI) 기술이 활용됐을 가능성이 제기됐다.
+---
+[TITLE] SK쉴더스-법무법인 동인, 정보 유출 공동 대응…포렌식부터 소송까지
+[LINK] https://www.etnews.com/20261130000312
+[PUBLISHED] 2026-11-30 13:46 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 규제
+[SUMMARY]
+SK쉴더스가 법무법인 동인과 기업의 개인정보·영업비밀·핵심기술 유출 사고에 공동 대응한다. SK쉴더스는 사고 원인과 피해 범위를 분석하고, 동인은 규제기관 조사와 민·형사소송 대응을 맡는다. SK쉴더스는 동인과 사이버 침해사고 공동 대응 체계를 구축하기 위한 업무협약을 체결했다고 30일 밝혔다. 사고가 발생하면 SK쉴더스가 디지털 포렌식을 통해 침투 경로와 유출 범위를 파악한다. 동인은 개인정보보호·기술유출 대응센터(ITP센터)를 중심으로 개인
+---
+[TITLE] 3년 새 매출 4.5배…라온시큐어 '화이트햇'에 쏠리는 눈
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679984
+[PUBLISHED] 2026-11-30 13:35 KST
+[SOURCE] 블로터
+[TOPIC] 보안
+[SUMMARY]
+기업들의 보안 투자 기조가 사후 대응에서 사전 예방으로 이동하면서 라온시큐어의 화이트햇 컨설팅 사업이 존재감을 키우고 있다. 전체 실적이 주춤한 가운데서도 선제적 보안 점검 수요에 힘입어 견조한 성장세를 이어가는 모습이다. 라온시큐어는 여기에 구독형 모의해킹과 인공지능(AI) 기반 솔루션을 더해 고객층 확대와 업무 효율화를 동시에 추진하고 있다. 3년 새 매출 비중 6.6%→20.2%30일 금융감독원 전자공시시스템에 따르면 라온시큐어의 올해 3분기 연결기준 화이트햇 컨설팅 매출은 26억원으로 전년 동기 대비 28.7% 증가했다. 같
+---
+[TITLE] 인천시, 국정원과 '보안 협력' 확대…2027년 업무협약 추진 계획
+[LINK] https://www.etnews.com/20261130000285
+[PUBLISHED] 2026-11-30 13:14 KST
+[SOURCE] 전자신문
+[TOPIC] 보안
+[SUMMARY]
+인천광역시가 37개 기관과 인공지능(AI)을 악용한 해킹에 공동 대응한다. 30일 인천시에 따르면 시는 지난 27일 국가정보원 지부와 송도 미추홀타워에서 '2026년 인천지역 사이버보안 협의회'를 열고 기관 간 보안정보 공유와 협력 확대 방안을 논의했다. 이번 협의회에는 인천시와 군·구, 시 산하 공사·공단 및 출자·출연기관, 해양경찰청, 재외동포청, 인천시교육청, 인천국제공항공사, 인천항만공사 등 37개 기관의 사이버보안·AI 업무 담당자와
+---
+[TITLE] 일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217933
+[PUBLISHED] 2026-11-30 12:28 KST
+[SOURCE] AI타임스
+[TOPIC] 보안, 규제
+[SUMMARY]
+일본 기업을 겨냥한 사이버 공격이 AI의 발전과 함께 급증하고 있다. 올해 일본 기업의 잠재적 개인정보 유출 규모가 6억건을 넘어선 것으로 추산된 가운데, 인구당 사이버 공격 발생 건수도 미국을 추월했다.파이낸셜타임스(FT)는 29일(현지시간) 일본에서 지난 9월부터 사이버 공격이 급증하면서 주요 기업들의 개인정보 유출과 서비스 중단 사태가 잇따르고 있다고 보도했다.일본 MM종합연구소에 따르면 10월 신고된 사이버 사고는 193건으로 전월 대비 138% 증가했으며, 6월의 4배를 넘어섰다.MST 파이낸셜의 데이비드 깁슨 수석 연구
+---
+[TITLE] KISA, 화이트햇스쿨 5기 멘토 모집
+[LINK] https://zdnet.co.kr/view/?no=20261130120651
+[PUBLISHED] 2026-11-30 12:08 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안
+[SUMMARY]
+[지디넷코리아]한국인터넷진흥원(KISA)이 중급 화이트해커 양성에 함께할 차세대 보안리더 양성 과정인 '화이트햇스쿨(WHS)' 제5기 신규멘토를 모집한다.KISA는 이 같은 내용의 공고를 최근 게시했다.모집 대상은 정보보안 분야 진출을 희망하는 청년 대상의 중급 화이트해커 양성에 함께할 멘토다.지원을 희망하는 사람은 WHS 제5기 신규멘토 지원서, 멘토 자기소개서, 추천서(선택)를 제출하면 된다.자기소개서는 자유양식으로, 멘토 역할에 적합한 자기소개, 지원사유, 교육활동 의지·열정이 드러나도록 작성해야 한다. 주요 사회경력·프로젝트·교육 경력 및 경험 중 핵심 사례를 중심으로 서술하고, 희망 과목 및 교육생 눈높이에 맞춘 강의·멘토링·운영 방향을 기재한다.정보보안 분야 전문가 및 교육 멘토로서 예비 화이트해커를 지도할 때 중요하게 생각하는 '보안 윤리 및 준법 정신'을 설명하고, 이를 실천한 구체적인 사례를 작성해야 한다.추천서는 추천인의 성함, 직위, 소속, 피추천인과의 관계, 연
+---
+[TITLE] KISA, 불법스팸 방지 안내서 개정…"매출 최대 6% 과징금 주의"
+[LINK] https://zdnet.co.kr/view/?no=20261130092942
+[PUBLISHED] 2026-11-30 12:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안
+[SUMMARY]
+[지디넷코리아]한국인터넷진흥원(KISA)이 불법스팸 전송에 이용되는 서비스를 운영하는 사업자에게 전송 즉시 중단과 위반 전송자 제재 기준을 구체적으로 제시했다.KISA는 방송미디어통신위원회와 함께 '불법스팸 방지를 위한 정보통신망법 안내서' 제8차 개정본을 발간했다고 30일 밝혔다.개정본은 10월 1일 시행된 개정 정보통신망법의 의무를 사업자가 정확히 이해하고 지키도록 만들었다. 3월 12일 국회 본회의를 통과한 이 법은 불법스팸 전송자와 방지 의무를 어긴 정보통신서비스 제공자에게 관련 매출의 최대 6%를 과징금으로 부과하도록 했다. 그동안 불법스팸 제재는 3000만원 이하 과태료 수준이었다.방미통위는 9월 9일 전체회의에서 과징금 기준을 담은 시행령과 고시를 의결했다. 위반 중대성을 보통, 중대, 매우 중대 3단계로 나누고 관련 매출의 1%~6%를 과징금으로 매긴다. 관련 매출을 산정하기 어려우면 1억원~20억원을 기준금액으로 삼는다.최근 3년 안에 과징금 처분을 받았다면 1회는 
+---
+[TITLE] 일본 발전사 제라, 시스템 무단 접근으로 정보 428건 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209840
+[PUBLISHED] 2026-11-30 11:31 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+일본 발전기업 제라(JERA)가 자사가 사용하는 시스템에서 정보 428건이 외부로 유출됐다고 11월 29일 밝혔다. 회사가 무단 접근에 따른 정보 유출을 확인한 시점은 전날 오후 11시께다.제라가 공개한 428건은 유출된 정보의 건수다. 어떤 자료가 빠져나갔는지, 개인정보가 포함됐는지는 첫 공지에서 밝히지 않았다. 최초 침입 시점과 피해 인원도 공개되지 않았다.전력 공급에는 차질이 없었다. 제라는 무단 접근을 확인한 직후 피해 확산 방지 조치를 취했으며, 이번 사고로 시스템 장애가 발생하거나 발전설비 운전이 영향을 받은 사실은 없다
+---
+[TITLE] 드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217926
+[PUBLISHED] 2026-11-30 11:22 KST
+[SOURCE] AI타임스
+[TOPIC] 보안, 규제
+[SUMMARY]
+AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(FORTE) v1.0'을 소개한다.드위치는 최근 한국인터넷진흥원(KISA)의 '2026년 AI 보안 유망기업 육성 지원사업' 최종평가에서 1위를 기록했으며, 질병관리청과 국세청 등
+---
+[TITLE] [테크M 피플] 창업 경험에 기술 전문성까지...'보안 전문가' 차명훈, 닥사 이끌 적임자로 낙점
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157906
+[PUBLISHED] 2026-11-30 10:51 KST
+[SOURCE] 테크M
+[TOPIC] 보안, 규제
+[SUMMARY]
+디지털자산거래소 공동협의체(DAXA, 닥사)가 차명훈 코인원 대표를 제3대 의장으로 맞이한다. 국내 가상자산 시장의 제도권 편입이 가속화되는 가운데 자율규제 체계 고도화와 이용자 보호, 거래소 간 이해관계 조율 등 해결해야 할 과제가 산적해 있다. 특히 디지털자산기본법 제정 논의가 본격화하면서 거래소 업계의 목소리를 하나로 모으고 산업의 지속 가능한 성장 기반을 마련하는 것이 차명훈 신임 의장의 핵심 과제로 꼽힌다.30일 닥사는 임시운영위원회를 거쳐 코인원을 차기 의장사로 선임했다. 이에 따라 차명훈 대표는 오세진 2대 의장에 이어
+---
+[TITLE] 티맥스소프트, 'AI X 소프트웨이브'서 개발·운영·현대화 아우른 컨티뉴엄 AI 소개
+[LINK] https://www.etnews.com/20261130000188
+[PUBLISHED] 2026-11-30 10:48 KST
+[SOURCE] 전자신문
+[TOPIC] 보안
+[SUMMARY]
+티맥스소프트가 다음달 2일부터 4일까지 서울 삼성동 코엑스 A홀에서 열리는 대한민국 소프트웨어 대전, 'AI X 소프트웨이브 2026'에 참가해 엔터프라이즈 AI 플랫폼 '컨티뉴엄 AI(Continuum AI)'를 소개한다. 'AI X 소프트웨이브'는 2016년부터 개최해 온 국내 최대 규모의 소프트웨어(SW) 전문 비즈니스 전시회다. 올해로 11회째를 맞았다. AI로 펼쳐진 혁신의 흐름을 짚어보고, AI SW, 데이터, 클라우드, 보안 등 첨
+---
+[TITLE] SK쉴더스·동인, 사이버 침해사고 공동 대응
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002091
+[PUBLISHED] 2026-11-30 10:39 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 규제
+[SUMMARY]
+SK쉴더스는 법무법인 동인과 개인정보 침해 및 영업비밀·핵심기술 유출 사고에 공동 대응하기 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.과학기술정보통신부에 따르면 올해 1~10월 국내 사이버 침해사고는 2587건으로 전년 동기 대비 31.4% 증가했다. 사이버 공격으로 개인정보나 기업의 핵심기술이 유출되면 사고 원인 규명뿐 아니라 법률 대응과 재발 방지 대책도 마련해야 한다.양사는 SK쉴더스의 사이버보안 역량과 동인의 법률 전문성을 결합해 기업의 사고 대응을 지원한다. 동인이 최근 신설한 개인정보보호·기술유출 대응센터(ITP센
+---
+[TITLE] KT텔레캅, 취약계층에 응급안전장비 기증
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002097
+[PUBLISHED] 2026-11-30 10:32 KST
+[SOURCE] IT조선
+[TOPIC] 보안
+[SUMMARY]
+KT그룹의 보안 전문기업 KT텔레캅은 취약계층의 안전을 지원하기 위해 보건복지부에 응급안전안심서비스 장비를 기증했다고 30일 밝혔다.지난주 정부세종청사에서 열린 기증식에는 보건복지부와 한국사회보장정보원, KT텔레캅, KT그룹희망나눔재단 관계자들이 참석했다.기증 물품은 응급호출기 3000여대와 응급안전안심장비 17세트다. 장비는 보건복지부가 선정한 응급안전안심서비스 중점관리 대상 가구에 순차적으로 보급된다. 화재나 낙상 등 응급상황이 발생했을 때 신속한 대응과 구조 활동을 돕는 데 활용된다.김대승 KT텔레캅 기업고객본부장은 “이번 장
+---
+[TITLE] 한국거래소 해킹…상장공시시스템에 악성코드 삽입, 138명 개인정보 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209837
+[PUBLISHED] 2026-11-30 10:08 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+국내 자본시장의 핵심 인프라를 운영하는 한국거래소(KRX)가 해킹당했다. 상장공시시스템에 악성코드가 삽입되면서 138명의 개인정보가 외부로 유출됐다. 상장기업의 주요 경영정보를 다루는 시스템에서 발생한 침해사고라는 점에서 개인정보 유출뿐 아니라 공시정보의 무결성과 시스템 접근권한에 대한 철저한 조사가 필요한 상황이다.한국거래소는 30일 홈페이지 공지를 통해 지난 27일께 상장공시시스템에 악성코드가 삽입돼 시스템에 보유하고 있던 개인정보 일부가 외부로 유출된 사실을 확인했다고 밝혔다.현재까지 확인된 피해 인원은 138명으로, 유출된
+---
+[TITLE] 한국거래소 상장공시시스템 뚫렸다… 138명 개인정보 유출
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002109
+[PUBLISHED] 2026-11-30 09:48 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 규제
+[SUMMARY]
+한국거래소 상장공시시스템에 악성코드가 삽입돼 138명의 이름과 회사 전화번호 등 개인정보가 유출됐다.30일 한국거래소는 지난 27일 상장공시시스템에 악성코드가 삽입돼 등록·보유 중인 개인정보 일부가 유출된 사실을 확인했다고 밝혔다.유출된 정보는 이름과 회사 전화번호 등 2개 항목이다. 거래소는 유출이 확인된 정보주체 138명이다. 유출이 확인된 이들에게 이메일 등 개별통보를 진행하고 있다.거래소는 이상행위를 인지한 즉시 해당 접근경로의 접속을 차단하고 관련 로그를 보존하는 한편, 상장공시시스템의 취약점을 점검하고 보완 조치를 실시했
+---
+[TITLE] 직원 깃허브 계정에서 시작된 원패스워드 침해 사고…내부 소스코드 포함돼
+[LINK] https://www.itworld.co.kr/article/4254255/1password-데이터-유출-사고에는-일부-고객-정보와-내부-소스.html
+[PUBLISHED] 2026-11-30 09:40 KST
+[SOURCE] ITWorld Korea
+[TOPIC] 보안
+[SUMMARY]
+비밀번호 관리자 업체 원패스워드(1Password)가 일부 사용자의 계정 기록과 비공개 저장소의 소스코드를 모두 도난당한 뒤, 고객의 비밀번호 보관함은 안전하다며 안심시키고 있다. 원패스워드는 직원의 사내 깃허브 계정이 침해됐다는 정황을 포착한 11월 19일 조사에 착수했다고 밝혔다 . 공격자는 침해한 계정으로 소스코드에 접근하고 백엔드 서비스에 악성 코드를 심었다. 악성 코드는 일부 사용자의 ‘관리 데이터’를 내려받았으며, 원패스워드는 고객 이름과 이메일 주소, 계정 및 사용자 ID, 계정 생성 시점과 마지막 로그인 시점, 공개 키, 보안 원격 비밀번호 프로토콜 매개변수, 내부 구조와 관련된 기타 비밀이 아닌 계정 메타데이터가 여기에 포함된다고 설명했다. 일부 고객에게 보낸 이메일 링크에 쓰인 프로비저닝 초대 수락용·계정 복구용 토큰도 함께 탈취됐다. 다만 원패스워드는 토큰만으로는 계정에 접근할 수 없으며, SSO 로그인이나 사용자의 등록된 이메일 주소로 발송되는 6자리 확인 코드
+---
+[TITLE] 공개 접근 가능한 데이터베이스에서 약 20억 건의 인증 정보 노출
+[LINK] https://news.hada.io/topic?id=38083&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 06:32 KST
+[SOURCE] GeekNews
+[TOPIC] 보안
+[SUMMARY]
+비밀번호 보호와 암호화가 없는 데이터베이스에서 약 20억 건의 인증 정보 가 발견됨. 제한적으로 검토한 악성코드 로그에는 이메일과 비밀번호 외에 쿠키, 세션 토큰, 기기 정보 등도 포함된 것으로 보임 인포스틸러 악성코드 는 감염된 기기 하나에서 수십~수백 개 계정 정보를 수집할 수 있어, 노출된 정보를 연결하면 한 계정의 침해가 다른 계정 접근으로 이어질 수 있음 데이터베이스의 소유자와 수집 목적은 확인되지 않음 . 불법 거래용 집적 저장소나 재판매자의 보관소일 가능성뿐 아니라 합법적인 보안 연구용 데이터셋일 가능성도 있음 …
+---
+[TITLE] [위기의 핀테크 ⑥] 핀산협 회장 “중소 업체 생존 기로… 제도권 안착 시급”
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001000
+[PUBLISHED] 2026-11-30 06:30 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 규제
+[SUMMARY]
+"법안이 계속 늦어지면서 기술 기업들이 많이 힘들어졌습니다. 투자받은 돈으로만 버틸 수 없는 지경에 온 회사도 꽤 있습니다"김종현 한국핀테크산업협회장은 지금 핀테크 업계 상황을 이렇게 진단했다. 투자 시장이 얼어붙고 관련 법제화가 늦어지면서 기술력을 갖추고도 버티기 힘들어진 회원사들이 늘고 있다는 설명이다.올해 출범 10주년을 맞은 핀테크산업협회는 111개사로 시작해 현재 550여개 회원사를 둔 조직으로 커졌다. 하지만 네이버·카카오·토스를 제외하면 대부분이 중소 핀테크다. 잇따른 해킹 사고로 보안 부담은 커졌고, 디지털자산 법제화
+---
+[TITLE] 美 SAT 운영기관 해킹…AI 활용 공격에 개인정보 유출
+[LINK] https://www.etnews.com/20261130000006
+[PUBLISHED] 2026-11-30 06:28 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 규제
+[SUMMARY]
+미국 SAT 시행기관 칼리지 보드가 해킹 공격을 받아 일부 이용자의 개인정보가 노출됐다. 특히 이번 공격에는 중국어 기반 인공지능(AI) 도구가 악용된 정황이 포착됐다. 29일(현지시간) 로이터통신 등 외신에 따르면 칼리지 보드는 해커들이 신규 계정 생성과 학자금 지원 신청서 제출에 사용되는 시스템에 접근했다고 지난 27일 밝혔다. 초기 조사 결과 수백만 개 이용자 계정 가운데 극히 일부가 영향을 받았으며, 이름과 이메일 주소 등 기본적인 개인
+---
+[TITLE] New Balance Japan suffers breach exposing 3.7 million customer records
+[LINK] https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
+[PUBLISHED] 2026-11-30 00:16 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
+---
+[TITLE] KISA 보호나라 침해사고 신고 시스템 일시 중단…이메일로 대체 접수
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209833
+[PUBLISHED] 2026-11-29 18:32 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+한국인터넷진흥원(KISA)은 시스템 점검에 따라 보호나라 침해사고 신고 서비스가 일시 중단된다고 11월 27일 공지했다.점검 일정은 11월 28일 오후 1시부터 오후 7시까지, 12월 3일 오후 10시부터 4일 오전 4시까지다.해당 시간에는 보호나라를 통한 침해사고 신고가 제한되며, 긴급한 침해사고 신고는 이메일을 통해 접수할 수 있다.이번 서비스 중단은 해킹에 따른 장애가 아닌 시스템 점검에 따른 조치다.최근 국내 기업과 공공기관을 대상으로 해킹 및 개인정보 유출 사고가 잇따르고 있는 만큼 각 기관의 정보보호 담당자는 점검 일정과
+---
+[TITLE] 다나와 해킹, 일부 회원 이름·아이디·전화번호 유출 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209832
+[PUBLISHED] 2026-11-29 18:25 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+가격비교 플랫폼 다나와에서 일부 회원의 이름과 아이디, 휴대전화번호, 전화번호가 유출됐다. 다나와 운영사 커넥트웨이브가 11월 25일 시스템 침해를 확인하고 이튿날 서비스를 중단한 뒤, 조사 과정에서 개인정보 피해가 드러났다. 29일 오후 4시 기준 피해 회원 수는 공개되지 않았다. 홈페이지 사과문에 유출 항목 명시…대상 회원에게 개별 통지다나와는 25일 외부에서 자사 시스템에 불법 접근한 사실을 확인하고 해당 접근을 차단한 뒤 관계기관에 신고했다. 26일 오전 2시부터는 시스템을 격리하고 긴급 보안점검에 들어갔다. 서비스 중단 당
+---
+[TITLE] Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted
+[LINK] https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/
+[PUBLISHED] 2026-11-29 17:30 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SUMMARY]
+The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .
+---
+[TITLE] 다나와 해킹으로 회원 개인정보 유출…서비스 순차 재개
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002089
+[PUBLISHED] 2026-11-29 16:49 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 규제
+[SUMMARY]
+가격 비교 플랫폼 다나와에서 해킹으로 일부 회원의 개인정보가 유출되는 사고가 발생했다. 다나와는 긴급 보안 점검을 위해 중단했던 서비스를 순차적으로 재개하고 있다.29일 다나와는 홈페이지에 사과문을 올리고 지난 25일 외부의 불법적인 접근으로 시스템 침해사고가 발생했다고 밝혔다. 사고 직후 비정상적인 접근을 차단하고 관계기관에 신고했으며 조사 과정에서 일부 회원의 개인정보 유출 사실을 확인했다.현재까지 유출이 확인된 정보는 이름, 아이디, 휴대전화 번호, 전화번호 등이다. 비밀번호와 결제정보는 유출되지 않은 것으로 파악됐다. 피해
+---
+[TITLE] KT, 4분기 B2C·B2B·B2G 실적 반등 '총력'
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157899
+[PUBLISHED] 2026-11-29 14:18 KST
+[SOURCE] 테크M
+[TOPIC] 보안
+[SUMMARY]
+KT가 개인(B2C)/기업(B2B)/공공(B2G) 시장 공략에 속도를 내고 있다. 그동안의 실적 부진을 만회하기 위해서다. 박윤영 KT 대표의 1년차를 평가하는 인사와 조직개편 등을 앞둔 것도 영향을 미친 것으로 보인다.29일 KT는 전방위 경쟁력 강화에 힘을 쏟고 있다.올해 3월 박윤영 대표 취임 후 '인공지능(AI) 전환(AX) 플랫폼 회사'를 지향점으로 정했다. 하지만 작년 발생한 해킹 사고와 수습 비용 등 탓에 지난 3분기까지 실적과 주가는 부진했다. 올 4분기는 해킹 비용이 빠지는 만큼 반등이 절실한 시점이다. 해킹 일회성
+---
+[TITLE] 순창군립도서관 해킹…개인정보 7,000여 건 유출, ‘회수·삭제’ 검증은 어떻게?
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209831
+[PUBLISHED] 2026-11-29 12:51 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+전북 순창군립도서관의 도서관리시스템이 해킹당해 이용자 개인정보 7,000여 건이 유출된 것으로 알려졌다. 공격자는 홈페이지를 변조해 자신이 해킹했다는 문구와 텔레그램 채널 주소를 게시했다.지난 25일 발생한 이번 해킹 사고로 성명, 생년월일, 연락처, 이메일, 주소 등 도서관 이용자의 개인정보가 유출된 것으로 28일 알려졌다.데일리시큐가 확보한 홈페이지 변조 화면에는 ‘Hacked by KRRK’라는 문구와 함께 텔레그램 채널 ‘No KR No FUN’의 주소가 게시돼 있었다. 최근 국내 대학과 교육기관 등을 대상으로 잇따라 해킹
+---
+[TITLE] 인터넷우체국 해킹에 개인정보 유출…하루치만 11만명 넘어
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002081
+[PUBLISHED] 2026-11-29 11:43 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 규제
+[SUMMARY]
+인터넷우체국이 외부 해킹 공격을 받아 등기우편 이용 고객의 개인정보가 유출됐다. 현재까지 분석이 완료된 하루치 분량에서만 11만명 이상 고객정보가 유출된 것으로 확인됐다. 우정사업본부는 정확한 유출 규모를 파악하는 한편 추가 피해를 막기 위해 일부 서비스를 중단하고 해외 인터넷 프로토콜(IP) 주소 접속을 차단했다.29일 과학기술정보통신부 우정사업본부에 따르면 해커들은 해외 IP를 이용해 인터넷우체국 모바일 웹 '수취인 배달장소 변경서비스'에 접근했다. 지난 17일부터 24일까지 배달 중이던 등기우편물의 고객 성명과 주소, 전화번호
+---
+[TITLE] "웹사이트 열기만 해도 해킹 위험" 텔레그램 CEO, 아이폰 이용자에 경고
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002079
+[PUBLISHED] 2026-11-29 10:24 KST
+[SOURCE] IT조선
+[TOPIC] 보안
+[SUMMARY]
+글로벌 메신저 텔레그램이 최신 운영체제(OS)를 설치하지 않은 아이폰 이용자들에게 보안 경고 메시지를 발송하고 있다. 인공지능(AI)을 활용한 해킹 기술이 고도화하는 가운데 올해 애플이 업데이트를 통해 해결한 보안 취약점은 지난해 전체의 두 배를 넘어선 것으로 나타났다.28일(현지시각) 애플 전문매체 나인투파이브맥에 따르면 텔레그램은 구버전의 iOS를 사용하는 이용자들에게 최신 버전으로 업데이트할 것을 권고하고 있다.파벨 두로프 텔레그램 창업자 겸 최고경영자(CEO)는 전날 자신의 엑스(X)를 통해 "아이폰 이용자들이 대규모로 해킹
+---
+[TITLE] [단독] 어린이 화상영어 나오나우 해킹…해커, 수업 예약 무단 취소하고 잔여 수업 횟수도 변경
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209829
+[PUBLISHED] 2026-11-29 05:26 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+어린이 대상 온라인 화상영어 교육서비스 나오나우(Nao Now)가 해킹 공격을 받아 학생들의 수업 예약이 무단으로 취소되고 잔여 수업 횟수와 할인쿠폰 관련 기록까지 변경되는 피해를 입었다. 학생과 학부모의 개인정보 유출 가능성도 제기돼 회사 측이 사고 원인과 피해 범위를 조사하고 있다.서울 서초구에 사업장을 둔 유한회사 나오나우는 11월 28일 공식 홈페이지를 통해 온라인 교육서비스 운영시스템에 외부인이 무단 접근해 수업 관련 데이터를 변경하거나 취소한 사실을 확인했다고 밝혔다.나오나우는 해외 멘토와 학생을 연결해 실시간 일대일 화
+---
+[TITLE] [단독] 교인 7만 명 규모 평강제일교회 해킹…개인정보·신앙·건강 민감정보까지 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209828
+[PUBLISHED] 2026-11-29 05:12 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+교인 수가 교회 추산 약 7만 명에 달하는 평강제일교회가 외부 해커의 공격을 받아 교인과 교직원, 온라인 말씀자료실 회원 등의 개인정보가 유출되는 사고가 발생했다. 이름과 연락처, 주소 등 일반 개인정보뿐 아니라 개인의 신앙생활을 파악할 수 있는 종교 관련 정보와 교직원의 건강 관련 민감정보까지 유출 대상에 포함됐다.평강제일교회는 11월 28일 오전 9시 개인정보 유출 안내문을 통해 외부 공격자가 서버 관리 프로그램의 보안 취약점을 악용해 내부 서버에 침입했으며, 교인 정보 서버와 말씀자료실 서버의 데이터를 외부로 전송한 사실을 확
+---
+[TITLE] [단독] 한국도서관협회 홈페이지 해킹 정황…회원 개인정보 3,283건 유출 추정, CI까지 포함
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209827
+[PUBLISHED] 2026-11-29 04:51 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+전국 도서관과 사서들의 권익 보호 및 전문성 향상을 위해 활동하는 사단법인 한국도서관협회 홈페이지에서 외부의 불법적인 접근으로 회원 개인정보가 유출된 정황이 파악됐다.11월 28일 공개된 침해사고 기록에 따르면 한국도서관협회는 지난 25일 외부 공격자의 불법적인 홈페이지 접근 사실을 인지하고 27일 개인정보 유출 관련 안내를 한 것으로 파악됐다.홈페이지 가입자 1만여 명 가운데 3,283건의 개인정보가 유출된 것으로 추정되며, 피해 대상 회원에게 이메일과 문자메시지를 통한 개별 통지가 이뤄진 것으로 알려졌다.다만 협회 공식 공지 원
+---
+[TITLE] [단독] 삼프로TV 운영사, 석 달 만에 또 개인정보 유출…무단 접근 보름 뒤 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209826
+[PUBLISHED] 2026-11-29 04:37 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+경제 채널 삼프로TV 운영사 이브로드캐스팅에서 지난 8월에 이어 석 달 만에 다시 회원 개인정보가 유출됐다. 외부 공격자가 회사 애플리케이션 등 시스템을 통해 회원정보를 무단 조회한 시점은 11월 10일경이다. 회사가 이를 확인한 것은 약 보름 뒤인 25일이었다. 이브로드캐스팅은 27일 회원에게 알린 ‘이용자 여러분께 드리는 사과의 말씀’에서 이름, 이메일, 휴대전화번호, 프로필 등이 유출됐다고 밝혔다. 실제 유출 항목은 회원마다 다르다. 회사는 카드번호와 계좌번호, 개인식별번호, 민감정보는 이번 유출 대상에서 제외됐다고 설명했다.
+---
+[TITLE] [이슈] 행안부, 업무메일 300여 계정 해킹 당해…민원인도 유출 통지 받았나
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209825
+[PUBLISHED] 2026-11-29 04:17 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+민원인이 공무원에게 이메일을 보내면서 이름과 연락처를 남겼다면, 메일함은 공무원의 것이지만 그 안에 적힌 개인정보는 민원인의 것이다.행정기관 업무용 이메일 해킹 사고에서 정부가 확인한 것은 300여 개 계정에 비정상 접속이 있었다는 사실이다. 행정안전부는 개인정보가 유출된 당사자에게 통지했다고 밝혔다. 그중에 민원인처럼 행정기관 밖에서 메일을 보낸 사람도 있었는지는 공개하지 않았다. 300여 개는 비정상 접속 계정 수…피해 인원과는 차이행안부가 유관기관으로부터 해킹 사실을 통보받은 날은 11월 9일이다. 일주일 뒤인 16일 정부는
+---
+[TITLE] 용인 다보스병원 홈페이지 해킹…이용자 개인정보 조회·추출 정황 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209823
+[PUBLISHED] 2026-11-29 03:45 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+경기 용인 다보스병원이 홈페이지 개인정보처리시스템에서 해커가 이용자 정보를 조회·추출한 정황을 확인했다. 병원은 11월 27일 이 같은 정황을 파악했지만 누구의 정보가 실제로 유출됐는지 특정하기 어려워 이튿날 홈페이지 이용자들에게 유출 가능성을 알렸다.의료법인 영문의료재단 다보스병원이 28일 게시한 공지에 따르면, 외부에서 병원 홈페이지 개인정보처리시스템에 불법 접근한 시기는 11월 22일부터 26일 사이다. 병원이 유출 가능성을 알린 정보는 홈페이지에 등록된 이름, 아이디(ID), 암호화해 저장한 비밀번호, 이메일 주소, 휴대전화
+---
+[TITLE] College Board confirms data breach after unauthorized password changes
+[LINK] https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+[PUBLISHED] 2026-11-29 02:45 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+---
+[TITLE] Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+[LINK] https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+[PUBLISHED] 2026-11-29 00:32 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
+---
+[TITLE] pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts
+[LINK] https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+[PUBLISHED] 2026-11-28 17:08 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SUMMARY]
+Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. "A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email
+---
+[TITLE] 대학 30여 곳 연쇄 해킹 여파…연구관리시스템 외부 접속 차단하고 2차 인증 도입 나선 대학들
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209822
+[PUBLISHED] 2026-11-28 15:12 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+이달 중순 발생한 대학 연구행정통합시스템 연쇄 해킹 사태 이후 국내 대학들이 산학협력단 연구관리시스템의 외부 접속을 차단하고 사용자 계정 보안을 강화하는 등 잇따라 후속 조치에 나서고 있다.실제 개인정보가 유출된 대학들은 서버 네트워크 차단과 시스템 운영 중단, 침해사고 조사, 계정 비밀번호 초기화를 진행하고 있다. 피해가 확인되지 않은 대학들도 외부 인터넷을 통한 시스템 접근을 제한하고 가상사설망(VPN)과 2차 인증을 도입하는 등 예방적 보안 조치에 착수했다.28일 데일리시큐가 국내 대학과 산학협력단의 공식 공지사항을 확인한 결
+---
+[TITLE] 글로벌 의료기기 기업 보스턴사이언티픽 개인정보 유출…의료산업 보안 위협 지속
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209820
+[PUBLISHED] 2026-11-28 13:38 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+글로벌 의료기기 전문기업 보스턴사이언티픽(Boston Scientific)에서 개인정보 유출 사고가 발생했다. 회사가 미국 캘리포니아주 당국에 제출한 개인정보 유출 통지문을 통해 사고 사실이 확인됐다.보스턴사이언티픽은 지난 5월 12일 회사 데이터에 대한 비인가 접근 가능성을 인지하고 조사에 착수했다. 이후 정밀 조사와 데이터 검토를 진행했으며 11월 5일 일부 개인정보가 침해사고의 영향을 받았다는 사실을 확인했다.보스턴사이언티픽은 심혈관질환 치료기기와 내시경, 신경조절 의료기기 등 다양한 의료제품을 세계 각국에 공급하는 기업이다.
+---
+[TITLE] 글로벌 ERP 기업 SAP 해킹 정황…소스코드 탈취·변조 의혹에 공급망 보안 우려
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209818
+[PUBLISHED] 2026-11-28 13:31 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+세계적인 기업용 소프트웨어 업체 SAP에서 보안사고가 발생했다. 소프트웨어 개발 환경에 대한 침입과 소스코드 탈취·변조 가능성이 제기되면서 글로벌 기업의 소프트웨어 공급망 보안에 대한 우려가 커지고 있다.SAP는 27일 내부 IT 환경에서 의심스러운 활동을 발견하고 고객과 서비스 보호를 위한 긴급 대응조치를 시행했다고 밝혔다. 현재까지 고객의 비즈니스 데이터에 무단으로 접근한 증거는 발견되지 않았다는 입장이다.공개된 사고 관련 정보에 따르면 공격자가 SAP 직원의 인증 토큰을 탈취하고 소프트웨어 개발에 사용되는 깃허브(GitHub)
+---
+[TITLE] 홍콩 공공 예약 플랫폼 해킹…옛 계정 약 9만 개 개인정보 영향권
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209817
+[PUBLISHED] 2026-11-28 13:02 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+홍콩 공공체육시설 예약 플랫폼 ‘스마트플레이(SmartPLAY)’에서 옛 계정을 되살리는 기능에 불법 접근이 발생했다. 홍콩 레저문화서비스부(LCSD)는 11월 26일 운영 위탁사로부터 신고를 받고 27일 사고를 공개했다. 예비 조사에서 파악한 영향 범위는 이전 예약 시스템 계정 약 9만 개다. 당국은 실제 반출 규모를 밝히지 않았다. 홍콩 당국은 2023년 기존 ‘레저링크(Leisure Link)’를 스마트플레이로 교체하면서 이용자의 가입 절차를 줄이기 위해 기존 계정 자료를 새 시스템으로 옮겼다. 이용자가 원하면 기존 정보를 불
+---
+[TITLE] 미 콜로라도주 디지털 신분증 앱 침해…약 10만 명 자료 영향 추산
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209816
+[PUBLISHED] 2026-11-28 12:53 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+미국 콜로라도주의 공식 모바일 앱 ‘마이콜로라도(myColorado)’에서 이용자가 올린 문서에 무단 접근이 발생했다. 주 당국은 11월 27일 후속 공지에서 전체 이용자 약 210만 명 가운데 약 10만 명의 자료가 이번 사고와 관련된 것으로 추산했다. 접근이 확인된 문서를 이용자별로 대조하고 있어 규모는 달라질 수 있다. 이상 활동은 11월 18일 밤 아마존웹서비스(AWS) 환경의 자동 위협 탐지 시스템에서 포착됐다. 주 정보기술국은 초기 조사에서 무단 활동 정황을 확인한 뒤 추가 접근을 막기 위해 앱 서비스를 중단했다. 주 당
+---
+[TITLE] 영국 노동연금부 사이버 사고…복지 온라인 서비스 중단, 정기 급여는 정상 지급
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209815
+[PUBLISHED] 2026-11-28 12:44 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+영국 노동연금부(Department for Work and Pensions·DWP)가 사이버 사고를 확인하고 일부 온라인 복지 서비스를 예방적으로 중단했다. 11월 26일 보안팀이 의심 활동을 탐지했고, 노동연금부는 다음 날 서비스 중단 사실을 공개했다. 정기 복지급여와 연금은 예정대로 지급한다고 밝혔다. 북아일랜드 지역사회부에 따르면 통합복지급여인 유니버설 크레디트(Universal Credit)와 저소득 고령층 지원금 계산 서비스 등이 영향을 받았다. 온라인 아동양육비 관련 서비스도 이용에 차질이 생겼지만, 전화 상담과 지역 고
+---
+[TITLE] 일본 마넥스증권 해킹…이메일 112만여 건·462명 신분증 이미지 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209814
+[PUBLISHED] 2026-11-28 12:34 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+일본 마넥스증권의 외부 위탁 계좌개설 시스템에서 이메일 주소 112만5,501건과 고객 462명의 본인확인 이미지 1,592건이 유출됐다. 마넥스증권은 11월 27일 2차 공지를 통해 앞서 유출 가능성이 있다고 밝힌 자료의 범위를 구체화했다. 위탁사는 10월 18일 해당 시스템에 대한 외부의 불법 접근 시도를 탐지했다. 마넥스증권은 다음 날 외부 접근을 차단하고 일부 계좌개설 서비스를 중단했다. 유출 가능성을 처음 공개한 날은 11월 13일이다. 회사는 외부 전문기관과 함께 침입 원인과 경위를 조사하고 있다. 이메일 주소는 2019
+---
+[TITLE] 오픈AI, 애플에 맞소송…"협력업체 압박해 AI 기기 생산 방해"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217889
+[PUBLISHED] 2026-11-28 12:02 KST
+[SOURCE] AI타임스
+[TOPIC] 보안, 산업, 규제
+[SUMMARY]
+오픈AI가 애플을 상대로 맞소송을 제기하며 자사의 AI 기기 개발을 방해하기 위해 제조 협력업체에 압력을 행사했다고 주장했다. 불공정한 고용 계약과 영업비밀 침해 의혹도 제기하면서 양사의 갈등이 인재 확보를 넘어 하드웨어 공급망 경쟁으로 번지고 있다.블룸버그와 로이터 등에 따르면 오픈AI는 27일(현지시간) 미국 캘리포니아주 산호세 연방법원에 맞소송을 제기했다.소장에 따르면 애플은 제조 협력업체에 경쟁사 프로젝트 참여 여부와 관련 직원의 이름, 근무지, 담당 업무 등을 파악하도록 요구했다. 특히 향후 거래에서 불이익을 받을 수 있다
+---
+[TITLE] 다른 사람의 로그인 상태를 가로챌 수 있었다…깃랩, 자체 구축판 보안 패치
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209813
+[PUBLISHED] 2026-11-28 11:45 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+개발 협업 플랫폼 깃랩이 특정 조건에서 다른 사용자의 로그인 세션을 가로챌 수 있는 취약점을 수정했다. 회사는 11월 25일 보안 릴리스에서 ‘CVE-2026-119452’를 공개했다. 취약점의 심각도는 CVSS 6.7점이며, 공개 권고에서 실제 악용 사례는 확인되지 않았다.문제는 빌드에 필요한 외부 이미지를 가져오는 ‘의존성 프록시’의 인증 처리에서 발생했다. 깃랩에 로그인한 유지관리자 권한 사용자가 특정 조건에서 다른 사용자의 세션 쿠키를 얻을 수 있었다. 세션 쿠키는 서버가 로그인 상태를 확인하는 데 쓰이므로, 노출되면 다른
+---
+[TITLE] 지운 줄 알았던 고객정보가 위탁사에 남았다…일본 KARTE 해킹 피해 추가 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209811
+[PUBLISHED] 2026-11-28 11:35 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+일본 고객 데이터 플랫폼 ‘카르테(KARTE)’ 해킹의 여파로 시코쿠전력과 미즈호은행이 고객정보 유출 사실을 공개했다. 두 회사는 11월 26일 각각 공지를 냈다. 서비스 운영사 플레이드(PLAID)는 앞서 11월 13일 서버 취약점이 악용돼 데이터베이스 등에 저장된 정보가 외부로 읽혀 나갔다고 밝혔다.시코쿠전력은 회원제 웹서비스에서 고객 안내를 발송하는 데 KARTE를 이용했다. 유출된 고객정보는 약 60만 건이다. 시코쿠전력은 이용 목적이 끝난 데이터를 서비스에서 삭제했지만, 공급사 시스템에 일부 정보가 남아 있었다는 설명을 받
+---
+[TITLE] 인터넷에 열린 방화벽 관리 화면이 공격 통로로…팔로알토네트웍스, PAN-OS 취약점 악용 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209810
+[PUBLISHED] 2026-11-28 11:30 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+팔로알토네트웍스가 인터넷에 공개된 방화벽 관리 화면을 겨냥한 공격에서 운영체제 PAN-OS의 권한 상승 취약점이 악용됐다고 밝혔다. 회사는 11월 25일 공개한 보안 권고에서 해당 취약점을 ‘CVE-2026-46300’으로 식별했다. 최초 악용 시점과 피해 장비 수는 공개하지 않았다.‘프래그니시아(Fragnesia)’로 불리는 이 취약점은 리눅스 커널에 있다. 공격자가 장비에 먼저 접근한 뒤 더 높은 권한을 얻는 데 쓰일 수 있다. 팔로알토네트웍스가 확인한 공격에서는 인터넷에 노출된 관리 화면을 통해 PHP2Shell 취약점이 먼저
+---
+[TITLE] 기업 웹사이트 관리하는 어도비 AEM 보안 패치
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209808
+[PUBLISHED] 2026-11-28 11:20 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+어도비(Adobe)가 웹 콘텐츠 관리 제품 ‘익스피리언스 매니저(AEM)’의 보안 업데이트를 11월 24일 공개했다. 이번 업데이트는 임의 코드 실행, 권한 상승, 보안 기능 우회로 이어질 수 있는 여러 취약점을 수정한다. 어도비는 이번에 수정한 결함이 실제 공격에 쓰인 사례는 파악하지 못했다고 밝혔다.어도비 권고에 따르면 클라우드판은 2026.10.29251 이하가 영향을 받으며, 수정판은 2026.11.29643이다. 자체 구축판은 AEM 6.5의 서비스팩 24~26, AEM 6.5 LTS의 서비스팩 1~3에 맞는 누적 핫픽스
+---
+[TITLE] 협력사 파일 오가는 Serv-U 서버에 치명적 결함…솔라윈즈, 2026.4 배포
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209807
+[PUBLISHED] 2026-11-28 11:18 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+솔라윈즈(SolarWinds)가 기업용 파일 전송 서버 ‘Serv-U’의 보안 취약점을 수정한 2026.4 버전을 11월 24일 공개했다. 대표 취약점인 ‘CVE-2026-123167’, ‘CVE-2026-123172’, ‘CVE-2026-82322’는 제조사 평가에서 각각 CVSS 9.1점을 받았다. 캐나다 사이버보안센터는 25일 2026.3 이하가 영향 대상이라고 안내했다.취약점에 따라 제한된 관리자 계정으로 더 높은 권한이 필요한 파일에 접근하거나 서버 관리자 권한을 확보할 수 있다. 리눅스 환경에서는 시스템 최고 권한으로 이
+---
+[TITLE] 마트 냉장·공조 관리하는 댄포스 제어기 취약점…패치 전 외부 접속 차단 권고
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209806
+[PUBLISHED] 2026-11-28 11:15 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+상업시설의 냉동·공조 설비를 관리하는 댄포스(Danfoss) 제어기에서 인증 없이 웹 서비스를 중단시킬 수 있는 취약점이 발견됐다. 미국 사이버보안·인프라보안국(CISA)은 11월 24일 산업제어시스템 권고에서 ‘CVE-2026-129713’을 안내했다. 제조사는 웹서버 권한으로 코드가 실행될 가능성도 제시했다. 공개 권고에서 실제 악용은 확인되지 않았다.영향 대상은 AK-SM 8xxA 시리즈의 5.4.0 이하 버전이다. 댄포스는 심각도를 CVSS 9.3점으로 평가했으며, 향후 5.5.x에서 수정할 예정이라고 밝혔다. 공개된 권고가
+---
+[TITLE] 랜섬웨어에 멈춘 일본 오사키전기…데이터 외부 전송과 계열사 침입 확인
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209805
+[PUBLISHED] 2026-11-28 11:11 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+일본 오사키전기(Osaki Electric)가 랜섬웨어 공격을 받은 뒤 내부 시스템의 데이터가 외부로 전송된 사실을 확인했다. 회사는 11월 25일 3차 공시에서 계열사 오사키전기시스템즈에 대한 무단 접근도 확인했다고 밝혔다. 공격은 11월 17일 발생했으며, 외부로 전송된 자료의 내용과 규모는 조사 중이다.오사키전기는 침입 경로로 지목한 가상사설망(VPN) 장비와 무단 접근에 이용됐을 가능성이 있는 중계 서버를 가동 중단했다. 생산 설비 자체에는 영향이 없었다는 게 회사의 설명이다. 같은 네트워크를 사용하는 다른 계열사에 피해가
+---
+[TITLE] 미국 자금세탁 신고망 일부 시스템 침해…FinCEN, 제출 기한 연장
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209803
+[PUBLISHED] 2026-11-28 11:02 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SUMMARY]
+미국 재무부 산하 금융범죄단속네트워크(FinCEN)가 일부 시스템에서 무단 접근을 확인해 예방 조치로 일부 시스템의 운영을 중단했다. 은행비밀법(BSA) 전자신고 사이트는 운영 중이지만 일부 기능은 일시적으로 이용이 제한될 수 있다. 최초 침입 시점과 영향받은 데이터의 범위는 공개되지 않았다.FinCEN은 11월 24일 명령을 통해 장애의 영향을 받은 일부 신고자의 제출 기한을 12월 30일까지 연장했다. 기존 기한이 11월 18일부터 12월 29일 사이였던 신고 중 명령이 정한 요건을 충족하는 경우가 대상이다. 기존에 지정된 보안
+---
+[TITLE] 75만명 개인정보 유출 동행복권, 과징금 취소소송 패소…법원, 보안조치 미흡 판단
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209800
+[PUBLISHED] 2026-11-28 10:48 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+해킹으로 회원 약 75만명의 개인정보가 유출된 동행복권이 개인정보보호위원회의 5억300만원 과징금 부과처분에 불복해 제기한 행정소송에서 패소했다. 법원은 사고 이전부터 존재했던 보안 취약점과 비정상적인 접근 행위를 제대로 점검하고 탐지하지 못한 점 등을 근거로 개인정보 보호를 위한 안전조치가 미흡했다고 판단했다.서울행정법원 행정13부(부장판사 진현섭)는 지난 19일 동행복권이 개인정보보호위원회를 상대로 제기한 과징금 부과처분 취소소송에서 원고 패소 판결을 내렸다.동행복권은 최신 보안장비를 갖추고 외부 공격에 대비했으나 당시 공격은
+---
+[TITLE] 삼성증권 해킹 피해 확대…3,927명 추가 유출 확인, 총 1만2,168명 개인정보 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209799
+[PUBLISHED] 2026-11-28 10:29 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+삼성증권의 고객정보 유출 사고 피해 규모가 당초 발표한 8,241명에서 1만2,168명으로 늘어났다. 기존 유출 파일을 정밀 분석하는 과정에서 3,927명의 개인·신용정보가 추가로 유출된 사실이 확인됐다.삼성증권은 27일 고객 보호를 위해 기존 유출 파일에 대한 2차 정밀검증을 실시한 결과 이같이 확인됐다고 밝혔다. 최초 발표 대비 피해 고객 규모가 약 47.7% 증가했다. 회사 측은 새로운 해킹이나 정보유출 사고가 발생한 것이 아니라 기존 사고의 유출 파일을 재검증하는 과정에서 추가 피해자가 확인된 것이라고 설명했다.앞서 삼성증권
+---
+[TITLE] 이나인페이 해킹으로 약 25억원 자금 탈취 정황…금융감독원 현장점검 착수
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209798
+[PUBLISHED] 2026-11-28 10:16 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+국내 소액 해외송금 전문업체 이나인페이(E9pay·대표 전혁구)가 해킹 공격을 받아 약 25억원의 자금 탈취 피해를 본 것으로 알려졌다. 금융감독원은 27일 이나인페이로부터 사고 발생 사실을 보고받고 현장점검에 착수했다.이나인페이는 90여 차례에 걸친 해킹 공격을 받은 것으로 파악됐다. 탈취된 자금은 가맹점과 판매자에게 지급될 예정이었던 결제대금으로 알려졌으나 정확한 피해 금액과 자금의 성격은 금융당국의 조사를 통해 확인해야 할 부분이다.이나인페이 측은 이번 해킹으로 고객 자금이나 고객 개인정보가 유출되지는 않았다는 입장이다. 구체
+---
+[TITLE] 서울시공익활동지원센터 개인정보 유출 가능성…더존비즈온 해킹 여파 지속
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209797
+[PUBLISHED] 2026-11-28 09:45 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+더존비즈온의 백업서비스 서버 해킹으로 인한 개인정보 유출 우려가 공공·민간기관으로 확산하고 있다. 서울시공익활동지원센터도 개인정보 유출 가능성을 공식 안내한 사실이 확인됐다.서울시공익활동지원센터는 27일 홈페이지 공지를 통해 회계프로그램을 제공하는 더존비즈온으로부터 APO 백업서비스 관련 서버에 불법적인 접근이 발생했으며 저장된 개인정보가 유출됐을 가능성이 있다는 통지를 받았다고 밝혔다.유출 가능성이 있는 개인정보는 원천징수 신고 대상자인 전·현직 직원과 강사, 자문위원, 회의 참여자 등의 이름과 주민등록번호다. 현직 직원의 입사일
+---
+[TITLE] 인터넷우체국 대규모 해킹…하루치만 11만명 넘어, 추가 피해 확대 우려
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209796
+[PUBLISHED] 2026-11-28 09:30 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SUMMARY]
+국민 생활과 밀접한 국가 우편서비스인 인터넷우체국이 외부 해킹 공격을 받아 등기우편 이용 고객의 개인정보가 대규모로 유출됐다. 현재까지 확인된 피해 고객은 법인을 포함해 11만3,855명이다. 전체 조사 대상 기간 중 하루 분량의 정보를 분석한 결과로, 추가 조사에 따라 피해 규모가 크게 늘어날 가능성이 있다.과학기술정보통신부 우정사업본부(본부장 박인환)는 27일 밤 외부 해킹 공격으로 고객 개인정보가 포함된 우편물 접수 정보가 유출된 사실을 확인하고 정확한 피해 대상과 규모를 조사하고 있다고 밝혔다.■ 등기우편 배달장소 변경서비스
+---
+[TITLE] pCloud confirms password manager hack after suspicious login alerts
+[LINK] https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/
+[PUBLISHED] 2026-11-28 04:26 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]
+---
+[TITLE] New Boston Scientific data breach exposes personal, medical info
+[LINK] https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/
+[PUBLISHED] 2026-11-28 03:57 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]
+---
+[TITLE] Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign
+[LINK] https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html
+[PUBLISHED] 2026-11-28 01:36 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SUMMARY]
+A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand
+---
+[TITLE] US Air Force cloud platform reportedly hacked in latest federal breach
+[LINK] https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/
+[PUBLISHED] 2026-11-28 00:09 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]
+---
+[TITLE] Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs
+[LINK] https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/
+[PUBLISHED] 2026-11-28 00:00 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]
+---
+[TITLE] Malwarebytes Antivirus: Get 50% off during Black Friday 2026
+[LINK] https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/
+[PUBLISHED] 2026-11-27 23:22 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]
+---
+[TITLE] FIFA hacked, cybercriminals claim access to sensitive internal records
+[LINK] https://www.helpnetsecurity.com/2026/11/27/fifa-cyberattack-data-leak/
+[PUBLISHED] 2026-11-27 22:21 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안, 산업, 규제
+[SUMMARY]
+Cybercriminals broke into FIFA’s systems and gained access to “a limited set of personal and business information,” world football’s governing body confirmed on Thursday. “FIFA is working closely with the relevant authorities, including law enforcement,” the Zurich-based football governing body told The Associated Press, without saying when the attack happened or what kind of information the intruders took. “FIFA condemns in the strongest possible terms the unlawful acquisition and publication o
+---
+[TITLE] In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities
+[LINK] https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/
+[PUBLISHED] 2026-11-27 20:00 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안, 신기술
+[SUMMARY]
+Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. The post In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities appeared first on SecurityWeek .
+---
+[TITLE] How to Keep Your Security Picture Current When Attackers Move at AI Speed
+[LINK] https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html
+[PUBLISHED] 2026-11-27 19:32 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SUMMARY]
+Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,
+---
+[TITLE] Drupal warns of new site takeover flaw exploited in attacks
+[LINK] https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/
+[PUBLISHED] 2026-11-27 19:10 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]
+---
+[TITLE] SAP confirms security incident after suspicious GitHub activity
+[LINK] https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/
+[PUBLISHED] 2026-11-27 18:56 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]
+---
+[TITLE] 100,000 Potentially Impacted by Colorado Data Breach
+[LINK] https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/
+[PUBLISHED] 2026-11-27 18:30 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SUMMARY]
+Hackers breached the digital identification and document storage application myColorado and accessed user-uploaded data. The post 100,000 Potentially Impacted by Colorado Data Breach appeared first on SecurityWeek .
+---
+[TITLE] Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware
+[LINK] https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html
+[PUBLISHED] 2026-11-27 18:29 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SUMMARY]
+Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. "Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed
+---
+[TITLE] Microsoft pushes emergency hotpatch to fix Windows Server crashes
+[LINK] https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/
+[PUBLISHED] 2026-11-27 18:08 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]
+---
+[TITLE] New NFS2ROOT Linux flaw can let attackers gain root privileges
+[LINK] https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/
+[PUBLISHED] 2026-11-27 17:06 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SUMMARY]
+​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]
+---
+[TITLE] Hex Package Manager Warns of Potential Data Breach
+[LINK] https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/
+[PUBLISHED] 2026-11-27 16:44 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SUMMARY]
+A vulnerability in hex.pm allowed hackers to run commands on web servers. No evidence of data modification was found, but database reads are not logged. The post Hex Package Manager Warns of Potential Data Breach appeared first on SecurityWeek .
+---
+[TITLE] 해외로 향하는 K-보안...정부 수출 지원 성과에 개별 협력 사례도
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157879
+[PUBLISHED] 2026-11-27 15:30 KST
+[SOURCE] 테크M
+[TOPIC] 보안
+[SUMMARY]
+한국 보안기업의 해외 진출을 위해 정부와 업계가 현지와의 접점을 늘리고 있다. 한국인터넷진흥원(KISA)은 세계은행과 연계해 국내 보안기업의 해외 사업 상담 92건을 지원했고, 파이오링크는 베트남 보안기업과 공동 시장 개척에 나섰다.27일 KISA는 과학기술정보통신부와 서울 서초구 엘타워에서 '2026 정보보호 해외 진출 전략 거점 성과 발표회'를 열었다.KISA는 2016년부터 인도네시아, 코스타리카, 사우디아라비아 등 해외 전략 거점을 통해 국내 보안기업의 해외 진출을 지원하고 있다. 올해는 인도네시아에서 금융·통신 분야에 특화
+---
+[TITLE] 하정우 부위원장, 충북 제조 AX 현장 점검…중소기업 확산 방안 논의
+[LINK] https://zdnet.co.kr/view/?no=20261130103527
+[PUBLISHED] 2026-11-30 15:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술, 산업, 규제
+[SUMMARY]
+[지디넷코리아]하정우 국가인공지능전략위원회 부위원장이 충북 반도체 생산현장을 찾아 제조업 인공지능 전환(AX) 성과를 지역 중소기업으로 확산할 방안을 논의했다. 생산 공정 실증에 이어 지역 인재 양성과 첨단 연구시설 활용 방안도 살폈다.국가인공지능전략위원회는 하 부위원장이 30일 충북 청주에 있는 심텍 공장과 충북테크노파크, 한국새빛가속기 건설현장 등 주요 산업·연구시설을 방문했다고 밝혔다.하 부위원장은 먼저 충북도지사와 함께 반도체 패키지 기판 제조기업 심텍을 방문했다. 현장에서 AI 전환 추진 현황을 듣고 AI 서버용 기판 생산라인에 적용한 AX 실증 공정을 점검했다.심텍은 2029년까지 총 301억원을 투입하는 '충북 AX 실증산단 구축사업'에 선도기업으로 참여하고 있다. 해당 사업은 반도체 패키징 분야에 AI를 적용하는 선도·실증공장과 AX 종합지원센터를 구축하는 사업이다.이어 열린 기업간담회에는 심텍과 네패스 등 제조·AI 기업 9곳과 충북도, 충북테크노파크 관계자가 참석했
+---
+[TITLE] [글로벌] 테슬라·스페이스X 합병 협상 속도...일론 머스크, 3조4000억달러 'AI 제국' 구축하나
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157917
+[PUBLISHED] 2026-11-30 14:41 KST
+[SOURCE] 테크M
+[TOPIC] 신기술
+[SUMMARY]
+일론 머스크가 이끄는 테슬라와 스페이스X의 합병 협상이 속도를 내고 있다. 전기차와 우주항공을 넘어 인공지능(AI), 반도체, 로봇, 자율주행, 데이터센터 등 양사의 핵심 사업을 하나로 결합하려는 움직임으로 풀이된다.30일 주요 외신보도에 따르면 테슬라와 스페이스X는 올해 말 또는 내년 초 합의를 목표로 전액 주식 교환 방식의 합병을 논의하고 있다. 양사는 독립적인 이사회 특별위원회를 구성하고 금융 자문사를 선임해 주식 교환 비율 등 구체적인 거래 조건을 협의 중인 것으로 전해졌다.스페이스X의 시가총액은 약 1조8000억달러, 테슬
+---
+[TITLE] “GPU 1008장 45평에”…네이버클라우드, '베라 루빈'에 맞춰 서버실 다시 짠다
+[LINK] https://www.etnews.com/20261130000347
+[PUBLISHED] 2026-11-30 14:23 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SUMMARY]
+네이버클라우드가 엔비디아의 차세대 인공지능(AI) 가속기 플랫폼 '베라 루빈' 도입에 맞춰 냉각 방식부터 서버실 설계를 다시 짜고 있다. 네이버클라우드는 최근 'AI 팩토리 기술 라운드테이블'을 열고 데이터센터 '각 세종'에서 진행 중인 베라 루빈 인프라 구축 현황을 공개했다. 2027년부터 새로 조성하는 서버실에는 직접액체냉각(DLC)을 기본으로 적용할 방침이다. 서버실 설계를 바꾼 건 랙 한 대가 쓰는 전력이다. 서버 여러 대를 꽂는 일반
+---
+[TITLE] 반도체 육성 천안…대우건설 '두정역 푸르지오 그랑피크' 대단지 공급
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679995
+[PUBLISHED] 2026-11-30 14:02 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+대우건설이 충남 천안시 서북구 성정동 일원에서 '두정역 푸르지오 그랑피크'를 분양 중이다. 천안·아산 지역이 정부의 반도체 후공정 분야 소재·부품·장비 특화단지로 지정된 가운데 삼성디스플레이 천안캠퍼스 등 기존 산업시설이 들어선 지역에서 주택을 공급하고 있다.30일 대우건설에 따르면 두정역 푸르지오 그랑피크는 천안시 서북구 성정동 511번지 일원에 지하 3층~지상 최고 35층, 10개 동, 총 1438가구 규모로 조성된다. 전용면적은 59·74·84·101·114㎡로 구성된다.산업통상자원부는 9월17일 제18차 소재·부품·장비 경쟁
+---
+[TITLE] 록히드마틴, 우주에서 로봇이 직접 용접한다…달 기지·우주 구조물 건설 및 수리 기술 실증
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42953
+[PUBLISHED] 2026-11-30 13:50 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SUMMARY]
+지구에서 완성된 구조물을 우주로 발사하는 기존 방식에서 벗어나 로봇이 우주 공간에서 직접 구조물을 건설하고 손상된 시설을 수리하는 기술 실증이 추진된다. 향후 달 기지와 대형 우주망원경, 통신 인프라 등 대규모 우주 시설의 구축 방식을 변화시킬 수 있는 기술이다.록히드마틴(Lockheed Martin)은 우주 환경에서 로봇 용접 기술을 실증하기 위한 ‘조인스(JOining demonstrations IN-Space, JOINS)’ 실험 장비를 국제우주정거장(International Space Station, ISS)으로 발사했다고
+---
+[TITLE] 롯데이노베이트, 롯데월드몰서 피지컬 AI 현장 실증…산업 RX 속도
+[LINK] https://www.etnews.com/20261130000315
+[PUBLISHED] 2026-11-30 13:47 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SUMMARY]
+롯데이노베이트가 피지컬 인공지능(AI) 기술의 현장 실증을 확대하며 산업 현장의 로봇 전환(RX)에 속도를 낸다. 로봇의 인식·학습·제어 기술과 통합관제 플랫폼을 기반으로 서비스형 로봇(RaaS) 사업을 확대한다는 전략이다. 롯데이노베이트는 롯데물산과 함께 11월 30일부터 12월 18일까지 롯데월드타워·몰 지하주차장에서 휴머노이드를 활용한 주차 안내 실증(PoC)을 진행한다고 30일 밝혔다. 이번 실증에는 롯데이노베이트의 영상 인식 AI 기술
+---
+[TITLE] 젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217930
+[PUBLISHED] 2026-11-30 13:47 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SUMMARY]
+젠슨 황 엔비디아 CEO가 이번 주 미국 의회에 출석해 중국으로의 첨단 AI 칩 유출 의혹과 앨리스 황과의 관계에 관해 답변한다. CEO 복귀 이후 처음으로 의회의 공식 질의를 받는 자리로, 민주당과 공화당 모두 반도체 수출 통제와 국가안보 문제를 집중적으로 따질 예정이다.황 CEO는 12월1일(현지시간) 하원 정보위원회와 외교위원회, 중국특별위원회 등 3개 위원회의 비공개 질의에 응한다. 의원들은 중국 정보기관과 연계된 것으로 의심받는 앨리스 황과의 관계뿐 아니라 엔비디아의 첨단 AI 칩이 중간 업체를 거쳐 중국으로 흘러 들어갔는
+---
+[TITLE] 배민, 연말 할인부터 로봇 배달·리뷰 개편까지...'고객·파트너' 편의성 높인다
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157911
+[PUBLISHED] 2026-11-30 13:46 KST
+[SOURCE] 테크M
+[TOPIC] 신기술
+[SUMMARY]
+배달의민족(배민)을 운영하는 우아한형제들이 고객과 입점업체를 아우르는 서비스 경쟁력 강화에 나섰다. 연말을 맞아 연중 최대 규모의 할인 행사를 진행하며 고객 혜택을 확대하는 한편, 배달로봇의 서비스 범위를 아파트 개별 세대 출입문 앞까지 넓히며 배달 편의성 개선에도 힘을 싣고 있다. 여기에 입점업체의 의견을 반영한 리뷰 서비스 개편을 통해 가게 운영 부담을 줄여 고객과 파트너사 모두의 편의성 제고에 나서고 있다. 연말 맞이 '배짱' 두둑한 할인이 온다30일 배민은 12월 한 달간 연중 최대 규모 할인 행사를 연다고 밝혔다. 이른바
+---
+[TITLE] 백악관 "AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217927
+[PUBLISHED] 2026-11-30 13:33 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술, 규제
+[SUMMARY]
+미국 백악관이 최첨단 AI 반도체의 중국 유출이 확인되면 기존 수출 통제를 추가로 강화하겠다고 밝혔다. 최근 해외 데이터센터를 통한 중국의 AI 칩 원격 접근까지 제한한 데 이어, 기존 규제의 미비점을 보완하고 차세대 반도체의 판매 심사도 강화하겠다는 방침이다.케빈 해셋 백악관 국가경제위원회(NEC) 위원장은 29일(현지시간) CNN 인터뷰에서 최신 AI 칩이 중국 등 미국이 경계하는 대상에 넘어갔거나 데이터센터를 통해 간접적으로 사용된 사실이 확인된다면 "반드시 통제를 강화해야 한다"고 말했다.그는 기존 정책의 미비점을 파악했다며
+---
+[TITLE] 국민성장펀드, AI 산업 생태계에 대규모 정책금융 공급…첨단산업 5개 사업에 4.3조원 지원
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42952
+[PUBLISHED] 2026-11-30 13:29 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술, 규제
+[SUMMARY]
+정부가 현대자동차그룹의 피지컬 AI(Physical AI) 경쟁력 확보를 위한 대규모 인공지능(AI) 연산 인프라 구축에 정책금융을 투입한다. AI 반도체 소재부터 자율비행, 데이터센터 전력 공급과 연계되는 수소연료전지까지 첨단산업 전반으로 금융지원을 확대한다.금융위원회는 지난 26일 개최된 국민성장펀드 기금운용심의회에서 현대차그룹의 새만금 그래픽처리장치(GPU) 도입사업을 비롯해 두산, 대한항공, HD하이드로젠, 엔엑스쓰리게임즈 등 5개 기업의 사업에 약 4조3000억원 규모의 금융지원을 승인했다고 30일 밝혔다.AI 산업의 경쟁
+---
+[TITLE] 양자내성 암호화 도입 현황
+[LINK] https://news.hada.io/topic?id=38104&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 12:31 KST
+[SOURCE] GeekNews
+[TOPIC] 신기술
+[SUMMARY]
+Cloudflare Radar 가 전 세계 양자내성 암호화 도입 현황을 HTTPS 요청 트래픽과 고객 원본 서버 지원 비율로 보여줌 트래픽 지표는 HTTPS 요청 중 양자내성 암호화가 적용된 비율 을 측정함 서버 지표는 스캔한 고객 원본 서버 중 양자내성 키 교환 알고리듬을 지원하는 비율 을 측정함 사용 중인 브라우저의 양자내성 암호화 지원 여부 를 확인할 수 있음 특정 호스트의 양자내성 TLS 키 교환 지원 여부 도 확인할 수 있음 도입 지표와 지원 확인 트래픽 도입률 은 HTTPS 요청 트래픽에서 양자내성 암호화가 차지하는 비율이며, 지표 정의 를 …
+---
+[TITLE] 화학 자율실험실의 난제 AI로 푼다…화학연·KAIST, 미지 물질 원자구조 스스로 찾아내는 AI 개발
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42949
+[PUBLISHED] 2026-11-30 12:18 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SUMMARY]
+인공지능이 새롭게 합성된 물질의 분석 데이터만으로 원자구조를 스스로 찾아내고 물성까지 예측할 수 있는 기술이 국내 연구진에 의해 개발됐다. 물질 합성과 분석, 물성예측, 후속 실험 설계로 이어지는 화학 자율실험실(Self-Driving Laboratory)의 기술적 병목을 해소할 수 있는 연구 성과다.한국화학연구원(원장 신석민) 나경석 화학AI연구팀장과 KAIST(총장 배충식) 산업및시스템공학과 박찬영 교수 공동 연구팀은 관측된 분광·이미지 분석 데이터를 기반으로 원자의 진동 특성을 학습해 미지 물질의 원자구조를 식별하는 AI 기술
+---
+[TITLE] 韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679981
+[PUBLISHED] 2026-11-30 11:35 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+미국이 호남 반도체 클러스터까지 견제하고 나서면서 삼성전자와 SK하이닉스가 국내외 투자 공식을 다시 살펴야 할 상황에 놓였다. 미국 정부가 국내 투자에 집중하고 있는 이들 기업에게 미국 현지 생산을 조건으로 관세 혜택을 내거는 방식을 추진하고 있다. 관세 혜택을 어디까지 인정받느냐에 따라 양사가 미국에서 생산할 제품부터 신규 공장 건설 시기까지 달라질 전망이다. 현지 생산시설이 관세 방패로…달라진 美 공장 가치 미국이 한국 반도체 산업을 겨냥한 통상 압박에 수위를 높이고 있다. USTR(미국 무역대표부)은 25일(현지시간) 무역법
+---
+[TITLE] 삼전 노조 “비메모리 사기 진작 해달라”…전영현 “좋은 성과 낼 것”
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002118
+[PUBLISHED] 2026-11-30 11:14 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+삼성그룹 초기업노동조합 삼성전자지부(이하 초기업노조)가 전영현 삼성전자 대표이사 부회장(DS부문장)에게 적자 사업부인 파운드리와 시스템LSI(S.LSI)의 사기 진작을 요청했다. 전 부회장은 올해 반도체(DS)부문 경영이 순조롭다며 좋은 성과를 내도록 노력하겠다고 화답했다.30일 업계에 따르면 초기업노조는 이날 공지를 통해 11월 3일 경기 용인시 장애인 표준사업장 ‘희망별숲’에서 진행된 노사 공동 쿠키 만들기 봉사활동 중 전 부회장과 나눈 대화를 공개했다. 당시 삼성의 사회공헌 캠페인 ‘나눔위크’ 일환으로 열린 행사에는 최승호 초
+---
+[TITLE] 첫 고객 맞은 현대차·기아 '모베드', 산업 현장으로 무대 확장
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679978
+[PUBLISHED] 2026-11-30 11:14 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+현대차·기아가 자동차를 넘어 산업용 로봇 시장으로 모빌리티 기술의 외연을 넓힌다. 자체 개발한 모바일 로봇 플랫폼 '모베드(MobED)'를 실제 고객에게 공급하면서 로봇 기술의 상용화와 사업 영역 확대에 나섰다.특히 첫 양산 제품의 활용처가 방사성폐기물 관리시설이라는 점에서 의미가 크다. 사람의 접근이 어려운 고위험 산업 현장에서 로봇의 실질적인 활용 가치를 검증하는 동시에 자동차 중심의 이동 기술을 산업 현장의 안전과 운영 효율을 높이는 솔루션으로 확장한다는 점에서다.현대차·기아는 경북 경주시 한국원자력환경공단에서 모베드 양산 1
+---
+[TITLE] 네이버클라우드, 내년부터 신규 데이터센터에 DLC 기본 적용…AI 팩토리 냉각 체계 전환
+[LINK] https://byline.network/2026/11/1127-9/
+[PUBLISHED] 2026-11-30 11:04 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 신기술
+[SUMMARY]
+네이버클라우드가 내년부터 새로 구축하는 모든 데이터센터 서버실에 직접액체냉각(DLC)을 기본 적용한다. GPU 서버의 전력 소비와 발열량이 증가함에 따라 냉각 방식뿐 아니라 서버실 설계와 전력·하중 관리 체계도 바꾼다. 각 세종에서 축적한 DLC 검증 경험을 바탕으로 2027년 55MW, 2028년 200MW, 2030년 기가와트급으로 확대할 AI 팩토리에도 동일한 설계 기준을 적용할 계획이다.
+---
+[TITLE] 씨이랩, 기관투자자 대상 IR 성료…3대 성장전략 제시
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679980
+[PUBLISHED] 2026-11-30 10:57 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+AI 인프라 소프트웨어 전문기업 씨이랩은 27일 기관투자자와 증권사 애널리스트를 대상으로 온라인 기업설명회(IR)를 열고 2027년 3대 성장 전략을 제시했다고 30일 밝혔다.화사는 IR에서 △차세대 GPU 구축 사업 확대 △아스트라고(AstraGo) 데이터센터 소프트웨어 매출 확대 △피지컬 AI 사업 적용을 내년 전략으로 발표했다.씨이랩은 올해 AI 인프라 프로젝트 38건을 수주하며 3분기 말 기준 수주잔고 3603억원을 확보했다. 회사는 확보한 프로젝트를 순차적으로 수행하고 있으며, 이에 따라 매출 성장이 본격화될 것으로 기대한
+---
+[TITLE] 반도체 호황 뒤 양극화…매출 하위 기업 27% ‘부실 경보’
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002110
+[PUBLISHED] 2026-11-30 10:44 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+국내 반도체·반도체 장비 기업의 재무 건전성이 매출 규모에 따라 큰 차이를 보이는 것으로 나타났다. 매출 규모가 작은 기업은 10곳 중 3곳꼴로 부실기업으로 분류됐지만 매출 규모가 큰 기업 중에는 부실기업이 한 곳도 없었다.경영컨설팅 기업 알바레즈앤마살(A&M)이 30일 공개한 ‘한국 기업 부실 경보’ 보고서에 따르면 반도체·반도체 장비 분야에서 매출 규모가 가장 작은 구간에 속한 기업의 27%가 부실기업으로 분류됐다. 매출 규모가 가장 큰 구간에서는 부실기업이 없었다.반도체가 포함된 정보기술(IT) 산업의 부실기업 비중은 15.0
+---
+[TITLE] AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42948
+[PUBLISHED] 2026-11-30 10:44 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SUMMARY]
+인공지능 데이터센터(AIDC) 시장의 경쟁이 AI 가속기를 넘어 고속 데이터 전송과 서버 연결, 저장장치 제어 등 인프라 반도체 전반으로 확대되는 가운데 미국 반도체 기업 마이크로칩이 데이터센터 사업의 독립과 기업공개(IPO)를 추진한다.마이크로칩 테크놀로지(Microchip Technology)는 29일(현지시간) 데이터센터 솔루션 사업부(Data Center Solutions·DCS)를 독립 사업체로 분리하고 신설 법인 ‘PMC 솔루션스(PMC Solutions Inc.·PMCS)’를 출범시킬 계획이라고 발표했다.빠르게 성장하는
+---
+[TITLE] [단독] 한미반도체, 옵틱스 TC 본더 내년 출시…광패키징 시장 정조준
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679969
+[PUBLISHED] 2026-11-30 10:43 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+한미반도체가 차세대 AI(인공지능) 광통신 패키징 장비인 '옵틱스 TC 본더'를 내년 시장에 첫 선을 보인다. HBM용 열압착(TC) 본더 시장을 제패한데 이어 글로벌 광패키징(CPO) 시장 공략에 본격적으로 나서는 것이다.30일 취재를 종합하면 한미반도체는 빠르게 개화하는 글로벌 CPO 시장을 겨냥해 신규 장비인 옵틱스 TC 본더를 내년에 출시한다. 그동안 HBM용 TC 본더 시장을 선도하며 압도적 입지를 다져온 한미반도체가 기존 HBM과 2.5D 패키징에 이어 차세대 AI 네트워크 인프라의 핵심인 CPO 분야로 사업
+---
+[TITLE] 타임X AI, 최대주주 휴먼데이타로 변경…도심형 AI 데이터센터 사업 확대
+[LINK] https://www.etnews.com/20261130000169
+[PUBLISHED] 2026-11-30 10:36 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SUMMARY]
+코스닥 상장사 타임X AI(종목코드 304840)가 최대주주 변경을 계기로 도심형 인공지능(AI) 데이터센터 사업을 확대하고 바이오 진단과 반도체 사업을 연계한 성장 전략을 추진한다. 타임X AI는 27일 공시를 통해 최대주주가 유한회사 휴먼데이타 외 2인으로 변경됐다고 밝혔다. 휴먼데이타는 기존 주주인 관계사 리얼리티젠 등과 합산해 총 571만주를 확보했으며 지분율은 35.05%다. 새 최대주주인 휴먼데이타는 AI 산업 성장 가능성과 상장사
+---
+[TITLE] 에이직랜드·펀진, 우주·피지컬 AI 협력...저전력 AI 반도체 사업화 추진
+[LINK] http://www.newstheai.com/news/articleView.html?idxno=22056
+[PUBLISHED] 2026-11-30 10:01 KST
+[SOURCE] 더에이아이
+[TOPIC] 신기술
+[SUMMARY]
+에이직랜드가 펀진과 항공우주·피지컬 AI 및 차세대 반도체 기술협력을 위한 업무협약을 체결했다고 30일 밝혔다. 협약은 지난 27일 진행됐다.이번 협력은 양사의 기술적 강점을 연결하는 데 초점을 맞췄다. 펀진이 보유한 AI 소프트웨어와 온디바이스 AI 응용 기술에 에이직랜드의 AI 시스템온칩(SoC) 설계 역량을 결합해 새로운 산업 분야의 반도체 수요를 발굴한다는 구상이다.구체적으로 양사는 에이직랜드의 AI 반도체 설계·검증 플랫폼 ‘에이엑스허브(AxHub)’와 펀진의 AI 솔루션 간 연계 가능성을 검토한다. 민간 항공우주와 자율운
+---
+[TITLE] [개장] 코스피 3% 상승… 증안펀드·美반도체 훈풍에 투심 회복
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002105
+[PUBLISHED] 2026-11-30 09:42 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+코스피가 장 초반 3% 넘게 상승하고 있다. 미국 인공지능(AI)·반도체주 급반등과 증권시장안정펀드(증안펀드) 가동 기대감, SK하이닉스의 자사주 매입 확대 등에 따른 영향으로 풀이된다.30일 한국거래소에 따르면 오전 9시 23분 기준 코스피는 전 거래일(4915.68) 대비 3.1% 오른 5066.66에 거래되고 있다. 24일 이후 4거래일 만에 장중 5000선 회복이다. 이날 5012.87로 출발한 코스피는 개장 직후 2~3%대 상승세를 이어가고 있다. 같은 시각 코스닥도 전 거래일(708.99)보다 1.1% 오른 716.49에
+---
+[TITLE] 아마존, AI칩 외부 판매…2027년 출하 목표로 엔비디아와 경쟁
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002103
+[PUBLISHED] 2026-11-30 09:18 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+아마존이 자체 개발한 인공지능(AI) 반도체 ‘트레이니움’을 외부 기업에 직접 판매한다. 아마존은 2027년 말 첫 출하를 목표로 엔비디아가 장악한 AI 반도체 시장을 공략한다는 전략이다.30일(현지시각) 블룸버그통신에 따르면 앤디 재시 아마존 최고경영자(CEO)는 지난달 실적 발표에서 자체 AI칩의 외부 판매 계획을 밝혔다. 창업자 제프 베조스는 반도체가 프라임 멤버십, 온라인 마켓플레이스, AWS에 이어 아마존의 네 번째 핵심 사업이 될 수 있다고 봤다. 재시 CEO는 앞서 AWS가 사용하는 물량까지 판매액으로 환산하면 아마존의
+---
+[TITLE] 반도체 개발 변수 폭증…다쏘시스템 “랩에서 팹까지 시뮬레이션으로 잇는다”
+[LINK] https://www.etnews.com/20261130000030
+[PUBLISHED] 2026-11-30 09:02 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SUMMARY]
+다쏘시스템이 가상 시뮬레이션 솔루션을 앞세워 반도체 기업의 개발 효율화 시장을 공략한다. 실제 시제품 제작에 앞서 칩 설계와 소재·공정의 물리적 특성을 분석하고, 양산시설인 팹의 설비 배치와 운영까지 가상 환경에서 검증할 수 있도록 지원한다. 반도체 미세화와 첨단 패키징 확산으로 개발 변수가 늘면서 시뮬레이션을 통한 사전 검증 수요가 커지고 있다는 판단이다. 반도체 개발 환경은 갈수록 복잡해지고 있다. 게이트올어라운드(GAA)와 고대역폭메모리(
+---
+[TITLE] [단독] 현대차, 'HDA 주역' 이찬규 상무 재영입…AVP본부 합류
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679964
+[PUBLISHED] 2026-11-30 08:52 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+현대자동차가 고속도로주행보조(HDA) 시스템 개발을 주도한 이찬규 박사를 첨단차플랫폼(AVP)본부 상무로 재영입한다. 현대차에서 주행보조 기술의 기틀을 마련하고 미국 실리콘밸리에서 약 10년간 자율주행 기술 개발과 사업화 경험을 쌓은 인물이다. 기존 현대차 주행보조 기술의 성과와 개발 과정의 시행착오를 잘 아는 만큼 차세대 자율주행 기술의 개선 방향을 설정하고 양산 완성도를 높이는 데 기여할 것으로 전망된다.30일 취재를 종합하면 이 상무는 다음달 1일부터 박민우 사장이 이끄는 현대차 AVP본부에서 근무할 예정이다. AV
+---
+[TITLE] MIT 암호학 워크숍에서 ‘Anthropic 결과 이해하기’ 패널이 열림
+[LINK] https://news.hada.io/topic?id=38087&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 08:33 KST
+[SOURCE] GeekNews
+[TOPIC] 신기술
+[SUMMARY]
+워크숍 일정의 패널 제목이 ‘ Understanding the Anthropic results ’에서 ‘ Discussion ’으로 변경됨 변경 대상은 12:00~12:30 패널 이며, 시간과 세션 유형은 그대로 유지됨 수정은 index.html 의 한 줄 교체 로, 패널 제목만 바뀜 같은 오전 일정에는 격자를 위한 양자 알고리듬 과 코드 기반 암호분석을 위한 AI 발표가 배치되어 있음 제공된 변경 내역에는 Anthropic 결과의 구체적 내용 이나 패널 제목을 바꾼 이유가 없음 패널 제목 변경 커밋 fc671dd 에서 index.html 의 일정 항목 한 줄을 삭제하고 한 줄을 추가함 12:00~12:30 항목의 …
+---
+[TITLE] 260평 서버실이 45평으로...네이버, 내년부터 액체냉각 기본 적용
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157902
+[PUBLISHED] 2026-11-30 08:00 KST
+[SOURCE] 테크M
+[TOPIC] 신기술
+[SUMMARY]
+네이버클라우드가 내년부터 신규 구축하는 서버실에 직접액체냉각(DLC) 방식을 기본 적용한다. GPU 세대교체로 서버의 소비전력이 급격히 늘면서 열을 식히는 방식에 변화를 준다. 냉각수를 활용하면 같은 IT 전력을 수용하는 데 필요한 서버실 면적을 260평에서 45평으로 줄일 수 있다.네이버클라우드는 지난 26일 서울 강남구 네이버 스퀘어 역삼에서 열린 'AI 팩토리' 미디어 라운드테이블을 통해 엔비디아 차세대 AI 컴퓨팅 시스템 베라 루빈 도입에 따른 데이터센터 설계 방식의 변화를 설명했다.설계 기준 변화는 데이터센터의 역할 변화에
+---
+[TITLE] 삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217915
+[PUBLISHED] 2026-11-30 06:23 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SUMMARY]
+삼성전자가 내년 1월 자체 개발한 첫 휴머노이드 로봇을 공개할 것으로 알려졌다. 폴더블폰 제조 과정에서 축적한 초정밀 가공 기술을 로봇 손에 적용하고, 자체 생산 공장을 활용해 상용화를 추진한다는 전략이다.로이터는 29일(현지시간) 소식통을 인용, 삼성전자가 최근 이사회에 휴머노이드 시제품을 시연했으며 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 이를 공개할 계획이라고 보도했다.지난 26일 노태문 대표 등이 참석한 시연에서는 로봇의 전신 제어와 팔·손을 이용해 물체를 정교하게 다루는 기술을 중점적으로 점검한 것으로
+---
+[TITLE] 주성엔지니어링, 메모리 미세화 한계 극복…2028년 매출 1兆 목표
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679750
+[PUBLISHED] 2026-11-29 18:00 KST
+[SOURCE] 블로터
+[TOPIC] 신기술, 산업
+[SUMMARY]
+반도체 회로 선폭을 줄이는 '미세화 공정'이 물리적 한계에 직면하면서 주성엔지니어링의 증착 기술이 글로벌 메모리 업계의 게임체인저로 부상하고 있다.D램 성능을 끌어올리는 핵심 장비인 원자층증착(ALD) 수요가 빠르게 늘고 있다. 아울러 기존 증착 방식의 빈틈을 채운 차세대 '원자층박막성장(ALG)' 기술 역시 상용화가 본궤도에 오르면서 주성엔지니어링의 연매출 1조원 클럽도 한층 가까워졌다.주성엔지니어링은 올해 3분기 연결 기준으로 매출 781억원, 영업이익 177억원을 달성했다. 매출은 지난해 동기 대비 32.8%, 영업이익은 42
+---
+[TITLE] 유니트리, 사람 움직임 실시간 복제하는 휴머노이드 원격 제어 기술 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217906
+[PUBLISHED] 2026-11-29 15:11 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SUMMARY]
+중국 유니트리 로보틱스가 사람의 전신 움직임을 실시간으로 재현하는 휴머노이드 원격 제어 시스템을 공개했다. 복싱과 달리기부터 손가락의 세밀한 움직임까지 재현할 수 있으며, 최대 동작 동기화율은 99.8%, 최소 지연 시간은 80밀리초(ms)에 달한다.유니트리는 27일 X와 유튜브 등을 통해 전신 원격 제어 시스템 '임바디드 아바타 V3.0 가디언(Embodied Avatar V3.0 Guardian)'의 시연 영상을 공개했다.영상에서는 사람이 주먹을 휘두르거나 달리면 휴머노이드 로봇이 같은 동작을 거의 동시에 따라 한다. 공중제비를
+---
+[TITLE] 중국 AI 관련주 폭락에도 신생 연구소에 뭉칫돈...역대 최대 5조 투자
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217907
+[PUBLISHED] 2026-11-29 15:02 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술, 산업
+[SUMMARY]
+중국 AI 관련주가 폭락하고 첨단 반도체 확보마저 어려워진 가운데 신생 AI 연구소에는 사상 최대 규모의 투자금이 몰리고 있다. AI 산업 전반에 대한 투자 열기가 식었지만, 새로운 기술적 돌파구를 마련할 차세대 연구진에 대한 투자자들의 기대는 여전히 크다는 분석이다.블룸버그는 23일(현지시간) 중국 투자정보 업체 IT쥐즈(ITjuzi)의 데이터를 인용, 올해 중국 초기 단계 AI 스타트업 약 300곳이 유치한 투자금이 260억위안(약 5조2000억원)으로 사상 최대를 기록했다고 보도했다.올여름 이후 AI 인프라 투자 열기가 식고
+---
+[TITLE] 머스크 "구글, 스페이스X 연산 자원 추가 확보에 관심"
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002087
+[PUBLISHED] 2026-11-29 14:28 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+구글이 일론 머스크가 이끄는 스페이스X의 AI 연산 자원을 추가로 확보할 가능성이 제기됐다. 구글은 이미 스페이스X와 엔비디아 그래픽처리장치(GPU) 약 11만대를 포28일(현지시각) 로이터통신에 따르면 머스크는 이날 엑스(X·옛 트위터)를 통해 구글이 스페이스X의 연산 자원을 추가로 임차하는 데 관심을 보였다고 밝혔다. 스페이스X는 기업공개(IPO)에 앞서 구글과 다년간의 클라우드 서비스 계약을 체결했다. 지난 6월 공개된 계약 조건에 따르면 구글은 올해 10월부터 2029년 6월까지 스페이스X에 매달 9억2000만달러를 지급한다
+---
+[TITLE] 반도체 호황이 만든 초과 부가가치 576조… 가계 몫은 7%
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002025
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+올해 반도체 호황으로 국내 기업이 창출하는 초과 부가가치가 576조원에 달할 것이라는 분석이 나왔다. 이 가운데 절반 이상은 기업에, 30%가량은 정부에 돌아가는 반면 가계에 귀속되는 몫은 7%에 그칠 것으로 추산됐다. 반도체 호황의 성과가 경제 전반으로 확산되기까지는 상당한 시차가 발생할 수 있다는 분석이다.29일 한국은행 조사국 조사총괄팀 이재호 차장·이영호 과장·추성윤 조사역은 BOK 이슈노트 ‘반도체발(發) 소득개선의 분배 및 지출 파급경로’ 보고서를 통해 이같이 밝혔다.연구진은 올해 국내 비금융법인의 총부가가치가 2392조
+---
+[TITLE] 삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679951
+[PUBLISHED] 2026-11-29 11:54 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+삼성전자가 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 ‘CES 2027’에서 자체적으로 개발한 휴머노이드 로봇을 처음으로 공개한다. 올해 7월 대표이사 직속 전담 조직인 RX사업추진실을 출범시킨 지 반년 만에 내놓는 첫 공식 성과다. 삼성전자 이사회는 지난 26일 RX사업추진실이 위치한 서울 우면동 서울R&D캠퍼스를 방문해 휴머노이드 시연을 참관하고 개발 현황을 점검했다. 현장에는 신제윤 이사회 의장과 김준성·허은녕·조혜경·이혁재 이사, 노태문 DX부문장 겸 RX사업추진실장, 윤장현 최고기술책임자(CTO)
+---
+[TITLE] 클로봇, 美 MIT와 피지컬 AI 개발…제조 자동화 영역 넓힐까
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679954
+[PUBLISHED] 2026-11-29 11:52 KST
+[SOURCE] 블로터
+[TOPIC] 신기술
+[SUMMARY]
+로봇 소프트웨어 기업 클로봇이 미국 매사추세츠공과대학교(MIT)와 손잡고 제조현장에 특화된 피지컬 인공지능(AI) 기술 개발에 나선다. 기존 자동화 설비가 대응하기 어려웠던 돌발 상황을 로봇이 스스로 판단하고 해결하는 기술을 확보해 제조공정 전반으로 로봇 소프트웨어의 적용 범위를 넓히겠다는 구상이다.29일 업계에 따르면 클로봇은 최근 산업통상부와 한국산업기술진흥원(KIAT)이 추진하는 글로벌산업기술협력센터(GITCC) 사업의 해외 공동연구기관인 MIT와 협약을 체결하고 연구에 착수했다. GITCC는 국내 기업과 해외 연구기관의 산업
+---
+[TITLE] 메모리값 급등에 美 스마트폰 출하량 9% 감소…애플 점유율 57%
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002080
+[PUBLISHED] 2026-11-29 11:44 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+올해 3분기 미국 스마트폰 시장이 메모리 반도체 가격 상승 여파로 역성장했다. 중저가 스마트폰을 중심으로 안드로이드 진영의 출하량이 감소한 가운데 애플은 시장점유율을 확대했다. 29일 시장조사업체 카운터포인트리서치에 따르면 올해 3분기 미국 스마트폰 출하량은 전년 동기 대비 9% 감소했다.애플의 시장점유율은 지난해 3분기 50%에서 올해 57%로 7%포인트 상승했다. 삼성전자 점유율은 24%에서 25%로 1%포인트 상승했다. 플래그십 스마트폰인 갤럭시S·Z 시리즈부터 중저가 제품인 갤럭시A 시리즈까지 다양한 제품군을 확보한 것이 주
+---
+[TITLE] 지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42938
+[PUBLISHED] 2026-11-29 11:10 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SUMMARY]
+인공지능(AI)이 가수의 음색을 재현하는 수준을 넘어 랩·힙합 특유의 빠른 발화와 복잡한 리듬, 아티스트 고유의 음악적 표현 방식까지 구현했다.광주과학기술원(GIST·지스트, 총장 임기철)은 AI학과 안창욱 교수 연구팀과 AI 음악 기업 큐리스틱이 래퍼 김하온(HAON)의 초기 음색과 랩 스타일을 AI로 구현했다고 29일 밝혔다.연구팀은 SBS 창사 36주년 특집 다큐멘터리 ‘나의 이방인’에 등장한 휴머노이드 로봇 아티스트 ‘노아(NOAH)’의 공연 음원 4곡을 제작했다. 대표곡 ‘스케이트보드(Skateboard)’ 관련 SNS 영
+---
+[TITLE] 클로봇, MIT와 117억원 규모 제조 AI 기술 개발 착수
+[LINK] https://www.etnews.com/20261129000044
+[PUBLISHED] 2026-11-29 11:05 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SUMMARY]
+클로봇이 미국 매사추세츠공과대(MIT)와 제조공정 자율화 및 예외상황 대응을 위한 인공지능(AI) 기술 공동 연구에 착수했다. 산업통상부와 한국산업기술진흥원(KIAT)이 추진하는 글로벌산업기술협력센터(GITCC) 사업의 일환이다. 연구 기간은 약 5년으로 정부지원금 100억원을 포함해 총 117억3000만원이 투입된다. 클로봇이 주관하고 MIT, 한국전자기술연구원(KETI), 화승R&A가 참여한다. 연구 목표는 기존 자동화 설비가 대응하지 못하
+---
+[TITLE] 삼성전자, 첫 '휴머노이드' CES 2027 공개...로봇 사업 본격화
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157895
+[PUBLISHED] 2026-11-29 10:46 KST
+[SOURCE] 테크M
+[TOPIC] 신기술
+[SUMMARY]
+삼성전자의 로봇 사업이 본격화한다. 삼성전자가 내년 1월 'CES 2027'에서 휴머노이드를 공개한다. 로보틱스경험(RX)사업추진실 첫 결과물이다.29일 업계에 따르면 삼성전자는 2027년 1월6일부터 9일까지(현지시각) 미국 라스베이거스에서 열리는 CES 2027에서 휴머노이드를 발표한다.삼성전자는 2030년까지 국내외 생산시설을 '인공지능(AI) 자율 공장'으로 전환할 계획이다. 제조 공정에 휴머노이드 로봇을 투입할 방침이다.이번에 선보이는 휴머노이드도 제조 현장에서 최대 성능을 발휘할 수 있는 로봇인 것으로 전해졌다. 전신 제
+---
+[TITLE] 삼성 로봇은 워크홀릭…‘노태문 직속’ 조직 성과 CES서 첫선
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002078
+[PUBLISHED] 2026-11-29 10:25 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SUMMARY]
+삼성전자가 2027년 1월 미국 라스베이거스에서 열리는 ‘CES 2027’에서 자체 개발한 휴머노이드를 처음 공개한다. 7월 노태문 대표이사(DX부문장 겸 RX사업추진실장) 직속으로 출범한 RX(Robotics eXperience)사업추진실이 내놓는 첫 성과다. 춤이나 덤블링 같은 화려한 동작보다 정교한 손 조작 등 실제 제조 현장에서 일하는 능력에 초점을 맞춘 것이 특징이다.삼성전자 이사회, 우면동서 휴머노이드 시연 점검29일 업계에 따르면 삼성전자 이사회는 26일 서울 우면동 서울R&D캠퍼스 내 RX사업추진실을 찾아 휴머노이드
+---
+[TITLE] CloudBolt wants to show which Kubernetes pods run up the GPU bill
+[LINK] https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/
+[PUBLISHED] 2026-11-29 05:51 KST
+[SOURCE] The New Stack
+[TOPIC] 신기술
+[SUMMARY]
+A cloud bill can tell you what you spent on GPUs. It’s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .
+---
+[TITLE] 샤오펑 "휴머노이드 가격 전기차 수준"...자동차 기술로 양산·수익화
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217899
+[PUBLISHED] 2026-11-28 18:02 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SUMMARY]
+중국 전기차 업체 샤오펑이 내년 출시할 휴머노이드 로봇의 가격을 전기차 수준으로 책정할 계획이라고 밝혔다. 자동차 사업의 AI 기술과 부품 공급망, 양산 노하우를 활용해 로봇 생산 비용을 낮추고 소프트웨어 구독을 결합해 자동차 사업을 뛰어넘는 수익성을 확보한다는 구상이다.구훙디 샤오펑 부회장 겸 공동대표는 26일 블룸버그 인터뷰를 통해 휴머노이드 로봇 '아이언(IRON)'의 가격을 전기차 판매 가격의 중간값과 비슷한 수준으로 책정할 계획이라고 밝혔다. 샤오펑의 전기차 판매 가격은 1만8000~4만4000달러(약 2400만~5900만
+---
+[TITLE] [카드뉴스] 800평 매장에 담긴 무신사의 성장기...기업가치 10조원 바라본다
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157884
+[PUBLISHED] 2026-11-28 08:30 KST
+[SOURCE] 테크M
+[TOPIC] 신기술
+[SUMMARY]
+기업공개(IPO)를 추진 중인 무신사가 자체 브랜드 '무신사 스탠다드'를 앞세워 새로운 성장동력 확보에 나섰습니다. 서울숲에 약 800평 규모의 대형 매장을 열고 패션과 뷰티, 생활용품, 로봇 카페를 결합한 복합 문화 공간을 선보이는 한편, 일본 시장에서도 브랜드 입지를 넓혀가고 있는데요. 기업가치가 최대 10조원까지 거론되는 지금, 온라인 패션 플랫폼으로 출발한 무신사가 글로벌 라이프스타일 기업으로의 도약을 준비하고 있습니다.
+---
+[TITLE] 엔비디아, SSD로 GPU 메모리 용량 한계 넘는다…키옥시아와 1페타바이트급 AI 메모리 확장 기술 실증
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42927
+[PUBLISHED] 2026-11-27 17:36 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SUMMARY]
+엔비디아(NVIDIA)가 고대역폭 메모리(High Bandwidth Memory, HBM)의 물리적 용량 한계를 극복하기 위해 고성능 솔리드 스테이트 드라이브(Solid-state Drive, SSD)를 활용한 GPU 메모리 확장 기술 개발에 속도를 내고 있다.기존 SSD를 단순한 데이터 저장장치가 아닌 GPU가 대규모 AI 데이터를 처리하는 데 활용할 수 있는 확장 메모리 계층으로 통합하는 접근 방식이다.일본 메모리 반도체 기업 키옥시아(Kioxia)는 지난 26일 엔비디아와 GPU의 유효 메모리 공간을 1페타바이트(PB) 이상으
+---
+[TITLE] 자율주행차 3000대로 늘리면 한국에서도 웨이모가 탄생할까?
+[LINK] https://byline.network/2026/11/27_291727374/
+[PUBLISHED] 2026-11-27 15:37 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 신기술
+[SUMMARY]
+정부가 내년 광주 등 5~6곳에서 도시 단위 실증을 벌이고 자율주행차 운행 규모를 3000대까지 늘린다. 웨이모·포니AI처럼 해외 기업이 수천대를 굴리며 사업을 키우는 만큼 한국도 상용화를 준비하는 듯하다. 하지만 차를 많이 달리게 하는 것과 사업에 성공하는 건 다른 문제다. 차두원 퓨처링크 대표는 한국 자율주행 산업이 아직 상용화보다 실증 단계에 가깝다고 진단했다. 그는 차량 확대 자체보다 이를 지속 가능한 사업으로 잇는 일이 중요하다며, 상용화가 가능한 수준의 비용·운영 체계를 갖추고 다양한 환경에서 실증해야 한다고 제언했다.
+---
+[TITLE] KOSA-보건산업진흥원, 업무협약 체결...바이오헬스 산업에 AI 기술 입힌다
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209844
+[PUBLISHED] 2026-11-30 14:29 KST
+[SOURCE] 데일리시큐
+[TOPIC] 산업, 규제
+[SUMMARY]
+한국인공지능·소프트웨어산업협회(KOSA)와 한국보건산업진흥원(KHIDI)은 지난 27일 서울 송파구 KOSA 회관에서 업무협약(MOU)을 체결했다고 30일 밝혔다. 협약식에는 서성일 KOSA 상근부회장과 정영훈 한국보건산업진흥원 기획이사 등 양 기관 주요 관계자가 참석해 바이오헬스 분야의 AI 도입 활성화 방안을 논의했다.이번 협약은 KOSA가 보유한 AI 공급기업 네트워크와 인재 양성 역량에 한국보건산업진흥원의 바이오헬스 기업 네트워크 및 산업·정책 전문성을 결합하기 위해 마련됐다. 양 기관은 각자의 강점을 연계해 기업이 실제로
+---
+[TITLE] 육군 이어 해군에도 AI 개발 인력 투입...네이버클라우드, 국방 사업 확대
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157907
+[PUBLISHED] 2026-11-30 13:49 KST
+[SOURCE] 테크M
+[TOPIC] 산업
+[SUMMARY]
+네이버클라우드가 육군 군수사령부에 이어 해군 해양정보단에도 AI 개발 인력을 투입한다.네이버클라우드는 해군 해양정보단, 한남대학교 국가 해양영역인식(MDA) 연구센터와 해군의 AI 전환(AX)을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 개별적으로 운용하고 있다. 네이버클라우드는 데이터 간 관계를 구조화하는 온톨로지 기술을 활용해 해양·기상·지형 등 공개 데이터를 연계하고 특정 해역과 시점, 함정 유형에 따른 작전 수행 가능 여부를 AI로 분석하는 기술을 실증한
+---
+[TITLE] AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217931
+[PUBLISHED] 2026-11-30 12:11 KST
+[SOURCE] AI타임스
+[TOPIC] 산업
+[SUMMARY]
+미국의 AI 데이터센터 건설 경쟁이 노동시장과 기존 산업은 물론 도시 공간까지 바꾸고 있다. 숙련 노동자와 제조 자원 확보 경쟁으로 주택 건설업계와 방위산업의 부담이 커지는 가운데, 도심에 고층 데이터센터를 건설하는 방안까지 등장했다.CNBC는 28일(현지시간) 미국 전역에서 AI 데이터센터 건설에 필요한 전기 기술자와 배관공 등 숙련 노동자 확보 경쟁이 치열해지면서 기존 건설업계가 인력난에 시달리고 있다고 보도했다.미국 건설업협회(ABC)는 올해 건설 수요를 충족하기 위해 34만9000명의 신규 인력이 필요할 것으로 추산했다. 이
+---
+[TITLE] 숭실대 AI융합연구원, 산학협력 우수성과로 과기정통부 장관상 수상
+[LINK] https://www.etnews.com/20261130000218
+[PUBLISHED] 2026-11-30 11:20 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+숭실대학교 AI융합연구원이 인공지능(AI) 융합 분야 고급인재 양성과 산학협력 성과를 인정받아 과학기술정보통신부 장관상을 수상했다. 숭실대(총장 이윤재)는 AI융합연구원이 제주 롯데호텔에서 열린 'ITRC 워크숍 2026'에서 AI·ICT 고급인재양성사업 산학협력 부문 우수과제로 선정돼 과기정통부 장관상을 받았다고 밝혔다. ITRC 워크숍은 과기정통부와 정보통신기획평가원(IITP)이 AI·ICT 고급인재양성사업 참여 연구센터의 역량 강화와 연구
+---
+[TITLE] 상명대, AI 기반 엔터테인먼트 콘텐츠 제작·취업 교육 운영
+[LINK] https://www.etnews.com/20261130000196
+[PUBLISHED] 2026-11-30 10:57 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+상명대학교가 인공지능(AI)을 활용한 엔터테인먼트 콘텐츠 제작 교육을 통해 대중음악 산업 진출을 희망하는 학생들의 실무 역량과 취업 경쟁력 강화에 나섰다. 상명대(총장 김종희) 대학일자리본부는 대중음악·엔터테인먼트 분야 기업에서 인턴십을 수행 중인 학생 29명을 대상으로 'AI 기반 엔터테인먼트 콘텐츠 제작 및 취업 역량 강화 교육'을 운영한다고 밝혔다. 교육은 문화체육관광부와 한국콘텐츠진흥원이 지원하는 '2026 대중음악 비즈니스 인력양성 사
+---
+[TITLE] 더존비즈온, '더존 아카데미' 3기 개강…“ERP·AI 실무 인재 키운다”
+[LINK] https://www.etnews.com/20261130000180
+[PUBLISHED] 2026-11-30 10:44 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+더존비즈온이 인공지능(AI) 개발 실습을 더해 기업 현장에서 전사자원관리(ERP)와 AI를 함께 활용할 수 있는 실무 인재를 키운다. 더존비즈온은 ERP·AI 융합 인재 양성 프로그램 '더존 아카데미' 3기 과정을 개강했다고 30일 밝혔다. 더존 아카데미는 더존비즈온의 ERP와 AI 기술을 고객 현장에 적용할 수 있는 실무 인재를 키우는 교육 프로그램이다. 이론 강의에 그치지 않고 시연과 실습, 평가를 거쳐 실제 구축 현장에서 쓰는 역량을 갖추
+---
+[TITLE] 네이버클라우드, 해군 해양정보에 AI 접목…작전 의사결정부터 조난자 수색구조까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42945
+[PUBLISHED] 2026-11-30 09:45 KST
+[SOURCE] 인공지능신문
+[TOPIC] 산업
+[SUMMARY]
+네이버클라우드(대표 김유원)가 해군의 해양정보 분석과 작전 의사결정 지원, 해양 안전 분야에 인공지능(AI)을 접목하는 국방 인공지능 전환(AX)에 나선다.네이버클라우드는 지난 27일 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 ‘해군 해양영역인식(Maritime Domain Awareness·MDA) 및 AI 대전환 추진을 위한 업무협약’을 체결했다고 30일 밝혔다.해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용하고 있다. 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 해군 실무자들과 분산된 해
+---
+[TITLE] 소프트웨어는 죽었거나, 죽어가거나, 사망 예고를 받았다
+[LINK] https://news.hada.io/topic?id=38084&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 07:17 KST
+[SOURCE] GeekNews
+[TOPIC] 산업
+[SUMMARY]
+AI로 내게 맞는 앱을 직접 만드는 시대 가 오면, 범용 앱 시장과 소프트웨어 엔지니어라는 직업 자체도 사라질 것으로 전망함 Claude Apps 로 Claude Artifacts를 시작 메뉴나 독에 놓을 수 있게 되면서, 개인용 소프트웨어를 만드는 진입장벽이 사실상 없어진 것으로 봄 5명 미만이 쓰는 소프트웨어 는 구매보다 AI로 원하는 동작을 직접 만드는 쪽으로 이동할 수 있음. 기존 앱의 사용법을 배우거나 예상과 다른 동작에 맞출 필요가 없기 때문임 조직 내부용 기업 소프트웨어 에는 여러 사용자의 요구를 조율하고 시스템을 관찰, 유지, 적응 …
+---
+[TITLE] An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier
+[LINK] https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/
+[PUBLISHED] 2026-11-30 04:04 KST
+[SOURCE] The Decoder
+[TOPIC] 산업
+[SUMMARY]
+Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a "Forthcoming statement" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared fi
+---
+[TITLE] [취업 걱정 없는 명품학교] 〈523〉 글로벌학산고등학교
+[LINK] https://www.etnews.com/20261127000214
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+'기업이 먼저 찾는 인재, 현장에서 완성되는 실력' 전라북도 정읍시에 자리한 글로벌학산고등학교(교장 김성준)가 지역 산업 연계 교육과 글로벌 역량 강화, 인공지능(AI) 융합 교육을 결합해 명문 특성화고로 도약하고 있다. 1980년 개교 이래 1만 800여 명의 졸업생을 배출한 글로벌학산고는 보건간호과·제과제빵과·글로벌외식조리과·헤어미용과·글로벌미디어콘텐츠과 등 5개 특화 학과를 운영하며 현장 맞춤형 실무 인재를 길러내고 있다. 글로벌학산고 직
+---
+[TITLE] [취업 걱정 없는 명품학교] 〈526〉 서울신정고등학교
+[LINK] https://www.etnews.com/20261127000210
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+인공지능(AI) 기반의 창의적인 직업교육으로 4차 산업혁명 시대를 선도하는 서울신정고등학교(교장 유성은)가 '바른 인성과 실력을 겸비한 창의적인 인재 육성'을 기치로 내걸고 미래형 특성화고의 새로운 지평을 열어가고 있다. 1978년 1월 '성실·친절·협동'의 교훈 아래 개교한 서울신정고는 48년간 3만 7760명의 졸업생을 배출하며 한국 산업 발전에 기여해 온 전통의 명문이다. 서울 강서구에 자리한 서울신정고는 시대 트렌드에 맞춘 4개 특화 학
+---
+[TITLE] [취업 걱정 없는 명품학교] 〈524〉 경북기계명장고등학교
+[LINK] https://www.etnews.com/20261127000209
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 전자신문
+[TOPIC] 산업
+[SUMMARY]
+전문 숙련기술에 인공지능(AI)과 미래 신기술을 더하고, 졸업생과 재학생이 함께 성장하는 선순환형 교육문화가 자리 잡은 경북기계명장고등학교(교장 정조운)가 미래 산업을 이끌 융합형 기술인재 양성에 속도를 내고 있다. 2018년 특성화고로 전환해 2021년 2월 첫 졸업생을 배출한 경북기계명장고는 꿈·끼·땀을 바탕으로 미래 대한민국명장 육성을 목표로 삼고 있다. 기계가공과 용접 분야의 전문 숙련기술에 AI와 디지털 제조기술을 접목한 교육과정이 강
+---
+[TITLE] "브랜드·제품·기술 LG가 최고"...LG전자, 세계 공략 강화
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157896
+[PUBLISHED] 2026-11-29 11:50 KST
+[SOURCE] 테크M
+[TOPIC] 산업
+[SUMMARY]
+LG전자가 세계 시장 공략을 강화했다. ▲브랜드 ▲인재 ▲인공지능(AI) 홈 주도권 사수에 나섰다.29일 LG전자는 지난 26일(현지시각) 멕시코 몬테레이공과대학에 '어나더 캠퍼스'를 개설했다고 밝혔다.어나더 캠퍼스는 대학생 대상 LG전자 제품과 기술 홍보 공간이다. LG전자 '라이프스굿(Life's Good)' 가치를 반영했다. 국내 4개 대학에 설치했다.몬테레이공대는 해외 첫 어나더 캠퍼스다. 멕시코는 LG전자 미주 생산거점이 위치한 국가다. 규모는 276제곱미터(㎡)다. 개방형 커뮤니티 공간 '라이프스굿 소셜 허브'와 제품 체
+---
+[TITLE] 김범수 창업자 '무죄' 확정...사법 리스크 털어낸 카카오, 재도약 '속도'
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157890
+[PUBLISHED] 2026-11-27 18:42 KST
+[SOURCE] 테크M
+[TOPIC] 산업, 규제
+[SUMMARY]
+SM엔터테인먼트 인수 과정에서 시세조종 혐의를 받아온 김범수 카카오 창업자 겸 미래이니셔티브센터장의 무죄가 확정됐다. 1심에 이어 항소심에서도 무죄가 선고된 가운데 검찰이 상고하지 않으면서 장기간 이어진 카카오의 사법 리스크가 해소된 것이다. 이번 무죄 선고로 카카오는 경영 불확실성을 덜어낸 만큼 인적분할과 인공지능(AI) 사업 확대 등 주요 경영 현안에 집중할 수 있을 것으로 보인다.27일 서울남부공소청은 김 센터장의 자본시장법 위반 혐의에 대해 무죄를 선고한 2심 판결에 상고하지 않기로 했다. 상고 기한인 27일까지 검찰이 상고
+---
+[TITLE] 李대통령 "방송미디어 낡은 규제 합리적으로 개선"
+[LINK] https://zdnet.co.kr/view/?no=20261130111840
+[PUBLISHED] 2026-11-30 11:50 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 규제
+[SUMMARY]
+[지디넷코리아]인공지능(AI)과 OTT 확산으로 방송미디어 산업 환경이 급변하는 가운데 정부와 국회가 낡은 규제 개선과 산업 경쟁력 강화에 뜻을 모았다. 이재명 대통령은 30일 서울 중구 롯데호텔서울에서 열린 방미통위 방송대상에서 성기홍 홍보소통수석이 대독한 축사에서 “OTT와 온라인 기반 플랫폼 확산, AI 발전 등으로 방송미디어 산업은 큰 변화에 직면해 있다”며 “정부는 이러한 변화에 발맞춰 시대에 맞지 않는 낡은 규제를 합리적으로 개선하겠다”고 밝혔다.이어 “창의적인 콘텐츠가 자유롭게 제작돼 세계 시장에서 정당한 가치를 인정받을 수 있도록 방송미디어 산업 혁신과 성장을 적극 지원하겠다”고 덧붙였다.김종철 방미통위원장은 “방송미디어 콘텐츠 영역과 형식은 확장되고 있으며, 미디어 환경 변화에 따라 시청자와 콘텐츠가 만나는 방식도 다양해지고 있다”며 “방미통위는 앞으로도 방송 현장 목소리에 귀 기울이고, 모든 국민이 방송미디어 혜택을 차별 없이 누리는 미디어 기본사회를 만들어 가겠다
+---
+[TITLE] [AI는 지금] AI 거품 우려…신흥국 채권에 돈 몰린다
+[LINK] https://zdnet.co.kr/view/?no=20261130095855
+[PUBLISHED] 2026-11-30 11:23 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 규제
+[SUMMARY]
+[지디넷코리아]글로벌 인공지능(AI) 투자 열풍이 주춤하면서 신흥국 채권이 AI 투자 위험을 피하려는 글로벌 투자자들의 새로운 자금 피난처로 부상하고 있다.29일(현지시간) 블룸버그통신에 따르면 올해 4분기 들어 신흥국 현지 통화 표시 채권은 0.7% 수익률을 기록했다. 같은 기간 모건스탠리캐피털인터내셔널(MSCI) 글로벌 주가지수가 5.7% 하락한 것과 대조적이다.신흥국 채권은 통상 글로벌 금융시장 불확실성이 커질 때 투자자들이 우선 처분하는 위험자산으로 분류돼 왔다. 그러나 빅테크의 대규모 AI 투자가 실질 수익으로 이어질지에 대한 의구심이 커지면서 비교적 AI 투자 영향이 제한적인 신흥국 채권의 매력이 높아지고 있다.영국 자산운용사 M&G인베스트먼츠가 JP모건체이스 신흥국 외화 표시 국채·회사채 및 현지 통화 표시 국채 지수를 분석한 결과, 전체 신흥국 채권에서 AI에 직접 노출된 비중은 약 1.5%에 불과했다. 신흥국 채권 수익률은 미국 기술기업 투자 규모보다 각국 물가와 통
+---
+[TITLE] [AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217912
+[PUBLISHED] 2026-11-30 05:51 KST
+[SOURCE] AI타임스
+[TOPIC] 규제
+[SUMMARY]
+AI타임스와 이스트에이드의 11월 넷째 주(11월20일~26일) 이슈 분석 결과, 조희대 대법원장 탄핵 추진과 코스피 급락, 수능 부정행위 논란 등이 상위권을 차지했다.이번 주 검색량 1위는 '조희대 대법원장 탄핵(6.97%)'이 차지했다. 대법원이 한덕수 전 국무총리의 내란 사건 2심 판결을 일부 무죄 취지로 파기환송한 것을 계기로 더불어민주당은 20일 조 대법원장 탄핵 추진을 당론으로 채택했다.민주당은 12·3 비상계엄 2주기인 내달 3일 탄핵소추안을 발의하고, 9일 국회 본회의에 보고하는 방안을 검토 중인 것으로 알려졌다.전국
+---
+[TITLE] 이주희 의원 "AI 이용자 보호 실효성 높여야"…30일 정책토론회
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002082
+[PUBLISHED] 2026-11-29 13:14 KST
+[SOURCE] IT조선
+[TOPIC] 규제
+[SUMMARY]
+AI 서비스 이용자 보호 방안을 모색하기 위해 학계와 산업계, 법조계 전문가들이 한자리에 모인다. 이용자 권리 보장과 사업자의 보호 의무 등 AI 서비스에 특화된 법·제도 개선 방안을 논의할 예정이다.이주희 더불어민주당 의원은 오는 30일 오후 3시 서울 여의도 시너지워크센터 대회의실에서 정보통신정책연구원(KSIDI)과 함께 'AI 서비스에서 이용자 보호를 위한 정책토론회'를 개최한다.이번 토론회에선 AI 서비스 확산에 따라 새롭게 나타나는 이용자 보호 문제를 살펴보고 이용자 권익을 실질적으로 보장하기 위한 법·제도 개선 방향을 논
+---
+[TITLE] 앨리스 황 관련 중국 데이터센터서 블랙웰 확인…일련번호까지 추적
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217891
+[PUBLISHED] 2026-11-28 15:49 KST
+[SOURCE] AI타임스
+[TOPIC] 규제
+[SUMMARY]
+앨리스 황과 관련된 중국 상하이 데이터센터에 미국의 수출 규제 대상인 엔비디아의 '블랙웰' AI 칩이 설치된 사실이 문서를 통해 확인됐다. 젠슨 황 엔비디아 CEO가 크기와 무게 때문에 밀수가 어렵다고 설명했던 대형 서버 랙의 일련번호와 제조사까지 밝혀졌다.블룸버그는 27일(현지시간) 중국 규제 당국에 제출된 금융기관 서류를 분석한 결과, 상하이 양쯔강 삼각주 데이터센터에 엔비디아의 'GB300 NVL72' 서버 랙과 'GB200' 서버가 설치된 것으로 나타났다고 보도했다.앞서 로이터는 25일 앨리스 황 관련 기업들이 중국에서 3억
+---
+[TITLE] SKB, 와이파이 문제 자가 진단·복구 기술 개발
+[LINK] https://zdnet.co.kr/view/?no=20261130140040
+[PUBLISHED] 2026-11-30 14:56 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SUMMARY]
+[지디넷코리아]SK브로드밴드는 가입자가 와이파이(WiFi) 품질 저하를 인지하기 전에 단말기가 스스로 상태를 진단하고 문제를 해결하는 기술을 개발해 특허를 출원했다고 30일 밝혔다.기술은 정보통신 전문기업 에이치원래디오, 머큐리와 공동 개발했다. 핵심은 와이파이 공유기(AP)에 축적된 네트워크 품질 데이터를 분석해 이상 징후를 파악하고 필요한 조치를 자동으로 수행하는 것이다.기존엔 품질 문제가 발생하면 가입자가 고객센터에 문의하거나 서비스매니저 방문을 요청해야 했다. 앞으로는 단말기가 먼저 문제를 감지하고 재부팅이나 채널 변경 등 조치를 수행한다.단말기는 소프트웨어 업그레이드를 통해 시간대별 네트워크 품질 데이터를 분석한다. 웹서핑과 동영상 시청, 게임 등 이용 환경에 따라 연결 지연과 품질 저하, 트래픽 이상 등을 진단하고 적절한 조치를 실행하는 방식이다.SK브로드밴드는 기가 와이파이 6, 7 이용자를 대상으로 우선 적용한 뒤 2027년엔 전체 와이파이 단말기로 확대할 계획이다. 
+---
+[TITLE] 쿠도커뮤니케이션, 교정·요양시설 AI CCTV 위험 탐지 사업 수주
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209849
+[PUBLISHED] 2026-11-30 14:54 KST
+[SOURCE] 데일리시큐
+[TOPIC] 일반
+[SUMMARY]
+쿠도커뮤니케이션이 교정시설과 요양시설 등 폐쇄형 보호시설의 안전사고를 예방하는 AI CCTV 관제 기술 개발에 착수한다.쿠도커뮤니케이션은 과학기술정보통신부가 추진하고 한국연구재단이 관리하는 '2026년도 첨단기술을 활용한 사회문제해결 실증확산지원' 사업에서 '폐쇄형 보호시설 CCTV의 AI 기반 위험상황 신속대응 기술 개발 및 실증' 과제를 수주했다고 30일 밝혔다.총 18.7억 원 규모로 진행되는 이번 사업은 올해 8월부터 2028년 7월까지 2년간 추진되며, 주관기관인 쿠도커뮤니케이션과 함께 차세대융합기술연구원, 한남대학교가 공
+---
+[TITLE] 이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680000
+[PUBLISHED] 2026-11-30 14:33 KST
+[SOURCE] 블로터
+[TOPIC] 일반
+[SUMMARY]
+인공지능(AI) 기반 통합 인프라 기업 이도테라원이 총사업비 8700억원 규모의 수도권 대형 AI 데이터센터 개발사업을 위한 본프로젝트 파이낸싱(PF)을 마무리하고 시공에 들어가며 사업을 본격화했다.이도테라원은 신한투자증권을 금융주관사로 선정하고 산업은행·신한은행·이화자산운용 등 국내 주요 금융기관이 참여한 인천 서해구 원창동 데이터센터 본PF 금융 약정을 체결했다고 30일 밝혔다. 시설은 2029년 하반기 준공을 목표로 하고 있다.이번 데이터센터는 인천에 들어선다. 연면적은 3만9174㎡(1만1850평), 지하 4층에서 지상 11
+---
+[TITLE] [금복이의 금 이야기] 기술주 회복에 금 반등…AI투자 낙관이 매도 불러
+[LINK] https://zdnet.co.kr/view/?no=20261130140048
+[PUBLISHED] 2026-11-30 14:01 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SUMMARY]
+[지디넷코리아]11월 4주차 금에는 두 경로가 함께 작동했다. 기술주 회복으로 손실 보전 목적의 금 매도 필요가 줄면서 금은 반등을 하였다. 반면 경기와 AI 투자에 대한 낙관이 국채 매도를 부르면 금리가 올라 금의 보유 부담을 높일 수 있다. 주식 상승이 금에 언제나 호재라는 뜻은 아니다. 이번 주에는 전자의 매도 압력 완화가 금값을 설명하는 데 적절하다고 보여진다. 차주에도 이런 흐름이 이어질지 관망하면서 금의 추가 상승여부를 확인할 때이다.
+---
+[TITLE] 네이버, 플레이스 '몸집 키우기'...오프라인 생태계 주도권 잡는다
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157914
+[PUBLISHED] 2026-11-30 13:54 KST
+[SOURCE] 테크M
+[TOPIC] 일반
+[SUMMARY]
+네이버가 플레이스를 중심으로 온·오프라인 생태계 확장에 속도를 내고 있다. 음식점부터 자동차 정비소, 골프장 등 업종별 전문 사업자들과의 협력을 확대하며 이용자의 장소 탐색 및 예약 편의성을 높이고 오프라인 사업자의 매장 운영과 고객관리까지 지원하는 모습이다. 특히 생성형 인공지능(AI)의 확산으로 독자적인 데이터 확보의 중요성이 커지고 있는 만큼 네이버는 폭넓은 오프라인 사업자 네트워크를 기반으로 차별화된 플랫폼 경쟁력을 확보한다는 전략이다.업종별 전문 사업자와 '맞손'...플레이스 저변 확대30일 업계에 따르면 네이버가 외부 사
+---
+[TITLE] 네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217937
+[PUBLISHED] 2026-11-30 13:50 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+네이버가 해군의 AX를 위한 토대를 다진다.네이버클라우드(대표 김유원)는 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 '해군 해양영역인식(MDA) 및 AX 추진을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 해군이 보유한 방대한 해양 데이터를 AI로 융합·분석해 해양 작전 지원과 해양 안전 분야에 활용한다는 구상이다.MDA는 선박정보, 해양환경, 기상, 해저지형 등 해양에서 발생하는 다양한 정보를 종합적으로 파악하는 개념이다. 해양정보단은 해양·기상·지형·영상·음향 등 총 9개 정보체계를 운용중이다. 하지만 각 체계가 개별
+---
+[TITLE] 문체부, 아세안 정상회의 계기 한국 특집 프로그램 8개 공동 기획
+[LINK] https://zdnet.co.kr/view/?no=20261130112735
+[PUBLISHED] 2026-11-30 13:34 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SUMMARY]
+[지디넷코리아]아세안 주요 방송사가 한국의 인공지능(AI) 기술과 K컬처, 인적 교류 등을 조명했다. 현지 언론도 한국에서 일하고 공부하는 자국민의 이야기를 잇달아 보도했다.문화체육관광부는 아세안 7개국 방송사와 공동 기획한 한국 특집 프로그램 8개가 현지에서 방송됐다고 30일 밝혔다.지난 13일부터 18일까지 총 12회에 걸쳐 진행된 이번 특집은 필리핀 마닐라에서 열린 제49차 아세안 정상회의를 계기로 마련됐다. 필리핀 GMA, 태국 아마린TV, 베트남 VTV, 인도네시아 메트로TV, 라오스 LNTV, 말레이시아 TV3, 캄보디아 CNC 등이 참여했다.태국 아마린TV는 한국의 AI 기술을 소개하며 사람을 위한 기술과 한국·아세안의 공동 발전 가능성을 조명했다. 말레이시아 TV3는 K컬처를 중심으로 양국의 문화적 접점을 다뤘다. 방송 이후 라오스·캄보디아·말레이시아·베트남의 신문과 통신사 5곳도 관련 내용을 보도했다. 특히 한국에서 생활하는 자국민의 이야기에 주목했다.라오스 국영통신
+---
+[TITLE] ICE, 이민자 체포 위한 Flock 카메라 사용 급증
+[LINK] https://news.hada.io/topic?id=38106&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 13:31 KST
+[SOURCE] GeekNews
+[TOPIC] 일반
+[SUMMARY]
+미국 이민세관단속국 ICE 가 이민자를 추적하기 위해 Flock Safety의 AI 통합 감시 카메라 활용을 늘리고 있음 ACLU의 Chad Marlow에 따르면, ICE는 주정부와 지방 경찰을 통한 대리 조회 로 전국 10만 대가 넘는 Flock 자동 번호판 인식 카메라망에서 수천 건을 검색함 ‘immigration’ 같은 검색어를 제한하는 보호장치 가 있지만, 수사 사유에 ‘investigation’, ‘hehehe’, ‘LOL’을 입력해 검색하는 등 실질적인 제약이 없다는 비판을 받음 Flock 은 연방정부와 협력하지 않는다는 입장을 유지하며, 주요 번호판 인식 장비 공급업체 …
+---
+[TITLE] CJ올리브네트웍스 CRM 솔루션 '브레이즈', 네이버 주요 서비스 확대 적용
+[LINK] https://www.etnews.com/20261130000291
+[PUBLISHED] 2026-11-30 13:23 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+CJ올리브네트웍스는 마케팅 자동화 고객관계관리(CRM) 솔루션 '브레이즈'를 네이버 주요 서비스에 확대 적용한다고 30일 밝혔다. 브레이즈는 고객 행동 데이터를 기반으로 초개인화 마케팅을 진행하는 대표적인 글로벌 마테크(MarTech) 솔루션이다. 마테크는 마케팅(Marketing)과 기술(Technology)의 합성어로, 데이터와 AI를 활용해 인앱 메시지, 푸시 알림, SMS 등 다양한 채널에서 실시간 개인 맞춤형 메시지를 자동 발송할 수
+---
+[TITLE] 드래프타입 "AI·공간 데이터로 옥외광고 혁신…광고계 팔란티어 될 것"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217914
+[PUBLISHED] 2026-11-30 13:16 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+옥외광고는 한 번에 수천만원에서 수억원을 투자하는 데도 광고 위치 선정이나 효과 예측, 성과 측정이 쉽지 않은 분야다. AI·데이터 기반 옥외광고 솔루션 '애드타입'을 운영하는 드래프타입은 사람들의 이동 경로와 공간 특성을 분석해 광고 기획부터 집행, 성과 측정까지 지원한다.양승만 드래프타입 공동 창업자 겸 최고전략책임자(CSO)는 "K뷰티 브랜드가 AI에 2030 외국인 대상 화장품 광고를 할 만한 지역을 물으면 그럴듯하게 명동이나 성수동을 추천할 것"이라며 "그러나 그 중 해당 타깃과 실제 광고를 볼 사람은 몇 명인지, 같은 비
+---
+[TITLE] 삼성전자, 사진 촬영 후 각도 바꾸는 AI 기능 개발
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217935
+[PUBLISHED] 2026-11-30 13:06 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+삼성전자가 AI를 활용해 이미 촬영한 사진의 각도와 원근감까지 바꾸는 기능을 개발 중인 것으로 알려졌다. 갤럭시 AI의 사진 편집 기능이 사물 제거와 배경 생성, 자연어 기반 편집을 넘어 사진 속 공간 자체를 재구성하는 수준으로 발전하고 있다.안드로이드 어소리티는 삼성전자의 '원 UI(One UI) 9.5' 베타 버전 사진 편집 앱에서 '리컴포즈(Recompose)'라는 새로운 AI 기능을 개발 중인 흔적이 발견됐다고 26일(현지시간) 보도했다.리컴포즈는 갤럭시 AI의 사진 편집 기능인 '포토 어시스트(Photo Assist)'에
+---
+[TITLE] 토스뱅크, 3분기 누적 순이익 992억원…전년 대비 21.87% 증가
+[LINK] https://zdnet.co.kr/view/?no=20261130110522
+[PUBLISHED] 2026-11-30 11:25 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SUMMARY]
+[지디넷코리아]토스뱅크는 2026년 3분기 누적 당기순이익 992억원으로 전년 대비 21.87% 증가했다고 30일 밝혔다. 토스뱅크는 비이자이익 확대와 여신 상품 다변화로 인해 수익 기반이 확대됐다고 부연했다.3분기 기준 여신 잔액은 15조8979억원으로 전년 대비 2.93% 늘었다. 10월부터 토스뱅크는 주택담보대출을 판매 중이다. 전체 여신 중 보증부 대출 비중은 41%다.3분기 기준 수신 잔액은 28조6831억원으로 전년 대비 5.65% 감소했다.자산관리 부문 상품 라인업 확대 등으로 비이자이익은 흑자로 전환됐다. 3분기 누적 비이자손익은 163억원이다. 2025년 3분기 누적 토스뱅크 비이자이익은 334억원 적자였다.자산관리의 경우 채권·발행어음·해외채권 등 제휴 금융사의 상품을 한곳에서 확인할 수 있는 ‘목돈 굴리기’는 9월 누적 판매 연계액 30조원을 돌파했다. 지난해 말 22조원 이후 9개월 만에 8조원가량 늘났다. 4분기 펀드 서비스까지 새롭게 선보여 비이자수익 증대에
+---
+[TITLE] 토스뱅크, 3분기 누적 순익 '21.8%'↑...사업 포트폴리오 다각화 '속도'
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157908
+[PUBLISHED] 2026-11-30 11:25 KST
+[SOURCE] 테크M
+[TOPIC] 일반
+[SUMMARY]
+토스뱅크가 체크카드와 자산관리 등 비이자이익 기반을 확대하는 동시에 여신 포트폴리오 다각화와 수신 상품 경쟁력 강화를 통해 수익성 개선세를 이어갔다. 특히 중저신용자 포용금융 기조를 유지하면서도 데이터 기반 신용평가와 선제적인 채권 관리를 통해 자산 건전성을 안정적으로 관리했다. 토스뱅크는 이를 기반으로 인공지능(AI)을 활용한 개인화 금융 서비스 고도화와 기업뱅킹 진출을 통해 새로운 성장동력 확보에 나설 계획이다.30일 토스뱅크는 올해 3분기 누적 당기순이익 992억원을 기록했다고 밝혔다. 이는 전년 동기 대비 21.8% 증가한
+---
+[TITLE] 네이버클라우드, 해군 해양정보단·한남대와 협력…해군 해양정보에 AI 접목
+[LINK] https://www.etnews.com/20261130000201
+[PUBLISHED] 2026-11-30 11:02 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+네이버클라우드가 해군이 보유한 방대한 해양 데이터를 인공지능(AI)로 융합·분석해 해양 작전 지원과 해양 안전 분야에 활용할 수 있는 AI 기술 개발에 나선다. 네이버클라우드는 해군 해양정보단, 한남대학교 국가 MDA 연구센터와 '해군 해양영역인식(MDA) 및 AI 전환(AX) 추진을 위한 업무협약(MOU)'을 체결했다고 30일 밝혔다. MDA는 선박정보, 해양환경, 기상, 해저지형 등 해양에서 발생하는 다양한 정보를 종합적으로 파악하는 개념이
+---
+[TITLE] 엔코아, 국방정보본부 AI 민간자문기업 위촉...국방 데이터 표준화·AI 역량 강화 지원
+[LINK] https://www.etnews.com/20261130000197
+[PUBLISHED] 2026-11-30 10:57 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+SK네트웍스 자회사인 인공지능·데이터 전문기업 엔코아가 국방정보본부가 선정한 AI 민간자문기업으로 위촉됐다고 30일 밝혔다. 엔코아는 전문 역량인 AI 데이터 관리와 활용, 온톨로지 기반 AI 데이터 전략, 다양한 산업에서의 축적된 경험을 기반으로 국방 분야의 AI 역량 강화와 고도화를 위한 자문 활동을 수행하게 된다. 기간은 2027년 12월까지다. 국방정보본부의 이번 AI 민간자문기업 위촉은 민간의 AI 전문성과 경험을 국방 분야에 접목하고
+---
+[TITLE] “의료 AI 사업 확장”…아이티아이즈, 의료기관·국가 연구사업단과 MOU
+[LINK] https://www.etnews.com/20261130000129
+[PUBLISHED] 2026-11-30 10:07 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+인공지능(AI) 플랫폼 전문 기업 아이티아이즈는 호남·강원 초광역 바이오메디컬 임상 인프라와 의료데이터 IT 전문 역량을 결합해 연구협력 생태계를 구축한다고 30일 밝혔다. 아이티아이즈는 의료기관과 임상연구 협력으로 의료데이터 활용 기반을 강화하고 국가 연구사업단과 공동 연구개발 및 신규 과제 발굴을 추진해 의료AI 사업 경쟁력을 확대할 방침이라고 설명했다. 회사는 먼저 전남대학교병원 의생명연구원, 강원대학교병원 의생명연구원, 화순전남대학교병원
+---
+[TITLE] 파네시아, SK 'K-AI 얼라이언스' 패널로… 소버린 AIDC 등 AI 인프라 전략 논의
+[LINK] https://www.etnews.com/20261130000124
+[PUBLISHED] 2026-11-30 10:05 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+AI 인터커넥트 기업 파네시아(대표 정명수)는 지난 27일 서울 워커힐 호텔에서 열린 SK그룹 주관 'K-AI Alliance Seoul Meetup 2026'에서 정명수 대표가 AI 인프라 분야 패널로 참여해 SK의 AI 인프라 비전과 소버린 AI 데이터센터 발전 방향을 주제로 논의했다고 밝혔다. 이번 패널 토의는 주영표 SK하이닉스 부사장 진행으로 열렸으며, 정명수 대표를 비롯해 김주영 하이퍼엑셀 대표, 박진호 포인투테크놀로지 대표가 패널로
+---
+[TITLE] AI가 바꾸는 일터에서 살아남기
+[LINK] https://news.hada.io/topic?id=38092&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 09:31 KST
+[SOURCE] GeekNews
+[TOPIC] 일반
+[SUMMARY]
+AI로 반복 업무를 더 싸게 처리할 수 있게 되면, 그 일을 해온 사람은 일감과 수입부터 줄어들 수 있음. 경력을 지키려면 고객이 내 판단을 믿고 결과까지 맡기는 일을 늘려야 함 AI 도입에 따른 격차는 기술 접근성뿐 아니라 실험할 시간과 자율성 에서도 벌어짐. 납기 압박 속에서는 도구를 한 번 써 보고 결과가 미흡하면 학습을 포기하기 쉬움 앞으로는 인건비 절감에 따른 노동 조건 악화, 반복 업무와 신뢰 기반 업무의 양극화, 소규모 사업의 확산이라는 세 가지 미래 가 가능하며, 직업과 처지에 따라 동시에 뒤섞일 수도 있음 AI로 …
+---
+[TITLE] 데이터센터 탄소배출 '서비스 단위'까지 정밀 추적… 2029년 국산 자율운영 기술 완성 목표
+[LINK] https://www.etnews.com/20261130000031
+[PUBLISHED] 2026-11-30 09:02 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+데이터센터 전체의 전력 소비량을 관리하는 기존 방식에서 벗어나 개별 소프트웨어(SW)와 인공지능(AI) 서비스가 실제로 얼마나 많은 전력을 사용하고 탄소를 배출하는지 추적하는 기술 개발이 본격화됐다. 데이터센터의 불필요한 에너지 소비를 줄이고 운영비용을 절감하는 한편, 국내 정보통신기술(ICT) 기업의 글로벌 탄소 정보 공개 요구 대응 역량을 높일 것으로 기대된다. 한국전자통신연구원(ETRI)이 주관하는 산·학·연 컨소시엄은 과학기술정보통신부와
+---
+[TITLE] 삼성, AI로 의료영상 진단 편차 줄인다…현장진단용 초음파 ‘EVO X10’ 첫 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42942
+[PUBLISHED] 2026-11-30 08:51 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SUMMARY]
+삼성전자 의료기기사업부와 삼성메디슨이 고정밀 영상 기술과 인공지능(AI)을 결합해 의료진의 검사 부담을 줄이고 영상진단의 일관성과 신뢰도를 높이는 글로벌 의료 시장 공략에 나섰다.삼성은 11월 29일부터 12월 3일(현지시간)까지 미국 시카고에서 열리는 북미영상의학회(RSNA 2026)에 참가해 초음파, 디지털 엑스레이, 이동형 컴퓨터단층촬영(CT) 등 AI 기반 영상진단 솔루션을 선보인다.프리미엄 초음파 진단기기 ‘R20’에 탑재된 AI 기반 간 지방 정량화 기술 ‘딥USFF(DeepUSFF)’는 다기관 임상 연구에서 자기공명영상
+---
+[TITLE] [한미약품 이노베이션 데이] 파이헬스케어, 제약사 SI 물색…상장 채비
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679929
+[PUBLISHED] 2026-11-30 08:39 KST
+[SOURCE] 블로터
+[TOPIC] 일반
+[SUMMARY]
+파이헬스케어가 국내 제약사를 전략적 투자자(SI)로 유치해 의료 인공지능(AI) 제품의 판매망을 넓힌다. 의약품·의료기기 유통을 기반으로 성장해왔지만 자체 개발 제품의 보급에는 제약사의 병·의원 영업력이 필요하다는 판단에서다. 외부 자본 유치를 추진하는 가운데 회사가 제시한 기업가치는 종전보다 30% 낮아졌다. 2028년 말 국내 기업공개(IPO)를 목표로 상장주관사를 물색하고 있다. 내년부터는 자체 제품군을 확대해 AI 사업의 매출 기반을 늘려간다. 제약사 SI로 판매 역량 보완이영규 파이헬스케어 대표는 27일 한미약품과 삼성증권
+---
+[TITLE] Anthropic, 이론적 암호해독에서 중대한 돌파구 달성
+[LINK] https://news.hada.io/topic?id=38088&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-30 08:36 KST
+[SOURCE] GeekNews
+[TOPIC] 일반
+[SUMMARY]
+Andrew Curran은 Anthropic이 이론적 암호해독에서 중대한 진전 을 이뤘으며, 그 결과가 11월 17일 MIT CSAIL의 비공개 워크숍에서 발표됐다고 주장함 근거로 워크숍 일정의 ‘Understanding the Anthropic results’ 세션명 변경 과, 참석 학계 인사들이 참여한 새 암호학 검토 그룹의 출범을 연결함 새 조직 Cryptography Incident Review Group 은 21명으로 구성됐으며, Curran에 따르면 게시물 시점에는 ‘Forthcoming statement’라는 예고만 공개한 상태였음 Curran은 Claude가 격자 기반 또는 관련 암호해독 기법 을 진전시켰지만 배포 …
+---
+[TITLE] 유밥, 창업자 임준철 대표 취임… “스마트러닝에 AI를 더한다”
+[LINK] https://www.etnews.com/20261126000348
+[PUBLISHED] 2026-11-30 08:00 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+유밥은 30일 창업자인 임준철 대표이사가 취임한다고 밝혔다. 유밥은 대기업 300여 개사와 공공기관을 포함한 중견·중소기업 2,800여 개사가 이용하는 국내 대표 기업간(B2B) 스마트러닝 플랫폼 기업이다. 임 대표는 2010년 유밥을 창업해 2012년부터 2021년까지 대표이사를 역임했다. 이후 이사회 의장으로서 회사의 중장기 전략을 이끌어 왔다. 경영학 박사로서 창업 전에는 삼성경제연구소, 액센츄어, IBM 등에서 약 20년간 경영 컨설팅을
+---
+[TITLE] 직스테크놀로지, ZYXCAD AX 경진대회 성료…AI ZYX SPACE 등 AI 기술도 공개
+[LINK] https://www.etnews.com/20261128000029
+[PUBLISHED] 2026-11-30 07:00 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+직스테크놀로지는 27일 매경미디어센터에서 '제2회 ZYXCAD AX 경진대회' 시상식을 개최했다고 30일 밝혔다. '2035년 미래'를 주제로 열린 이번 대회에는 개인 출품을 포함해 총 59팀, 104명이 참가했다. 설계 부문 53팀 93명과 영상 부문 6팀 11명이 작품을 출품했으며 시상식에는 참가자와 지도교사, 후원기관 관계자 등 약 100명이 참석했다. 행사에서는 학생들의 미래 설계 작품과 직스테크놀로지가 개발 중인 AI 솔루션·공간 디자
+---
+[TITLE] [데스크 칼럼] 'AI 커닝'이 쏘아올린 큰 공
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001315
+[PUBLISHED] 2026-11-30 07:00 KST
+[SOURCE] IT조선
+[TOPIC] 일반
+[SUMMARY]
+부정행위 의혹 속 공개 검증을 앞두고 수능 당일 숨진 채 발견된 법학적성시험(LEET) 만점자 이진우씨의 품에는 낡은 종이 한 장이 들어 있었다. AI 커닝으로 의심받는 고득점 수능 성적표가 아닌, 2018년도 수능 ‘수험표’였다. 성적표가 결과와 서열의 증명이라면, 수험표는 온전히 내 이름으로 시험장에 앉아 있던 '존재의 증명'이다. 어쩌면 그 수험표는 거짓과 기술에 기대지 않고 진실하게 시험을 치렀던 그의 마지막 진짜 모습이었을지 모른다. 최근 세무사 시험 수석 합격자의 자수로 촉발된 인공지능(AI) 부정행위 파문은 빙산의 일각
+---
+[TITLE] 트럼프, 기업에도 AI 대신 SI 사용 압박…SEC 통해 제도화 추진
+[LINK] https://www.etnews.com/20261130000007
+[PUBLISHED] 2026-11-30 06:36 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+도널드 트럼프 미국 대통령이 인공지능(AI)을 슈퍼지능(SI)으로 바꿔 부르도록 기업에 대한 압박 수위를 높이고 있다. 29일(현지시간) 블룸버그통신에 따르면 트럼프 대통령은 미 증권거래위원회(SEC)를 통해 기업 공시 등에서 SI를 공식 용어로 사용하도록 유도하는 방안을 추진중이다. 트럼프 대통령은 전날 자신의 소셜미디어 트루스소셜에 “우리의 훌륭한 SEC 위원장 폴 앳킨스가 곧 그 용어의 사용을 의무화할 것”이라며 “나처럼 그도 언어 사용의
+---
+[TITLE] Whatever you do with AI, don’t use it to secretly record your dates
+[LINK] https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+[PUBLISHED] 2026-11-30 06:29 KST
+[SOURCE] TechCrunch
+[TOPIC] 일반
+[SUMMARY]
+A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+---
+[TITLE] 에스트래픽, 美 LA 메트로 1200만달러 추가 수주… 북미 확장
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679958
+[PUBLISHED] 2026-11-29 17:18 KST
+[SOURCE] 블로터
+[TOPIC] 일반
+[SUMMARY]
+스마트 교통 솔루션 및 AI 기술 전문기업 에스트래픽은 100% 자회사인 미국 법인 에스트래픽 아메리카(STRAFFIC AMERICA LLC)를 통해 로스앤젤레스 카운티 도시교통국(LACMTA)과 총 1195만5788달러(약 170억원,) 규모의 요금게이트 추가 공급 및 시스템 고도화 계약(Modification No. 5)을 체결했다고 29일 밝혔다.에스트래픽 아메리카는 미국 대중교통 역사상 최대 규모의 교통 인프라 투자 계획이 집중된 미국 서부 시장에서 대규모 추가 수주에 성공하며 북미 시장에서의 가파른 성장세를 이어가고 있다.
+---
+[TITLE] [사설] 농업데이터도 '돈' 되게 만들자
+[LINK] https://www.etnews.com/20261129000073
+[PUBLISHED] 2026-11-29 17:00 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+정부가 농가에서 생산한 농업데이터를 직접 구매하는 방안을 추진하겠다고 한다. 그간 일부 거점 농가를 대상으로 별도 대가 없이 데이터를 수집해 온 기존 방식으로는 농업 분야의 인공지능 대전환(AX)에 뚜렷한 한계가 있다고 판단한 데 따른 것이다. 이번 조치는 단순히 농업행정의 디지털화를 넘어, 데이터를 활용해 농가에 직접적인 수익을 안겨준다는 점에서 의미 있는 전환으로 평가된다. 국가가 직접 나서 법과 제도로 데이터산업을 진흥하고 있는 현시점에서
+---
+[TITLE] 'AI 천재' 아셴브레너의 새 예측..."엔비디아 쇠퇴하고 앤트로픽 급성장"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217910
+[PUBLISHED] 2026-11-29 16:40 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+지난 7월 글로벌 AI 관련주 대폭락 사태의 중심에 섰던 레오폴드 아셴브레너가 파격적인 AI 경제 전망을 내놓았다. 자신이 운용하는 헤지펀드가 3분기에 65%의 손실을 기록했음에도 초지능의 등장을 낙관하며, 엔비디아의 경쟁력 약화와 앤트로픽의 급성장은 물론 금과 부동산의 가치 하락까지 예측했다.월스트리트저널(WSJ)은 25일(현지시간) 아셴브레너가 헤지펀드 시튜에이셔널 어웨어니스(Situational Awareness)의 투자자들에게 보낸 167페이지 분량의 서한을 입수해 주요 내용을 공개했다. 이후 한 주식 분석가가 서한을 온라인
+---
+[TITLE] 글로벌 숏드라마 시장 27조원 전망...AI 제작 급증에도 실사 인기 여전
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217909
+[PUBLISHED] 2026-11-29 16:12 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+스마트폰에 최적화된 1~2분 분량의 초단편 드라마인 '마이크로드라마(Microdrama)'의 글로벌 시장 규모가 올해 200억달러(약 27조원)에 달할 것으로 전망됐다. AI를 활용한 제작비 절감으로 콘텐츠 공급량이 폭발적으로 늘고 있지만, 실제 시청과 매출에서는 여전히 실사 드라마가 우세한 것으로 나타났다.아시아 미디어 시장조사 전문 미디어 파트너스 아시아(MPA)는 26일 공개한 보고서를 통해 올해 글로벌 마이크로드라마 매출이 전년 대비 24% 증가한 200억달러에 달할 것으로 전망했다. 오는 2031년에는 시장 규모가 320억
+---
+[TITLE] 머스크 "구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217903
+[PUBLISHED] 2026-11-29 14:48 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+일론 머스크 CEO가 구글이 기존 계약에 이어 컴퓨팅 자원을 추가로 임대하는 데 관심을 보였다고 밝혔다. 구글과 앤트로픽 등 주요 AI 개발사의 컴퓨팅 수요가 급증하며 스페이스X의 AI 인프라 임대 사업도 빠르게 성장하고 있다.머스크는 28일(현지시간) X에서 한 이용자가 구글과 앤트로픽의 컴퓨팅 자원 확보 경쟁을 언급하자 "누가 더 많이 구매할지는 모르겠지만, 구글이 우리로부터 더 많은 컴퓨팅 자원을 임대하는 데 관심을 보였다"고 답했다. 추가 계약의 규모나 구체적인 조건은 공개하지 않았다.구글은 앞서 지난 6월 스페이스X와 다년
+---
+[TITLE] 동해 1.2GW AI 데이터센터 첫 삽…정부, 소부장 국산화 지원
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002086
+[PUBLISHED] 2026-11-29 14:17 KST
+[SOURCE] IT조선
+[TOPIC] 일반
+[SUMMARY]
+정부의 3대 메가프로젝트에 포함된 기가와트(GW)급 인공지능(AI) 데이터센터 구축 사업이 본격화됐다. GS그룹이 강원도 동해에서 15조원 규모의 AI 데이터센터 건설에 착수한 가운데 정부도 관련 기술개발과 실증단지 조성 등 AI 데이터센터 산업 육성에 나선다. 현재 10% 수준인 관련 솔루션 국산화율을 끌어올린다는 계획이다.과학기술정보통신부에 따르면 전날 강원도 동해시 북평제2일반산업단지에서 1.2GW 규모의 GS AI 데이터센터 착공식이 열렸다. 이날 행사에는 이재명 대통령과 배경훈 부총리 겸 과기정통부 장관, 허태수 GS그룹
+---
+[TITLE] SK, 'K-AI 얼라이언스' 100개 회원사·100조원 생태계로 확장한다
+[LINK] https://www.etnews.com/20261129000065
+[PUBLISHED] 2026-11-29 12:05 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+SK가 국내 기업·한국인 창업자 인공지능(AI) 연합 'K-AI 얼라이언스'를 회원사 100개·기업가치 100조원 규모 생태계로 확대한다. SK AI위원회는 지난 27일 서울 워커힐 호텔에서 국내외 AI 기업 간 협력을 강화하기 위한 'K-AI 얼라이언스 서울 밋업 2026'을 열고 이 같은 방향성을 공유했다. 유영상 SK AI위원장은 “현재 AI 플라이휠은 자본과 투자가 이끄는 인프라 영역에만 머물러 있고 아직 애플리케이션까지 이어지지 않고
+---
+[TITLE] 30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217880
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+올 한해를 마감하고 내년을 전망하는 'AI·소프트웨어의 향연'이 열린다.과학기술정보통신부는 30일부터 12월4일까지 서울 코엑스와 엘타워 등에서 'AI 경쟁력의 기반, 소프트웨어 대약진'을 주제로 한 '2026 소프트웨어 주간'을 개최한다.이번 행사는 기업의 AI 전환 성과를 나누는 '전환·성장', 제도·시장 변화와 개방형 생태계를 다루는 '혁신·신뢰' 등 2개 테마 속 13개 행사로 꾸려진다.첫날 엘타워에서 열리는 '제27회 소프트웨어 산업인의 날' 기념식에서는 이해민 청와대 AI미래기획수석이 대통령 축사를 대독하며, 소프트웨어산
+---
+[TITLE] AI 토대 'SW 주간' 개막…산업인 날부터 소프트웨이브까지
+[LINK] https://www.etnews.com/20261128000033
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+과학기술정보통신부가 30일부터 12월 4일까지 서울 강남구 코엑스와 서초구 엘타워 등에서 '2026 소프트웨어(SW) 주간' 행사를 진행한다. 올해 SW 주간은 인공지능(AI)이 본격 확산되며 SW를 만들고 쓰는 방식이 빠르게 변화하는 상황을 고려, 우리 소프트웨어 산업 AI전환(AX) 성과를 공유하고 산·학·연이 함께 AI 시대 SW산업 대도약 방향을 모색하는 계기로 활용한다. 열여섯 번째를 맞이한 SW 주간은 'AI 경쟁력의 기반, SW 대
+---
+[TITLE] [국가AI전략위원회 지역특위] 5극·3특 시대, 지역 AX와 K-AI 도시를 잇다
+[LINK] https://www.etnews.com/20261127000264
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 전자신문
+[TOPIC] 일반
+[SUMMARY]
+정부가 AI 3대 강국 도약과 5극·3특 국가균형발전을 추진하는 가운데 지역산업의 인공지능(AI) 전환(AX)과 시민 중심의 AI 도시 조성을 하나의 지역혁신 전략으로 추진해야 한다는 제언이 나왔다. 부처별로 분산된 AI 사업을 지역 중심으로 연계하고, 기술개발과 실증성과를 지역경제 활성화와 시민 삶의 질 향상으로 연결하기 위해서다. 한국 IT서비스학회는 지난 25일 서울 한국과학기술회관에서 열린 '2026추계학술대회'에서 '5극·3특 시대의
+---
+[TITLE] 건설사 AI 데이터센터 경쟁, '가동 시점' 앞당긴다
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679917
+[PUBLISHED] 2026-11-29 12:00 KST
+[SOURCE] 블로터
+[TOPIC] 일반
+[SUMMARY]
+국내 주요 건설사들이 인공지능(AI) 데이터센터 수주 확대에 대비해 설계·시공 방식을 바꾸고 있다. AI 데이터센터는 일반 데이터센터보다 전력 밀도가 높아 전력·냉각설비의 사양과 조달 일정이 전체 공사 기간에 미치는 영향이 크다. 건설사들은 설계 단계부터 전문기업과 협력하고 구조물과 설비의 사전 제작 범위를 넓혀 데이터센터의 실제 가동 시점을 앞당기는 데 주력하고 있다. 공사비 60~70% 설비에 투입…기자재 조달이 공사 기간 좌우DS투자증권은 내년부터 2029년까지 국내 주요 건설사 4곳의 연평균 데이터센터 수주액을 총 7조원으로
+---
+[TITLE] KT, 소상공인 AI 마케팅 서비스 ‘소마AI’ 출시…홍보 기획부터 콘텐츠 제작·성과 분석까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42937
+[PUBLISHED] 2026-11-29 11:03 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SUMMARY]
+KT가 소상공인의 매장 홍보와 경영 관리를 지원하는 AI 기반 통합 서비스 강화에 나섰다. 29일 KT(대표 박윤영)는 소상공인 전용 플랫폼 ‘사장이지’에 AI 마케팅 서비스 ‘소마AI’를 정식 출시하고, 기존 사업성장리포트를 ‘매출리포트’로 개편했다고 밝혔다.AI 기술 전문기업 커넥트브릭과 공동 개발한 소마AI는 매장 정보와 날씨 데이터 등을 분석해 맞춤형 마케팅 전략을 제안한다. AI와의 대화만으로 홍보 문구와 이미지를 제작하고 인스타그램, 하이오더 등 여러 채널에 동시 발행할 수 있으며, 캠페인 이후 매출 변화도 확인할 수 있
+---
+[TITLE] 아파트 옥상 태양광 전력 세대별로 공유…호주서 AI·ESS 연계 실증
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217861
+[PUBLISHED] 2026-11-29 09:20 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+아파트 옥상에서 생산한 태양광 전력을 여러 세대가 공동으로 사용하고 AI로 발전량과 전력 수요를 예측해 에너지저장장치(ESS)를 운영하는 기술이 호주에서 실증된다. 단독주택에 비해 태양광 이용이 어려웠던 공동주택 거주자들의 전기요금 부담을 줄이기 위한 것이다.호주 태양광 기업 JT솔라테크놀로지는 지난 22일(현지시간) 뉴사우스웨일스대(UNSW) 캔버라 캠퍼스, 볼트발(Voltval)과 공동으로 시드니 남부 울리크리크 지역의 아파트에 태양광·ESS 공유 시스템 설치를 시작했다고 밝혔다.호주 정부의 재활용·청정에너지 기술 상용화 지원사
+---
+[TITLE] Anthropic denies that Claude is ‘trained to sabotage work’
+[LINK] https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+[PUBLISHED] 2026-11-29 05:45 KST
+[SOURCE] TechCrunch
+[TOPIC] 일반
+[SUMMARY]
+Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+---
+[TITLE] OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+[LINK] https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+[PUBLISHED] 2026-11-29 02:46 KST
+[SOURCE] TechCrunch
+[TOPIC] 일반
+[SUMMARY]
+After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+---
+[TITLE] 정부 메가프로젝트 첫 GW급 AI 데이터센터, '동해'에서 첫 삽
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217901
+[PUBLISHED] 2026-11-28 23:05 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+정부의 3대 메가프로젝트 중 하나인 AI데이터센터(AIDC) 분야에서 첫 기가와트(GW)급 데이터센터가 강원도 동해에서 첫 삽을 떴다.과학기술정보통신부는 28일 강원도 동해시 북평제2일반산업단지에서 '동해 GS AI 데이터센터 착공식'이 열렸다고 밝혔다. 이날 착공식은 이재명 대통령을 비롯해 배경훈 부총리 겸 과기정통부 장관, 하정우 국가AI전략위원회 상근부위원장 등 정부 관계자와 허태수 GS그룹 회장 등 재계 관계자가 참석했다.이번 착공은 GS가 지난 6월 '3대 메가프로젝트 국민보고회'에서 발표한 2.4GW 구축계획 중 1단계인
+---
+[TITLE] 유발 하라리 "AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217900
+[PUBLISHED] 2026-11-28 18:31 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+세계적인 역사학자 유발 하라리가 AI 발전이 초래할 가장 큰 위협으로 인류가 세상을 이해하는 능력을 잃는 '집단적 치매(Collective dementia)'를 꼽았다. 앞으로 5~20년 사이 금융과 정치, 과학 등 현대 문명을 움직이는 핵심 시스템이 인간의 지적 능력을 넘어서는 수준으로 발전, 인류가 무슨 일이 벌어지는지조차 이해하지 못할 수 있다고 경고했다.하라리는 지난 18일 공개된 '휴머니스트 리뷰 오브 AI' 대담에서 무스타파 술레이먼 마이크로소프트(MS) AI CEO와 인류의 미래를 논의하며 이같이 밝혔다. 두 사람은 지
+---
+[TITLE] 앤트로픽, 주가 11% 급등해 공모가 회복…12월 보호예수 해제가 변수
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217898
+[PUBLISHED] 2026-11-28 17:25 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+앤트로픽 주가가 약 11% 급등하며 공모가를 회복했다. 이틀 연속 공모가를 밑돈 뒤 반등했지만, 다음 달 내부자 보유 주식의 보호예수 해제가 예정돼 있어 주가에 영향을 줄 변수로 남아 있다.앤트로픽은 27일(현지시간) 나스닥 시장에서 전 거래일 대비 10.98% 오른 91.88달러에 거래를 마쳤다. 공모가 83달러를 약 10.7% 웃도는 가격이다. 추수감사절 다음 날 단축 거래에서 기술주 전반이 상승하며 앤트로픽도 반등에 동참했다.지난 19일에는 111.50달러에 첫 거래를 시작해 장중 115.10달러까지 올랐지만, 이후 하락세를
+---
+[TITLE] 앤트로픽 전·현직 50여명 '수입 10% 기부' 서약…창업자 지분 80% 기부
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217896
+[PUBLISHED] 2026-11-28 16:45 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+앤트로픽의 기업공개(IPO)로 막대한 부를 쌓은 창업자와 연구자들의 독특한 기부 문화가 주목받고 있다. 다리오 아모데이 CEO를 비롯한 전·현직 직원 최소 50명이 평생 수입의 10% 이상을 기부하겠다고 서약했으며, 공동 창업자 7명은 보유 지분의 80%를 자선단체에 기부하기로 약속했다.월스트리트저널(WSJ)은 26일(현지시간) 앤트로픽 구성원 상당수가 '효과적 이타주의(Effective Altruism)'에 뿌리를 둔 기부 운동에 참여하고 있다고 보도했다.대표적인 사례가 아모데이 CEO다. 그는 박사과정 학생이었던 2010년 평생
+---
+[TITLE] [AI카툰] Bob, Senior IT guy - 밥, 휴먼러닝하기
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217895
+[PUBLISHED] 2026-11-28 10:00 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+글·그림 Dr. Alf
+---
+[TITLE] 창문으로 태양광 발전하고 AI로 발전량 예측…일본 간사이전력 실증 추진
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217830
+[PUBLISHED] 2026-11-28 09:20 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SUMMARY]
+일본 간사이전력이 건물 창문에 설치되는 페로브스카이트 태양전지의 발전량을 AI로 예측하는 실증사업을 추진한다. 파나소닉홀딩스가 유리형 페로브스카이트 태양전지의 판매를 시작한 가운데 실제 건물에서 설치·운용 방법과 발전량 예측 정확도를 검증한다.간사이전력과 간사이대학은 지난 20일(현지시간) 파나소닉홀딩스 등 3개 기업과 페로브스카이트 태양광 발전 실증을 위한 기본협약을 체결했다고 밝혔다.실증은 내년 여름부터 2년간 진행될 예정이다. 일본 오사카부 다카쓰키시에 위치한 간사이대학 다카쓰키 뮤즈캠퍼스 건물 창틀에 유리형 페로브스카이트 태
+---
+[TITLE] datasette-charts 0.4a0
+[LINK] https://simonwillison.net/2026/Nov/27/datasette-charts/
+[PUBLISHED] 2026-11-28 08:57 KST
+[SOURCE] Simon Willison
+[TOPIC] 일반
+[SUMMARY]
+Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io 
+---
+[TITLE] [위클리 IT템] 성능도 소유의 즐거움도 남다르다...'디지털 명품' 3선
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157891
+[PUBLISHED] 2026-11-28 08:05 KST
+[SOURCE] 테크M
+[TOPIC] 일반
+[SUMMARY]
+명품이란 무엇일까. 좋은 소재와 정교한 만듦새, 오랜 시간 쌓아온 기술과 철학. 여기에 사용하는 순간의 만족감과 오래 간직하고 싶은 마음까지 더해지면 우리는 그 물건을 명품이라 부른다.디지털 제품에도 명품이 있다. 음악 한 곡의 미세한 울림을 살리기 위해 내부 배선과 전원 회로까지 공들이고, 개인이 대규모 인공지능(AI)을 다룰 수 있도록 노트북에 높은 연산 성능을 담는다. 사진 한 장의 디테일을 담아내는 고해상도 센서에 장인의 손길을 거친 마감을 더하기도 한다. 단순히 가격만 높은 게 아니라 각 분야의 기술을 집약하면서 소유하는
+---
+[TITLE] Jensen Huang returns, but controversies keep growing around Nvidia
+[LINK] https://siliconangle.com/2026/11/27/jensen-huang-returns-but-controversies-keep-growing-around-nvidia/
+[PUBLISHED] 2026-11-28 00:00 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 일반
+[SUMMARY]
+Jensen Huang’s back, and not everyone is happy with that. Nvidia’s board reversed the resignation of its former and current-again CEO Monday, apparently under pressure from the well-known business genius and lame-duck President Donald Trump, who worried that the stock market and the AI trade would suffer without him at the helm. Huang (pictured) clearly […] The post Jensen Huang returns, but controversies keep growing around Nvidia appeared first on SiliconANGLE .
+---
+[TITLE] NIA, AI 안전성·이용자 권리 보장과 AI 격차 해소 위한 법제도 개선 모색
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42926
+[PUBLISHED] 2026-11-27 17:07 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SUMMARY]
+한국지능정보사회진흥원(NIA, 원장 김형철)이 인공지능(AI)의 안전성 확보와 이용자 권리 보호, AI 격차 해소를 위한 법제도 개선 방향을 모색한다. NIA는 27일 한양대학교 백남학술정보관에서 한양대 법학연구소, 한국인공지능법학회와 공동으로 ‘함께 누리는 AI와 법제도’를 주제로 공개세미나를 개최했다.사법부 인공지능위원회 위원장인 이숙연 대법관은 ‘함께 누리는 AI 시대, 법의 역할’을 주제로 기조강연에 나서 누구나 AI의 혜택을 안전하게 누릴 수 있는 법적·제도적 방향을 제시했다. 유재연 국가AI전략위원회 사회분과위원장은 포용
+---
