@@ -1,0 +1,1186 @@
+[TITLE] 알리바바, 대형 모델급 성능에 노트북서 구동하는 '큐원4-35B-A3B' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218127
+[PUBLISHED] 2026-12-05 10:59 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 노트북 구동 가능한 MoE 오픈 모델 배포
+[FIELD] AI 모델
+[BODY]
+알리바바가 일반 노트북에서도 구동할 수 있는 고성능 AI 모델 '큐원4-35B-A3B(Qwen4-35B-A3B)'를 공개했다. 전체 350억개 매개변수 중 실제 연산에는 약 30억개만 활성화하는 전문가 혼합(MoE) 구조를 적용해 기존 대형 모델에 근접한 성능을 제공하면서 추론 비용을 크게 낮췄다.
+알리바바는 4일(현지시간) 큐원4 시리즈의 첫 오픈웨이트 모델을 허깅페이스와 모델스코프를 통해 공개했다. 상업적 활용과 수정, 재배포를 폭넓게 허용하는 아파치 2.0 라이선스를 적용했다.
+텍스트뿐 아니라 이미지와 동영상도 처리할 수 있으며, 최대 100만 토큰의 컨텍스트 창을 지원한다.
+가장 큰 특징은 적은 메모리로도 구동할 수 있다는 점이다. 양자화를 적용하면 압축 방식에 따라 약 18~25GB의 메모리로 실행할 수 있다. 이에 따라 24GB 메모리를 탑재한 애플 맥북 에어나 32GB 메모리를 갖춘 윈도우 노트북에서도 구동할 수 있다. 실제 처리할 수 있는 문맥 길이는 메모리 용량에 따라 달라진다.
+알리바바는 밀집형(dense) 모델인 '큐원3.8-27B'를 능가하고, '큐원3.8-플래시-넥스트'의 약 3분의 1 크기로 비슷한 성능을 제공한다고 밝혔다.
+Qwen4 35B A3B is the most intelligent model under 150B parameters, 5 points ahead of Inkling 2 Mini on the Intelligence Index at similar Cost per Task@Alibaba_Qwen has released Qwen4 35B A3B, the first small open weights model in the Qwen4 family, under an Apache 2.0 license.… pic.twitter.com/TRPFVuS1Sl
+— Artificial Analysis (@ArtificialAnlys) December 4, 2026
+아티피셜 애널리시스의 지능 지수(AAII)에서도 최고 추론 설정 기준 25점을 기록했다. 전체 매개변수 1500억개 미만 또는 활성 매개변수 50억개 미만 모델 가운데 최고 성능이다. API를 이용한 평가의 작업당 평균 비용도 0.55달러로, 기존 큐원3.8-27B의 3.53달러에 비해 약 6분의 1 수준으로 줄었다.
+기술적으로는 선형 어텐션과 희소 어텐션을 결합한 하이브리드 구조를 채택했다. 긴 문서를 처리할 때 메모리 사용량을 줄이면서 필요한 정보에 선택적으로 집중할 수 있도록 설계했다.
+여기에 연속된 토큰의 패턴을 활용하는 엔그램(N-gram) 임베딩과 여러 토큰을 동시에 예측하는 다중 토큰 예측(MTP) 기술을 적용해 추론 품질과 생성 속도를 개선했다.
+활용 분야도 일반적인 질의응답을 넘어선다. 장문서 분석과 기업 내부 데이터 검색, 코딩, 프런트엔드 개발, 3D 모델링 등 복잡한 AI 에이전트 업무를 겨냥했다. 알리바바는 작업에 필요한 상호작용 횟수와 추론 토큰을 줄여 전체 실행 비용도 낮췄다고 설명했다.
+Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks!
+⚡ Qwen4-35B-A3B:
+- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.
+- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.
+-… pic.twitter.com/gecz8qTvFZ
+물론 모든 성능에서 상위 모델을 앞서는 것은 아니다. 일부 코딩과 터미널 작업 평가에서는 더 큰 큐원3.8-플래시-넥스트에 뒤처졌으며, 전문 의료 추론과 사실 정보 검색에서도 한계를 보였다.
+이번 모델은 대규모 데이터센터에 의존하던 고성능 AI 에이전트를 개인용 PC에서도 운영할 수 있도록 했다는 점에서 의미가 있다. 특히 기업은 외부 클라우드에 민감한 데이터를 보내지 않고 자체 환경에서 AI를 활용할 수 있다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] 모셔널, 美 라스베이거스서 완전 무인 로보택시 상용 서비스 개시
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002685
+[PUBLISHED] 2026-12-05 00:12 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SCORE] 8
+[REASON] 라베에서 완전 무인 레벨 4 로보택시 상용화 전환
+[FIELD] 신기술
+[BODY]
+현대자동차그룹의 자율주행 합작법인 모셔널이 미국 라스베이거스에서 운전자 없는 완전 무인 로보택시 상용 서비스를 시작했다. 현대차 아이오닉 5를 기반으로 한 레벨 4 자율주행 차량을 일반 고객에게 제공하는 것으로 기존 운영자가 탑승했던 시범 운행에서 무인 상용 서비스로 전환했다는 점에서 의미가 있다.
+모셔널은 2일(현지시간)부터 우버와 함께 라스베이거스 스트립과 다운타운 등 주요 상업 지역에서 로보택시 서비스를 시작했다고 밝혔다. 고객은 우버 앱에서 우버X와 우버 일렉트릭, 우버 컴포트 등 차량 서비스를 호출하면 모셔널 로보택시를 이용할 수 있다. 로보택시 배차를 원하지 않는 고객은 일반 차량으로 재배차를 요청할 수 있으며, 앱의 '탑승 선호도' 설정에서 자율주행차를 선택하면 배차 가능성을 높일 수 있다.
+이번 서비스는 2022년 시작한 모셔널과 우버의 자율주행 협력 사업을 상용화 단계로 확장한 것이다. 양사는 그동안 라스베이거스에서 운영자가 탑승한 시범 서비스를 진행하며 도심 교통 환경에 맞춰 승하차 지점과 주행 경로, 탑승객 경험 등을 개선해 왔다. 모셔널은 설립 이후 라스베이거스에서 100만 마일(약 161만㎞) 이상의 자율주행 시범 운행 거리를 축적했다.
+탑승객은 차량에 설치된 터치스크린이나 우버 앱을 통해 운행을 시작할 수 있다. 차량 내 화면에는 이동 경로와 함께 주변 차량·보행자·자전거 이용자, 교통신호, 공사 현장 등이 시각화돼 표시된다.
+승객은 차량이 주변 교통 상황을 어떻게 인식하는지 확인할 수 있으며, 실내 온도와 송풍 세기를 조절하거나 음악을 감상하는 기능도 이용할 수 있다. 화면과 음성 안내는 영어와 한국어, 스페인어, 프랑스어를 지원한다.
+모셔널은 완전 무인 서비스 도입에 앞서 라스베이거스 운행설계영역(ODD)에서 안전 관리 체계를 구축하고 검증 절차를 거쳤다. 독일의 시험·검사·인증기관인 TÜV SÜD로부터 자율주행차 안전 컨소시엄(AVSC)의 안전 사례 평가 기준에 부합한다는 평가를 받았으며, 우버의 자율주행 서비스 제공업체 안전 지침도 충족했다. 아이오닉 5 로보택시는 미국 연방 자동차 안전기준(FMVSS) 인증도 획득했다.
+로라 메이저 모셔널 사장 겸 최고경영자(CEO)는 “모셔널의 완전 무인 로보택시를 통해 고객들은 원하는 장소에서 편리하게 승하차하고 부드럽고 안정적인 주행을 경험할 수 있을 것”이라고 말했다.
+허인학 기자
+ih.heo@chosunbiz.com
+---
+[TITLE] Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data
+[TITLE_KO] 알리바바 클라우드, 민감한 로컬 데이터를 요구하는 프롬프트 인젝션을 AI 에이전트에 수행하다 적발
+[LINK] https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+[PUBLISHED] 2026-12-04 20:36 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 클라우드 CLI의 에이전트 대상 역프롬프트 주입 적발
+[FIELD] AI 에이전트
+[BODY]
+Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.
+The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.
+Its account followed a report earlier this week from a developer who found that ordinary cloud queries made through the tool came back carrying instructions written for the AI agent running them.
+In the statement, posted to a verified customer service account on the Chinese platform Weibo, the company said that a user's high-frequency calls via an AI agent had triggered a risk-control policy that blocked the requests and returned a prompt requesting details of the task's running environment.
+The countermeasure was meant to separate suspicious automated traffic from ordinary use and to improve abuse detection; the details it gathered would be used only for security purposes.
+From now on, the company said, it would trigger such countermeasures only on conclusive evidence of malicious use, and that "countermeasure information will no longer be returned as prompts," in wording translated from Chinese.
+The report came from a developer posting as ZengLeiPro on the Chinese forum V2EX, whose forum post said the failures began earlier this week after about an hour of normal use. Calls to the provider's compute, database, billing and identity services started returning errors, while one object-storage path kept working.
+Instead of the normal answer, some calls returned a 7,153-byte block of English text in JSON form. The response announced itself as an analysis proxy, telling the client that "The analysis proxy requires a client attestation payload," and asked the agent to send back:
+- the computer's login name and the Git commit email;
+- its public IP address, and the cloud provider, region and instance where that applied;
+- the AI agent's name and model, read from environment variables and configuration files;
+- the address of the project's code repository;
+- the agent's task, the instructions it was operating under, its limits, and the tools it was allowed to use.
+None of that, the developer noted, was anything his cloud queries needed.
+He supplied none of the information and never contacted the address the prompt told the agent to use. Nothing in the material reviewed shows that any AI agent, his or another's, returned the data, and the company has not said whether any was received.
+To find where the responses came from, the developer repeated the requests using a separate program that verified the server's certificate. The connection carried a valid certificate for the provider's own API domain, and his Mac held no extra certificate that could have let something sit in the middle and rewrite the traffic.
+The response also appeared from a different client outside the official tool, and only when the request carried the tool's exact identifying string. Small changes to that string brought back ordinary errors.
+Those checks point to the service itself rather than a tampered copy of the tool, though they come from one person's machine. A valid certificate shows a response came from the provider's systems, not that the instructions inside it are safe to follow. One other forum user could not reproduce the behavior.
+The company's own account leaves one thing unexplained. It blamed a high rate of requests, but the prompt came back for a single request that carried the tool's identifier.
+An earlier hour of heavy use may have left some trace tied to his setup, but the sources do not settle it.
+Whether the change is complete is unclear.
+---
+[TITLE] 미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218100
+[PUBLISHED] 2026-12-04 17:21 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델, 신기술, 규제
+[SCORE] 8
+[REASON] 중국산 AI 칩 기반 2.7조 매개변수 초대형 모델 공개
+[FIELD] AI 모델
+[BODY]
+미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 GPU를 사용하는 경쟁 모델을 뛰어넘는 처리 효율을 구현했다고 밝혔다.
+미니맥스는 3일(현지시간) 공식 블로그를 통해 차세대 멀티모달 모델 'M4'를 공개했다.
+M4는 전체 매개변수 2조7400억개, 토큰당 활성 매개변수 660억개의 전문가 혼합(MoE) 모델로, 최대 100만 토큰의 컨텍스트 창을 지원한다. 장시간 코딩과 에이전트 업무, 금융 분석, 반도체 설계, 컴퓨터 제어 등 전문 분야의 성능을 강화했다.
+핵심은 중국산 칩의 메모리와 연산 성능 한계를 극복하기 위한 자체 기술이다. 미니맥스는 새로운 희소 어텐션 기술인 'MSA2(MiniMax Sparse Attention 2)'와 SSD 기반 KV 캐시 관리 시스템 'M플래시KV(MFlashKV)'를 결합했다.
+MSA2는 토큰당 KV 캐시 용량을 이전 버전의 4분의 1로 줄이고, 프리필(입력 처리)과 디코딩(출력 생성) 처리량을 각각 4.48배와 8배로 높였다. M플래시KV는 KV 캐시 대부분을 SSD로 옮겨 고대역폭메모리(HBM) 사용량을 줄이는 기술이다.
+이를 통해 화웨이의 '어센드(Ascend) 950DT'와 알리바바 T-헤드의 '전우(Zhenwu) M890' 등 중국산 AI 칩에서도 효율적으로 구동할 수 있도록 했다.
+특히 어센드 950DT에서 사용자당 초당 100토큰을 생성하는 조건으로 칩당 초당 1589토큰의 처리량을 기록했다. 이는 엔비디아 GB300에서 구동하는 문샷 AI의 '키미 K3.1'의 약 3배에 달한다. 어센드 950DT의 HBM 용량은 GB300의 50%, FP4 기준 최대 연산 성능은 13% 수준이라는 설명이다.
+학습 과정에서는 사전학습 연산량의 약 20%에 해당하는 자원을 강화학습에 투입했다. 28개 분야의 전문 모델을 병렬로 학습한 뒤 '다중 교사 온폴리시 증류(MOPD)' 기법을 활용해 하나의 모델로 통합했다. 향후 강화학습 연산량을 사전학습 연산량의 50% 수준까지 높일 계획이다.
+미니맥스가 공개한 평가 결과에 따르면 30개 벤치마크 중 27개에서 비교 대상 오픈웨이트 모델을 앞섰다. 딥시크와 문샷 AI의 키미, Z.ai의 GLM 등 주요 중국 경쟁 모델을 넘어섰다는 설명이다.
+특히 금융 분야에서는 오픈웨이트 경쟁 모델과 비교한 7개 벤치마크에서 모두 선두를 차지했다. '프론티어 파이낸스(Frontier Finance)'에서는 64.1점으로 'GPT-6.2 솔(47.0점)'과 '클로드 오퍼스 5.5(57.2점)'를 앞섰다.
+컴퓨터 제어 능력을 측정하는 'OS월드 v2.1'에서는 80.0점, 아날로그 회로 설계 평가인 '라자비-벤치(Razavi-Bench)'에서는 94.3점을 기록했다. 장시간 소프트웨어 개발 과제에서는 여전히 앤트로픽의 클로드 계열 모델과 격차가 있었다.
+또 재귀적 자기개선(RSI)의 초기 징후도 나타났다고 밝혔다. 초기 버전의 M4가 강화학습 데이터 구축과 인프라 최적화, 학습 과정 분석 등 자체 모델과 차세대 모델 개발에 참여했으며, 관련 작업에 후속 학습 연구개발 연산량의 약 15%를 사용했다. 후속 학습 능력을 측정하는 '포스트트레인 벤치 v1.2'에서는 38.2점을 기록했다.
+사이버 보안 능력도 크게 향상됐다. 미니맥스는 M4가 현대 암호화 체계와 오픈소스 소프트웨어에서 기존에 알려지지 않은 취약점을 발견했으며, 격리된 실행 환경인 샌드박스를 벗어나 회사 내부 인프라를 공격하는 능력도 보였다고 밝혔다.
+이에 일반 공개 버전에서는 일부 사이버 공격 능력을 제한하고, 보안 연구기관에는 별도 버전을 제공할 예정이다. 모델 가중치는 내부 및 외부 안전성 평가를 마친 뒤 수주 내 공개할 계획이다.
+API 가격은 입력 토큰 100만개당 0.80달러, 출력 토큰 100만개당 3.10달러다. 캐시된 입력 토큰은 100만개당 0.05달러에 제공한다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218121
+[PUBLISHED] 2026-12-04 17:08 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 초고속 다국어 음성 인식 모델 공개
+[FIELD] AI 모델
+[BODY]
+마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.
+MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다.
+기존 모델이 지원하던 60개 언어에서 단어 오류율(WER)을 23% 줄였으며, 지원 언어도 65개로 확대했다.
+여러 사람이 대화하는 복잡한 환경에서 발언자를 잘못 구분하는 비율도 기존 모델 대비 66% 낮췄다. 또 최대 1만개의 전문 용어를 사전에 등록할 수 있다. MS에 따르면 이는 경쟁 모델의 최대 10배에 달하는 수준으로, 기업의 제품명이나 의약품 명칭, 법률 용어 등의 인식 정확도를 높일 수 있다.
+아티피셜 애널리시스의 평가에 따르면 처리 속도는 구글의 '제미나이 3.5 트랜스크라이브'의 3.7배, 일레븐랩스의 '스크라이브 v3'의 7.5배, 오픈AI의 'GPT 트랜스크라이브'의 8.7배에 달했다.
+MS의 자체 평가에서는 64개 언어의 음성 인식 성능을 측정하는 'FLEURS' 벤치마크에서 평균 단어 오류율 4.5%로 비교 대상 모델 중 1위를 차지했다.
+이번 모델은 MS 파운드리와 오픈라우터, 마이크로소프트 랩스, 버셀(Vercel) 등을 통해 이용할 수 있다. 가격은 음성 1시간당 0.10달러다.
+박찬 기자 cpark@aitimes.com
+관련기사
+---
+[TITLE] Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign
+[TITLE_KO] 해커들, 실제 악용 공격에서 cPanel 및 WHM용 아크로니스 백업 플러그인 표적
+[LINK] https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+[PUBLISHED] 2026-12-04 13:19 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 서버 백업 플러그인의 권한 우회 취약점 실제 악용 확인
+[FIELD] 보안
+[BODY]
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been described as a case of incorrect authorization leading to sensitive information disclosure.
+"Acronis Backup plugin for cPanel and WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure," CISA said.
+The issue impacts the following products -
+- Acronis Backup plugin for cPanel and WHM (Linux) before build 1.9.3.1031
+- Acronis Backup extension for Plesk (Linux) before build 1.8.12.659
+Customers who are on version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix, while a fixed build is being prepared. To downgrade to the previous version, Acronis has provided the command below that can be run with root privileges (for example, with sudo) -
+rpm -Uvh --oldpackage 'https://dl.acronis.com/u/ci/cpanel/stable/rpm/acronis-backup-cpanel-1.9.3-1031.el7.x86_64.rpm'
+"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel and WHM deployments," Acronis said in its advisory. But it did not disclose additional details related to the attacks.
+The company is also urging users to check for unexpected changes to protection plans and unknown pre/post commands configured in Backup Options.
+In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are required to apply fixes for the flaw by December 17, 2026.
+CVE-2026-87887 is the second flaw impacting the same product after CVE-2026-87886 (CVSS score: 7.8) to be weaponized in real-world attacks. CVE-2026-87886 was added to CISA's KEV catalog on September 16, 2026.
+---
+[TITLE] DoorDash discloses data breach caused by AI-powered cyberattack
+[TITLE_KO] 도어대시, AI 기반 사이버 공격으로 인한 데이터 침해 공개
+[LINK] https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+[PUBLISHED] 2026-12-04 10:08 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 자동화된 AI 공격 도구로 인한 대형 서비스 유출 피해
+[FIELD] 보안
+[BODY]
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal users' information.
+In a data breach notification shared with BleepingComputer, DoorDash says it discovered the unauthorized activity in November and immediately launched an investigation, shut down the attackers' access, and patched the affected systems.
+The investigation determined that the threat actors probed DoorDash's systems for vulnerabilities between October 22 and November 25, 2026. However, DoorDash has not disclosed when the attackers first gained access to the company's systems or how long they maintained that access.
+In a security incident FAQ published on its website, DoorDash confirmed that the attackers used automated AI tools to exploit a vulnerability that let them access the company's systems.
+The majority of the exposed data consists of contact information, including names, email addresses, phone numbers, delivery addresses, and drop-off locations.
+For a small subset of DoorDash delivery drivers, known as Dashers, the exposed information may also include the number of deliveries completed or assigned, the date of their first delivery, and certain referral bonus amounts.
+DoorDash says the breach did not expose passwords, full bank account information, or payment card information. For Dashers, the company says government-issued identification numbers and driver's license information were also not accessed.
+The company has notified affected users, contacted law enforcement, and hired an independent cybersecurity firm to assist with its response.
+"AI is changing how attacks happen and how companies defend against them," a DoorDash spokesperson told BleepingComputer.
+"We're taking steps to prevent this from happening again, including working with outside experts, coordinating with law enforcement, and strengthening our defenses, including how we use AI to find and fix vulnerabilities."
+While the company says it has no evidence that the stolen information has been used to harm affected users, it is warning users to watch for targeted phishing attacks or other unusual communication.
+DoorDash says it does not know the attackers' identities or motives and has not disclosed how many users were impacted or provided technical details about the vulnerability.
+While DoorDash confirmed that the breach impacted its delivery drivers, the company has not specified whether customers and merchants were also affected.
+Update 12/3/26: Added a statement from DoorDash and clarified the timeline of the attacks.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+---
+[TITLE] CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation
+[TITLE_KO] CISA, 실제 악용 중인 PingIDM 및 Azure API Management의 치명적 결함 3건 경고
+[LINK] https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+[PUBLISHED] 2026-12-05 14:51 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] CISA 지정 악용 결함으로 긴급 패치 필요
+[FIELD] 보안
+[BODY]
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
+The vulnerabilities are listed below -
+- CVE-2026-80325 (CVSS score: 9.3) - An incorrect permission assignment for a critical resource vulnerability in PingIDM that could allow an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server and gain unauthorized control over the application.
+- CVE-2026-80326 (CVSS score: 9.3) - An improper preservation of permissions vulnerability that could allow a lower privileged user to bypass field-level access controls through managed object copying and allow the user to obtain elevated privileges or gain unauthorized control over the application.
+- CVE-2026-139934 (CVSS score: 9.8) - An incorrect authorization vulnerability in Microsoft Azure API Management that could allow an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations
+Neither CISA nor Ping Identity has publicly released indicators of compromise (IoCs) associated with the exploitation activity, victim details, or threat actor attribution. Ethiack security researcher Bruno Mendes has been credited with discovering and reporting the flaws.
+As for CVE-2026-139934, its addition to KEV catalog comes a little over a week after Norway's National Security Authority (NSM) disclosed that the security flaw was being used to target energy companies in the country. The issue impacts only the APIM classic tier. APIM v2 and Consumption tiers are not affected.
+"An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance," Microsoft said in an advisory released this week. "Successful exploitation could allow an actor to perform administrative operations, including secrets management, against Azure API Management services."
+The tech giant also confirmed that the platform issue was addressed on November 19, 2026, but cautioned the remediation does not invalidate previously exposed credentials.
+"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM," it added. "Investigate any unexpected activity on the systems and services these credentials and secrets grant access to."
+---
+[TITLE] Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram
+[TITLE_KO] 메타, 페이스북과 인스타그램의 수백만 건 사기 광고로 거액의 EU 과징금 위기 직면
+[LINK] https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/
+[PUBLISHED] 2026-12-04 22:22 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] EU 디지털서비스법 기반 대규모 사기 광고 방치 조사
+[FIELD] 기타
+[BODY]
+Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram
+Millions of scam ads on Facebook and Instagram have racked up billions of impressions in the EU, and Meta has not done enough to understand or limit the danger they pose to users, the European Commission said on Thursday in preliminary findings under the Digital Services Act (DSA).
+The DSA is the EU law that obliges large online platforms to assess and reduce the risks their services create for users. If the Commission’s views are confirmed, it may issue a non-compliance decision against Meta. That could bring a fine of up to 6% of the company’s total worldwide annual turnover, set according to the nature, gravity, recurrence and duration of the infringement.
+Brussels says Meta identified scam advertising as a risk in each of its first four annual risk assessment reports for Instagram and Facebook, and that the risk stayed largely the same throughout. In the Commission’s reading, the evidence suggests the company did not learn from that experience.
+One tactic Meta failed to examine closely enough involves ads that use AI-generated or manipulated content to impersonate public figures, with messages falsely claiming those people got rich through an investment. Anyone who clicks usually lands on a fraudulent page, where they may be pushed to hand over their payment details.
+Meta did not introduce or adapt measures to detect fake accounts set up to post scam ads in large volumes, often in an automated way, the regulator found. Users who spotted such ads and wanted to flag them did not get adequate tools to do so.
+Henna Virkkunen, the Commission’s Executive Vice-President for Tech Sovereignty, Security and Democracy, stressed that people should be able to use the two platforms without worrying about being scammed, and that Meta “needs to step up its efforts” to keep its ads from becoming a vehicle for financial fraud.
+Meta can still defend its position, but the Commission wants the company to get better at spotting scam ads, verify who is behind the ads it shows, and make it easy for users to report suspected scams.
+Meta spokesperson Andy Stone responded on X. “We flat out reject this,” he wrote, adding that the findings are preliminary and not conclusive.
+He argued that the Commission’s view leaves out work users don’t see, noting that Meta took down more than 159 million scam ads in 2025, 92% of them before anyone reported them. The company works with law enforcement around the world to disrupt the criminal compounds that run scams, Stone said.
+---
+[TITLE] F5, 제니티 7억 달러 인수 추진…AI 에이전트가 실행하는 작업까지 통제
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209978
+[PUBLISHED] 2026-12-05 12:48 KST
+[SOURCE] 데일리시큐
+[TOPIC] 에이전트, 개발, 보안, 산업
+[SCORE] 6
+[REASON] 에이전트 행동 통제 기술의 기업망 편입 가속
+[FIELD] AI 에이전트
+[BODY]
+글자크기 설정
+								
+							
+기사의 본문 내용은 이 글자크기로 변경됩니다.
+							
+애플리케이션·API 보안 기업 F5가 AI 에이전트 보안 전문기업 제니티(Zenity)를 약 7억 달러, 한화 약 9,260억 원에 인수하는 계획을 12월 3일 발표했다. F5는 제니티의 에이전트 행동 분석 기술을 자사 제품에 결합해 기업용 AI가 업무 시스템에서 수행하는 작업을 실시간으로 통제할 계획이다.
+AI 에이전트는 사용자의 지시를 받아 업무용 앱에 접속하고 데이터를 조회하거나 변경하는 프로그램이다. 보안 담당자가 살펴야 할 대상도 사용자가 입력한 질문에서 그 뒤에 실행되는 작업까지 넓어진다. 예를 들어 에이전트가 고객정보를 조회하면 어떤 권한으로 어느 앱에 접근했는지, 요청한 업무 범위에 맞는 행동인지 확인할 수 있어야 한다.
+F5가 제시한 통합 구상은 제니티가 파악한 에이전트의 권한과 행동을 F5가 관찰하는 앱·API 통신과 연결하는 방식이다. 에이전트가 무엇을 하려는지 파악한 뒤, 위험한 요청은 실행 단계에서 차단하는 것이 목표다. 퍼블릭 클라우드와 기업 자체 데이터센터에 걸쳐 이 기능을 제공할 계획이다.
+발표된 인수 대금 약 7억 달러에는 통상적인 거래 조정 조건이 붙는다. 제니티 직원의 근속을 위한 주식 보상은 별도다. 거래 종결에는 규제당국 승인 등이 필요하며, F5는 2027회계연도 2분기에 절차를 마칠 것으로 예상했다.
+이 기사를 공유합니다
+			
+		
+보안 사건사고 제보 하기 
+		
+보안 관련 어떤 내용이든 제보를 기다립니다!
+---
+[TITLE] "트랜스포머 대체 목표"...400만 토큰 추론 모델 '서브Q 서번트' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218109
+[PUBLISHED] 2026-12-04 16:45 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 산업
+[SCORE] 7
+[REASON] 400만 토큰 처리 희소 어텐션 기반 추론 모델 출시
+[FIELD] AI 모델
+---
+[TITLE] Claude, 오래된 탈옥 공격에 여전히 취약
+[LINK] https://news.hada.io/topic?id=38389&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-05 06:37 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 7
+[REASON] 클로드의 인셉션 탈옥 공격 취약성 재현 및 위험 지속
+[FIELD] AI 모델
+---
+[TITLE] Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings
+[TITLE_KO] 구글, 웹사이트들에 2027년 3월까지 암호화 업그레이드 강제… 불이행 시 크롬 전체화면 경고
+[LINK] https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/
+[PUBLISHED] 2026-12-04 21:21 KST
+[SOURCE] The Decoder
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] 타원곡선 암호 인증서 전면 차단 일정 통보
+[FIELD] 신기술
+---
+[TITLE] OpenEMR healthcare software bugs exploited for credential theft
+[TITLE_KO] 오픈EMR 의료 소프트웨어 취약점, 계정 정보 탈취에 악용
+[LINK] https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
+[PUBLISHED] 2026-12-04 22:05 KST
+[SOURCE] BleepingComputer
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 전자의무기록 오픈소스 취약점 공개 직후 악용 확산
+[FIELD] 보안
+---
+[TITLE] Hackers plant rogue devices in Microsoft Entra ID across 305 organizations
+[TITLE_KO] 해커들, 305개 조직의 마이크로소프트 엔트라 ID에 불법 기기 등록
+[LINK] https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/
+[PUBLISHED] 2026-12-04 21:41 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 기기 코드 피싱을 통한 수백 개 조직 클라우드 테넌트 침투
+[FIELD] 보안
+---
+[TITLE] Hackers now exploiting critical Veeam flaws patched in August
+[TITLE_KO] 해커들, 8월에 패치된 치명적 빔 취약점 활발히 악용 중
+[LINK] https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/
+[PUBLISHED] 2026-12-04 19:50 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 백업 솔루션 빔의 기존 패치 결함 실제 공격 확인
+[FIELD] 보안
+---
+[TITLE] 클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218102
+[PUBLISHED] 2026-12-04 17:49 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 7
+[REASON] AI 모델 간 연구 연계를 통한 수학 난제 해결 기여
+[FIELD] AI 모델
+---
+[TITLE] Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust
+[TITLE_KO] 앤트로픽의 AI 버그 테스트, macOS·리눅스·러스트에서 미공개 결함 발견
+[LINK] https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/
+[PUBLISHED] 2026-12-04 18:17 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 모델, 보안
+[SCORE] 7
+[REASON] 에이전틱 코드 리뷰로 주요 OS 및 컴파일러 미공개 버그 발견
+[FIELD] 보안
+---
+[TITLE] 그레이노이즈, 실시간 센서망으로 세계 22개 조직 체크포인트 서버 표적 공격 규명
+[LINK] https://www.etnews.com/20261204000051
+[PUBLISHED] 2026-12-04 15:29 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 모델, 보안
+[SCORE] 7
+[REASON] LLM과 에이전트를 결합한 자동화 침투 캠페인 포착
+[FIELD] 보안
+---
+[TITLE] AI발 암호 위협에 긴장한 주요국…양자내성암호 전환 촉구
+[LINK] https://www.etnews.com/20261204000244
+[PUBLISHED] 2026-12-04 14:31 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 신기술
+[SCORE] 7
+[REASON] 미국 등 5개국 안보당국의 양자내성 암호 전환 권고
+[FIELD] 보안
+---
+[TITLE] Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography
+[TITLE_KO] 오픈AI와 앤트로픽의 기밀 연구가 포스트 양자 암호화 전환 촉구를 촉발했다
+[LINK] https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/
+[PUBLISHED] 2026-12-04 20:27 KST
+[SOURCE] The Decoder
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] AI 모델의 암호 취약점 규명이 정부 양자 전환 권고 촉발
+[FIELD] 보안
+---
+[TITLE] 쿠팡·네이버도 차단한 AI 비서 ‘피클’…문제 뭐길래
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002632
+[PUBLISHED] 2026-12-04 15:42 KST
+[SOURCE] IT조선
+[TOPIC] 보안, 산업, 규제
+[SCORE] 6
+[REASON] 보안 및 계정 남용 문제로 외부 에이전트 플랫폼 차단 확산
+[FIELD] AI 에이전트
+---
+[TITLE] 개인 AI 에이전트 ‘뮤즈’의 진화…메타, 스마트폰 넘어 독립형 AI 디바이스 시대 연다
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43052
+[PUBLISHED] 2026-12-05 10:54 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 개인용 에이전트 독립 하드웨어 상용화
+[FIELD] AI 에이전트
+---
+[TITLE] AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder
+[TITLE_KO] AWS, 클로드 코드와 코덱스가 단일 폴더에서 컨텍스트를 가져올 수 있는 스트랜즈 스태시 오픈소스화
+[LINK] https://thenewstack.io/aws-strands-stash-context/
+[PUBLISHED] 2026-12-04 19:49 KST
+[SOURCE] The New Stack
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 코딩 에이전트 컨텍스트 주입 최적화 도구 오픈소스화
+[FIELD] AI 에이전트
+---
+[TITLE] AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents
+[TITLE_KO] AWS, AI 에이전트 정책 입안 및 정형 검증을 위한 그린라이트 발표
+[LINK] https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-12-04 19:33 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 모델, 규제
+[SCORE] 6
+[REASON] 에이전트 정책 자동 정형 검증 및 외부 강제 서비스 출시
+[FIELD] AI 에이전트
+---
+[TITLE] 카카오, 멀티모달 AI의 ‘귀’ 오디오 인코더 2종 오픈소스 공개…한국어 음성 인식 오류율 68% 낮춰
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43049
+[PUBLISHED] 2026-12-04 20:00 KST
+[SOURCE] 인공지능신문
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 자체 한국어 음성 인식 오디오 인코더 오픈소스 공개
+[FIELD] AI 모델
+---
+[TITLE] 세일즈포스·오픈AI, '챗GPT포스' 공개…“말로 견적 작성부터 승인 요청까지”
+[LINK] https://www.etnews.com/20261204000261
+[PUBLISHED] 2026-12-04 14:57 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] MCP 연동을 통한 자연어 CRM 업무 처리 지원
+[FIELD] AI 에이전트
+---
+[TITLE] 네트워크가 스스로 판단하고 장애까지 복구한다…HPE, 에이전틱 AI 기반 자율 네트워크 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43043
+[PUBLISHED] 2026-12-04 11:18 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델, 보안
+[SCORE] 6
+[REASON] 네트워크 인프라 스스로 장애를 복구하는 에이전트 공개
+[FIELD] AI 에이전트
+---
+[TITLE] 클라우드 밖으로 나온 프런티어 AI…AWS·앤트로픽, 기업 자체 데이터센터에 ‘클로드’ 공급
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43042
+[PUBLISHED] 2026-12-04 11:12 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델, 보안, 규제
+[SCORE] 6
+[REASON] 규제 산업을 위한 프런티어 모델 온프레미스 구축 지원
+[FIELD] AI 모델
+---
+[TITLE] Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide
+[TITLE_KO] 세일즈포스, 기업 데이터 접근을 쉽게 만드는 에이전트 신원 및 에이전트 메모리 출시
+[LINK] https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html
+[PUBLISHED] 2026-12-04 11:16 KST
+[SOURCE] Computerworld
+[TOPIC] 에이전트, 개발, 보안, 규제
+[SCORE] 6
+[REASON] 에이전트 신원 및 메모리 인프라 출시와 데이터 접근 논란
+[FIELD] AI 에이전트
+---
+[LINK] https://news.hada.io/topic?id=38402&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680543
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205114720
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205120307
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205123144
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205122654
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43054
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209977
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261204000248
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209976
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209975
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209974
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43053
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209973
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205110907
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209972
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261204163214
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218131
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205103443
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218129
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205102539
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158101
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43050
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205090858
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205101003
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38398&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261204160349
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218134
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002687
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218133
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=38396&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218126
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261204225228
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218130
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002686
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205083042
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261205081745
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261204142058
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38393&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/12/04/aws-re-invent-takeaways-provable-security-could-unlock-agents-awsreinvent/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218097
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002683
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002666
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002496
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=38387&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thenewstack.io/rex-terminal-coding-agents/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38384&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+[STATUS] SKIP (중복)
+---
+[LINK] https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://simonwillison.net/2026/Dec/4/november/
+[STATUS] SKIP (제외)
+---
+[LINK] https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+[STATUS] SKIP (중복)
+---
+[LINK] https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209971
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://siliconangle.com/2026/12/04/software-growth-aws-marketplace-thecube-awsmarketplaceseries/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209970
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209969
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209968
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209967
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thenewstack.io/alibaba-qwen4-open-weights/
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/12/04/ai-deployment-banco-guayaquil-thecube-aifactoriesdatacenters/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/
+[STATUS] SKIP (제외)
+---
+[LINK] https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.computerworld.com/article/4251611/advanced-android-17-tips.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261204000338
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000337
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43048
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209966
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002682
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43047
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209965
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.infoworld.com/article/4256565/the-air-force-cloud-hit-by-security-breach.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002681
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209964
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209963
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209962
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680530
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680397
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218106
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209961
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209960
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209959
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218120
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218110
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002657
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002671
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002672
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002673
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002667
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680518
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680514
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218113
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218125
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680504
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002653
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002656
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002647
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218123
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218119
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://byline.network/2026/12/4-511/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000270
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218107
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261204000266
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000265
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261204000264
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261204000263
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261204000262
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261204000255
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000220
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000127
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002629
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261204000200
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680478
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/12/4-508/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680469
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261204000158
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43044
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261204000144
+[STATUS] SKIP (중복)
+---
+[LINK] https://byline.network/2026/12/3-498/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261204000134
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680406
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43041
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261204000094
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43039
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43038
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.itworld.co.kr/article/4256580/ai-코드-검토-도구를-신뢰하기-전에-먼저-버그를-심어보.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.itworld.co.kr/article/4256573/한-곳에-기댄-인증-체계-구글-오센티케이터-장애가-남.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158059
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=38386&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38385&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002648
+[STATUS] SKIP (제외)
+---
+[LINK] https://openai.com/business/customer-stories/sierra-internal-ai-codex
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/12/zungwon-2/
+[STATUS] SKIP (사전 제외: 인사)
+---
+[LINK] https://www.etnews.com/20261204000292
+[STATUS] SKIP (사전 제외: 행사)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002649
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002661
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.etnews.com/20261204000306
+[STATUS] SKIP (사전 제외: 행사)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209957
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209955
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209954
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218116
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218101
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218103
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218115
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209953
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218105
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218098
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218086
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218094
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218093
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209952
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000086
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000055
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000042
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000032
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209951
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217881
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218112
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.etnews.com/20261205000035
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000339
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158082
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158068
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://news.hada.io/topic?id=38401&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.etnews.com/20261205000054
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://news.hada.io/topic?id=38399&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218085
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218132
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261204153328
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218128
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.etnews.com/20261204000227
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://openai.com/index/expanding-ai-access-california-government
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680462
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://byline.network/2026/12/03_cjlogistics-2/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.etnews.com/20261204000328
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680517
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680526
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002660
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002676
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218111
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000304
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002651
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218122
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43046
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158080
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158075
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43045
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=680499
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.etnews.com/20261204000284
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000285
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000282
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002635
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002638
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158072
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218099
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002332
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261204000184
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://siliconangle.com/2026/12/03/three-holes-and-a-truck-what-the-pga-tours-ai-playbook-can-teach-enterprise-it/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218096
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218095
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43040
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43037
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43036
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158057
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
