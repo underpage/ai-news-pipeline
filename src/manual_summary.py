@@ -28,7 +28,7 @@ def main():
         # 날짜는 common을 불러오기 전에 정해야 로그 경로에 반영된다
         os.environ["RUN_DATE"] = args[1]
 
-    from common import append_record, read_records, load_prompt, fill_prompt, run_date, summary_target_records
+    from common import append_record, append_error, read_records, load_prompt, fill_prompt, run_date, summary_target_records
     import summarize
     import publish
 
@@ -82,6 +82,12 @@ def main():
         try:
             # Gemini 응답과 같은 검증을 거친다 (3줄, 언어, 논조 값)
             summary = summarize.parse_summary(answer)
+        except summarize.NotSummarizable as e:
+            # 자동 요약과 같게 요약 불가로 남긴다 (본문이 잘렸거나 기사가 아닌 경우)
+            print(f" -> [요약 불가] {item['title']}: {e}")
+            append_error("요약", "요약 오류", item["link"], f"요약 불가: {e}")
+            added += 1
+            continue
         except Exception as e:
             print(f" -> 형식 오류로 건너뜀: {item['title']} ({e})")
             continue
