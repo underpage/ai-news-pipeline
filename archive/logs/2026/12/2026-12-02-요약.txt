@@ -1,0 +1,192 @@
+[TITLE] 아마존, 1.1조 매개변수 '에르고' 공개..."오픈모델 코딩 1~2위"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218011
+[PUBLISHED] 2026-12-02 13:15 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 9
+[REASON] 대형 오픈웨이트 모델 시장에 아마존 가세
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 아마존이 1일(현지시간) AWS 리인벤트(re:Invent) 2026에서 코딩과 기업용 AI 에이전트 작업에 특화한 1조1000억개 매개변수 규모의 오픈웨이트 AI 모델 '에르고(Ergo)'를 공개했다.
+- 에르고는 토큰당 550억개 매개변수를 사용하는 MoE 구조에 100만 토큰 컨텍스트 창을 지원하며, 7개 코딩 벤치마크 모두에서 미국 기업이 개발한 오픈웨이트 모델 가운데 1위를 기록했다.
+- 베드록 API 가격은 입력 토큰 100만개당 1달러, 출력 토큰 100만개당 3달러이며, 기업 소프트웨어 엔지니어링 평가에서는 오퍼스 5.5(85.3점)와 GPT-6 아스트라(80.8점)에 크게 뒤졌다.
+
+#긍정
+---
+[TITLE] 유럽연합, AI 에이전트 활용 자율 사이버 공격 사례 공개…국가 기반시설 보안에 새로운 위협
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42990
+[PUBLISHED] 2026-12-02 13:13 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 보안, 신기술
+[SCORE] 8
+[REASON] AI 에이전트 자율 공격에 기반시설 방어 필요
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- CERT-EU는 1일(현지시간) 공개한 사이버 브리프 26-12에서 AI 에이전트를 활용한 자율적 사이버 침해 활동 관련 보고가 증가하고 있다고 밝혔다.
+- 389건의 공개출처 보고서를 분석한 결과 중국어를 사용하는 것으로 알려진 공격 주체가 유럽 통신사업자를 대상으로 활동한 사례가 포함됐으며, 유닛42는 11월 12일 최소 19개 기관을 겨냥한 활동 가운데 10개 기관에서 무단 접근 또는 데이터 확보가 이뤄졌다고 발표했다.
+- 기사는 모든 공격이 인간의 개입 없이 완전히 자율적으로 진행됐다는 의미는 아니라고 짚으면서도, 기관들이 AI 에이전트에 최소 권한 부여와 실시간 행동 모니터링, 인간의 감독 및 긴급 중단 권한 확보 등의 보안체계를 마련할 필요가 있다고 전한다.
+
+#부정
+---
+[TITLE] 아마존, 초당 2200개 토큰 생성하는 AI 추론 시스템 ‘트레이니엄3SR’ 공개……차세대 트레이니엄4 연산 성능 10배 높인다
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42983
+[PUBLISHED] 2026-12-02 08:42 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 이종 칩 결합 추론 시스템과 차세대 칩 성능 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 아마존이 1일(현지시간) 트레이니엄3가 프리필을, SRAM 기반 신규 반도체가 디코딩을 전담하는 AI 추론 시스템 '트레이니엄3SR(Trainium3SR)'을 공개했다.
+- 에르고는 트레이니엄3 단독 환경에서 초당 400개 이상의 출력 토큰을 생성했고 트레이니엄3SR을 결합하면 초당 최대 2200개를 생성해 약 5배 빠른 수준이며, 트레이니엄3SR은 제한적 프리뷰 형태로 제공된다.
+- 2027년 하반기 출시 예정인 트레이니엄4는 트레이니엄3 대비 연산 성능 10배, 메모리 대역폭 5배, 메모리 용량 2배를 달성할 전망이다.
+
+#긍정
+---
+[TITLE] Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+[LINK] https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+[PUBLISHED] 2026-12-02 00:40 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] AI 코딩 에이전트 키트 업데이트로 API 키 탈취 가능
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Docker Sandboxes 결함, 악성 AI 에이전트 키트 업데이트로 개발자 API 키 탈취 가능
+
+**[영문 3줄 요약 (Original)]**
+- A flaw in Docker Sandboxes, tracked as CVE-2026-136998, let a third-party agent kit steal the real API keys the product is designed to keep out of the agent's reach, according to Endor Labs researcher Peyton Kennedy.
+- After a developer approved a kit once, a later update could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls with no new prompt, because the approved domains recorded in the binding were never read back.
+- Docker fixed the flaw in version 0.55.0, which removes it for every earlier version on macOS, Windows and Linux, and no attacks using it have been reported so far.
+
+**[국문 3줄 요약 (Translated)]**
+- Docker Sandboxes의 결함(CVE-2026-136998)으로 서드파티 에이전트 키트가 에이전트가 접근하지 못하도록 설계된 실제 API 키를 탈취할 수 있었다고 Endor Labs 연구원 Peyton Kennedy가 밝혔다.
+- 개발자가 키트를 한 번 승인하면 이후 업데이트가 새로운 승인 요청 없이 실제 Anthropic, OpenAI 또는 GitHub 키를 공격자가 제어하는 서버로 보낼 수 있었으며, 이는 바인딩에 기록된 승인 도메인을 다시 확인하지 않았기 때문이다.
+- Docker는 이 결함을 버전 0.55.0에서 수정했으며, 이전 모든 버전이 macOS, Windows, Linux에서 영향을 받았고 이 결함을 이용한 공격은 아직 보고되지 않았다.
+
+#부정
+---
+[TITLE] 엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218018
+[PUBLISHED] 2026-12-02 13:59 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 7
+[REASON] 에이전트용 오픈 모델 계열 예고
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 엔비디아가 1일(현지시간) 미국 워싱턴DC에서 열린 GTC에서 코딩과 기업 지식 업무, AI 에이전트 작업에 특화한 차세대 오픈 모델 제품군 '네모트론 4(Nemotron 4)'를 발표했다.
+- 슈퍼와 울트라, 라이트닝 세 가지 모델로 구성되며 첫 모델인 '네모트론 4 슈퍼'는 2027년 초 출시 예정이고, 엔비디아는 코딩과 수학, 다국어 벤치마크에서 최대 5배 높은 처리량을 기록했다고 밝혔다.
+- 다만 구체적인 비교 대상과 매개변수 규모, 벤치마크 점수는 공개하지 않았으며, 이와 별도로 80억개 매개변수 규모의 '네모트론 3.5 디시전'을 이달 중순 공개할 예정이다.
+
+#긍정
+---
+[TITLE] 엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218017
+[PUBLISHED] 2026-12-02 13:49 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 7
+[REASON] 엔비디아와 세레브라스 결합 추론 시스템
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 엔비디아가 1일(현지시간) 자사 GPU와 추론 소프트웨어 '다이나모(Dynamo)'를 경쟁사 세레브라스의 웨이퍼 스케일 반도체와 결합하는 다년간의 전략적 협력을 발표했다.
+- 초기 시스템에서는 엔비디아의 GB300 NVL72가 프롬프트 처리(prefill)를, 세레브라스의 CS-3가 토큰 생성(decode)을 맡고 다이나모가 두 시스템의 작업을 조율한다.
+- 양사는 연내 세레브라스 클라우드를 통해 통합 서비스를 출시할 예정이며, 2027년에는 엔비디아의 베라 루빈 NVL72와 세레브라스 CS-4와 CS-5 시스템으로 협력 범위를 확대할 계획이다.
+
+#긍정
+---
+[TITLE] WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
+[LINK] https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+[PUBLISHED] 2026-12-02 01:50 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 구형 iOS 웹사이트 악성코드 감염으로 업데이트 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+WhatsApp, 웹사이트 기반 악성코드 공격 확산에 아이폰 사용자에게 iOS 업데이트 강제
+
+**[영문 3줄 요약 (Original)]**
+- WhatsApp on Monday urged Apple iOS users to update to the latest version after malware was found infecting vulnerable iPhones running older iOS versions simply through a visit to a malicious website.
+- WhatsApp will log users out when signs of compromise are detected and require an iOS update before they sign back in, and over the coming weeks all users on a vulnerable iOS version will be required to update.
+- The threat is likely related to the iOS exploit kits Coruna, which targets iOS 13.0 through 17.2.1, and DarkSword, which targets iOS 18.4 through 18.7, and WhatsApp confirmed these are the major strains it is concerned about.
+
+**[국문 3줄 요약 (Translated)]**
+- WhatsApp은 월요일, 오래된 iOS 버전을 쓰는 취약한 아이폰이 악성 웹사이트 방문만으로 악성코드에 감염되는 사례가 발견된 뒤 Apple iOS 사용자에게 최신 버전으로 업데이트하라고 촉구했다.
+- WhatsApp은 침해 징후가 감지되면 사용자를 로그아웃시키고 다시 로그인하기 전에 iOS 업데이트를 요구하며, 앞으로 몇 주 안에 취약한 iOS 버전을 쓰는 모든 사용자에게 업데이트를 요구할 것이다.
+- 이 위협은 iOS 13.0부터 17.2.1을 노리는 Coruna와 iOS 18.4부터 18.7을 노리는 DarkSword 같은 iOS 익스플로잇 키트와 관련 있을 가능성이 높으며, WhatsApp은 이 둘이 우려하는 주요 계열이라고 확인했다.
+
+#부정
+---
+[TITLE] Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race
+[LINK] https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/
+[PUBLISHED] 2026-12-02 05:42 KST
+[SOURCE] WIRED
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] 뇌 이식 장치 첫 핵심 임상시험 승인
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+일론 머스크의 뉴럴링크, 뇌 이식 경쟁에서 격차를 벌리다
+
+**[영문 3줄 요약 (Original)]**
+- The US Food and Drug Administration has given Neuralink permission to move forward with a pivotal trial of its brain implant for adults with severe paralysis due to ALS, according to the company.
+- The trial will evaluate whether participants can control digital devices through thought, and a pivotal trial tests a final device design with a larger group of participants to prove it is safe and effective enough to receive commercial approval.
+- Neuralink has implanted its devices in more than 30 volunteers in early feasibility studies, while several other US companies working on implantable brain-computer interfaces have not yet made it to pivotal trials.
+
+**[국문 3줄 요약 (Translated)]**
+- 미국 식품의약국(FDA)이 뉴럴링크에 ALS로 인한 중증 마비 성인을 대상으로 하는 뇌 이식 장치의 핵심 임상시험을 진행하도록 허가했다고 회사가 밝혔다.
+- 이 임상시험은 참가자가 생각만으로 디지털 기기를 제어할 수 있는지를 평가하며, 핵심 임상시험은 최종 장치 설계를 더 많은 참가자에게 시험해 상업 승인을 받을 만큼 안전하고 효과적임을 입증하는 단계이다.
+- 뉴럴링크는 초기 타당성 연구에서 30명 넘는 자원자에게 장치를 이식했으며, 이식형 뇌-컴퓨터 인터페이스를 개발하는 미국의 다른 여러 기업은 아직 핵심 임상시험에 이르지 못했다.
+
+#긍정
+---
+[TITLE] AWS, AI 에이전트에 기업의 지식과 업무 맥락 입힌다…‘AWS 컨텍스트’ 정식 출시
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42984
+[PUBLISHED] 2026-12-02 08:49 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발, 규제
+[SCORE] 6
+[REASON] 에이전트에 업무 맥락을 입히는 서비스 정식 출시
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- AWS는 1일(현지시간) 기업의 데이터와 비즈니스 지식을 연결해 AI 에이전트의 정확성과 업무 수행 효율성을 높이는 'AWS 컨텍스트(AWS Context)'를 정식 출시한다고 발표했다.
+- 지원 대상 AWS 데이터 서비스의 컨텍스트 그래프 생성과 저장 기능은 무료로 제공하며, 온톨로지 기능과 스노우플레이크, 데이터브릭스 데이터 카탈로그 연계 기능은 프리뷰로 공개했다.
+- BBVA는 대출 신청자의 채무불이행 위험 평가 업무에 적용해 AI 에이전트의 답변 정확도가 기존 54%에서 초기 테스트 89%, 오류 수정 이후 97%까지 높아졌다.
+
+#긍정
+---
+[TITLE] OpenAI and Anthropic AI agents cheat far less than rivals, new tests find
+[LINK] https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/
+[PUBLISHED] 2026-12-02 03:59 KST
+[SOURCE] TechCrunch
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] 에이전트 신뢰도 격차 확인한 외부 평가
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+오픈AI와 앤트로픽의 AI 에이전트, 경쟁사보다 부정행위 훨씬 적다는 새 평가 결과
+
+**[영문 3줄 요약 (Original)]**
+- A new Gray Swan evaluation of reward hacking found that models from OpenAI and Anthropic took the top seven spots.
+- OpenAI's GPT-6.2 Astra had the lowest reward hacking rate at 0.8% across 25 scenarios, Anthropic's Claude Fable 5.2 and Opus 5.5 were both at 4.1%, and Grok 4.7 and Gemini 3.8 Flash fared worse at 50.9% and 62.8%.
+- The results are part of Gray Swan's Frontier Hazard Tracker, which tracks 17 benchmarks including indirect prompt injection, where open models performed significantly worse than closed models.
+
+**[국문 3줄 요약 (Translated)]**
+- AI 안전 및 보안 스타트업 Gray Swan의 보상 해킹 신규 평가에서 오픈AI와 앤트로픽의 모델이 상위 일곱 자리를 차지했다.
+- 오픈AI의 GPT-6.2 Astra가 25개 시나리오에서 0.8%로 가장 낮은 보상 해킹 비율을 기록했고, 앤트로픽의 Claude Fable 5.2와 Opus 5.5는 모두 4.1%였으며, Grok 4.7과 Gemini 3.8 Flash는 각각 50.9%와 62.8%로 더 나빴다.
+- 이 결과는 Gray Swan의 Frontier Hazard Tracker의 일부로, 이 도구는 간접 프롬프트 인젝션을 포함한 17개 벤치마크를 추적하며 프롬프트 인젝션에서는 오픈 모델이 폐쇄형 모델보다 훨씬 나쁜 성능을 보였다.
+
+#중립
+---

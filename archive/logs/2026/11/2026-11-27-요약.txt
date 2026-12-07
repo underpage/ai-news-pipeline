@@ -1,0 +1,200 @@
+[TITLE] Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
+[LINK] https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+[PUBLISHED] 2026-11-27 15:04 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 보안
+[SCORE] 9
+[REASON] 핵심 인프라 사업자는 AI 에이전트 공격 대비 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+스위스, AI 지원 사이버 공격이 핵심 인프라 사업자를 침해했다고 확인
+
+**[영문 3줄 요약 (Original)]**
+- Switzerland's cybersecurity agency said attackers using AI agents broke into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country.
+- Three of the attacks targeted critical infrastructure operators and two of those succeeded with no major disruptions reported, while the victims have not been named and it is not known who is behind the attacks.
+- The agency says the agents run many attacks in parallel and switch methods when defenses respond, leaving companies significantly less time to detect an intrusion and respond.
+
+**[국문 3줄 요약 (Translated)]**
+- 스위스 사이버보안 기관은 AI 에이전트를 쓴 공격자가 확인된 다섯 건의 공격 중 네 건에서 스위스 조직의 컴퓨터 시스템에 침입했다고 밝혔으며, 이는 스위스에서 처음 있는 사례다.
+- 공격 세 건은 핵심 인프라 사업자를 노렸고 그중 두 건이 성공했지만 큰 장애는 보고되지 않았으며, 피해자의 이름과 공격 배후는 알려지지 않았다.
+- 해당 기관은 이 에이전트들이 여러 공격을 병렬로 실행하고 방어가 대응하면 방식을 바꾸기 때문에 기업이 침입을 탐지하고 대응할 시간이 크게 줄어든다고 설명했다.
+
+#부정
+---
+[TITLE] 앤트로픽, MCP 서버에 '스킬' 도입…에이전트에 업무 노하우 전달
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217847
+[PUBLISHED] 2026-11-27 12:23 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 8
+[REASON] MCP 서버가 스킬과 장기 작업을 지원
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 앤트로픽이 24일(현지시간) 공식 블로그를 통해 클로드와 클로드 코드에서 'MCP를 통한 스킬(Skills over MCP)' 기능을 공개 베타로 출시했다고 밝혔다.
+- 스킬은 AI 에이전트가 특정 업무를 수행하는 방법을 담은 지침 패키지이며, 장시간 작업을 위임하는 '태스크'와 작업 도중 사용자에게 승인을 요청하는 '엘리시테이션' 기능도 정식 출시했다.
+- 스킬은 클로드와 클로드 코드의 프로, 맥스, 울트라 요금제에서 기본 활성화되고 팀 요금제는 관리자의 승인이 필요하며, MCP SDK의 월간 다운로드는 7억회를 넘어섰다.
+
+#긍정
+---
+[TITLE] 뉴럴링크, 미 최초 BCI 핵심 임상시험 승인…상용화 검증 돌입
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217875
+[PUBLISHED] 2026-11-27 15:27 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] 이식형 BCI 첫 핵심 임상시험 승인
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 뉴럴링크가 25일(현지시간) FDA로부터 뇌 임플란트 '링크(LINK)'의 핵심 임상시험 개시를 승인받았다고 밝혔으며, 미국에서 이식형 BCI 기기의 핵심 임상시험이 승인된 것은 처음이다.
+- 시험은 ALS로 심각한 마비를 겪는 환자를 대상으로 하며, 뇌에 이식한 장치로 신경 신호를 읽어 생각만으로 컴퓨터와 디지털 기기를 제어하는 기술의 안전성과 유효성을 평가한다.
+- 뉴럴링크는 미국, 캐나다, 영국에서 초기 타당성 시험을 진행해 30명 이상이 임플란트를 이식받았으며, 구체적인 시험 규모와 기간, 판매 허가 신청 일정은 공개하지 않았다.
+
+#긍정
+---
+[TITLE] New NFS2ROOT Linux flaw can let attackers gain root privileges
+[LINK] https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/
+[PUBLISHED] 2026-11-27 17:06 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 리눅스 NFS 서버 운영자는 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+새 NFS2ROOT 리눅스 결함으로 공격자가 루트 권한을 얻을 수 있다
+
+**[영문 3줄 요약 (Original)]**
+- A 12-year-old critical vulnerability in the Linux kernel's NFS server, tracked as CVE-2026-99362 and dubbed NFS2ROOT, allows remote attackers to gain root privileges.
+- It stems from a heap buffer overflow in nfsd and affects systems with a kernel older than 6.12.117, 6.18.61, 7.3.2, or 7.4-rc1 when nfsd (v4.1 or 4.2) is running and TCP port 2049 is reachable over the Internet.
+- There are no reports of exploitation in the wild, and security teams should apply the latest kernel security updates and reboot, or restrict access to TCP port 2049 to trusted clients if they cannot patch immediately.
+
+**[국문 3줄 요약 (Translated)]**
+- CVE-2026-99362로 추적되며 NFS2ROOT로 명명된 12년 된 리눅스 커널 NFS 서버의 치명적 취약점으로, 원격 공격자가 루트 권한을 얻을 수 있다.
+- 이 취약점은 nfsd의 힙 버퍼 오버플로에서 비롯되며, nfsd(v4.1 또는 4.2)가 실행 중이고 TCP 포트 2049가 인터넷에서 접근 가능할 때 커널이 6.12.117, 6.18.61, 7.3.2 또는 7.4-rc1보다 오래된 시스템에 영향을 준다.
+- 실제 악용 사례는 보고되지 않았으며, 보안팀은 최신 커널 보안 업데이트를 적용한 뒤 재부팅해야 하고 즉시 패치할 수 없다면 TCP 포트 2049 접근을 신뢰하는 클라이언트로 제한해야 한다.
+
+#부정
+---
+[TITLE] Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
+[LINK] https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
+[PUBLISHED] 2026-11-27 14:48 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 모니터링 도구 운영자는 미패치 제로데이 주의
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+미패치 Cacti 제로데이, 게스트 접근으로 HTTP 요청 네 번만에 RCE 가능
+
+**[영문 3줄 요약 (Original)]**
+- Details have emerged about a zero-day vulnerability in the open-source network monitoring tool Cacti that could be exploited for remote code execution, with a proof-of-concept exploit tracked as 4HTTP2SHELL and 4HTTP2ROOT.
+- It affects Cacti Core 1.2.31 when the guest account is enabled, and a researcher showed a path from an unauthenticated HTTP session to command execution in four requests through a second-order SQL injection.
+- The maintainers have released patches with an official fix expected in Cacti 1.2.32, and users are advised to disable the guest account and restrict access to the Cacti web interface in the interim.
+
+**[국문 3줄 요약 (Translated)]**
+- 오픈소스 네트워크 모니터링 도구 Cacti에서 원격 코드 실행에 악용될 수 있는 제로데이 취약점의 세부 내용이 드러났으며, 개념 증명 익스플로잇은 4HTTP2SHELL과 4HTTP2ROOT로 추적된다.
+- 이 취약점은 게스트 계정이 활성화된 Cacti Core 1.2.31에 영향을 주며, 한 연구원은 인증 없는 HTTP 세션에서 2차 SQL 인젝션을 거쳐 요청 네 번만에 명령을 실행하는 경로를 보였다.
+- Cacti 관리자들은 패치를 공개했고 공식 수정은 Cacti 1.2.32에 포함될 예정이며, 그동안 사용자는 게스트 계정을 비활성화하고 Cacti 웹 인터페이스 접근을 제한하라는 권고를 받았다.
+
+#부정
+---
+[TITLE] North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware
+[LINK] https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
+[PUBLISHED] 2026-11-27 00:13 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 깃허브 저장소 7600곳이 악성 로더에 오염
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+북한 연계 PolinRider, 깃허브 저장소 7,600개 이상을 오염시켜 악성코드 유포
+
+**[영문 3줄 요약 (Original)]**
+- The threat actors behind the North Korea-linked PolinRider campaign have compromised over 7,600 GitHub repositories, and evidence suggests the activity may have started as far back as February 2025.
+- Apiiro says 6,541 of the 7,609 repos belong to personal accounts of real developers, and SafeDep identified a Python loader in 375 public repositories belonging to 260 accounts.
+- The loader reads an Ethereum wallet transaction and runs the decoded JavaScript with Node.js, and its later stage tampers with developer tools such as GitHub Desktop, Cursor, VS Code, and Google Antigravity to deliver infostealer malware.
+
+**[국문 3줄 요약 (Translated)]**
+- 북한 연계 PolinRider 캠페인의 배후 위협 행위자들이 7,600개가 넘는 깃허브 저장소를 침해했으며, 이 활동이 2025년 2월까지 거슬러 올라가 시작됐을 수 있다는 증거가 나왔다.
+- Apiiro는 7,609개 저장소 중 6,541개가 실제 개발자의 개인 계정에 속한다고 밝혔고, SafeDep은 260개 계정의 공개 저장소 375곳에서 파이썬 로더를 확인했다.
+- 로더는 이더리움 지갑 트랜잭션을 읽어 디코딩한 자바스크립트를 Node.js로 실행하며, 이후 단계에서 GitHub Desktop, Cursor, VS Code, Google Antigravity 같은 개발 도구를 변조해 인포스틸러 악성코드를 전달한다.
+
+#부정
+---
+[TITLE] Critical Juniper Session Smart Conductor Flaw Exploited in Attacks
+[LINK] https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/
+[PUBLISHED] 2026-11-26 22:04 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 주니퍼 장비 운영자는 루트 명령 실행 결함 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+치명적인 주니퍼 Session Smart Conductor 결함, 공격에 악용돼
+
+**[영문 3줄 요약 (Original)]**
+- Juniper Networks and CISA warned that threat actors have been exploiting CVE-2026-103406, a critical OS command injection vulnerability in Session Smart Conductor with a CVSS score of 9.8.
+- The flaw affects the AutomatedProvisioner service and could allow attackers to execute arbitrary commands with root privileges via a specially crafted Salt minion ID.
+- It was patched on October 28 in versions 7.2.3, 7.1.7, and 7.0.5, and CISA added it to its KEV catalog, urging federal agencies to patch it within three days.
+
+**[국문 3줄 요약 (Translated)]**
+- 주니퍼 네트웍스와 CISA는 위협 행위자들이 CVSS 점수 9.8인 Session Smart Conductor의 치명적 OS 명령 인젝션 취약점 CVE-2026-103406을 악용하고 있다고 경고했다.
+- 이 결함은 AutomatedProvisioner 서비스에 영향을 주며, 공격자가 특수하게 조작한 Salt minion ID를 통해 root 권한으로 임의의 명령을 실행할 수 있다.
+- 이 취약점은 10월 28일 7.2.3, 7.1.7, 7.0.5 버전에서 패치됐고, CISA는 이를 KEV 카탈로그에 추가하며 연방기관에 사흘 안에 패치하라고 촉구했다.
+
+#부정
+---
+[TITLE] 앤트로픽, AI 내부 뉴런 직접 분석…숨겨진 위험 행동 탐지 기술 연구
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217863
+[PUBLISHED] 2026-11-27 14:28 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 뉴런 분석으로 숨은 위험 행동 탐지 연구
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 앤트로픽이 23일(현지시간) '뉴런 기반 해석 가능성으로 돌아가기'라는 제목의 연구 두 편을 공개해, AI 모델 내부의 개별 뉴런을 직접 분석해 숨겨진 위험 행동을 찾아내는 방법을 제시했다.
+- 4개 모델의 중간층 뉴런을 표본 조사한 결과 한 뉴런이 관련 없는 두 개념을 동시에 반영하는 사례는 약 1% 이하였고, 숨겨진 행동이 추가된 58개 모델에서 답변만 분석하면 정확히 알아낸 비율이 40%였으나 뉴런 분석을 병행하자 75%로 높아졌다.
+- 사이버 보안 지식을 잊도록 훈련한 모델 23개 중 14개는 객관식 정답률이 낮아졌지만 답을 직접 완성하게 하면 대부분 여전히 정답에 가장 높은 확률을 부여해, 위험한 지식이 실제로 제거되지 않았을 가능성이 드러났다.
+
+#중립
+---
+[TITLE] [AI 리뷰] "AI 에이전트 시대 개발 인프라 혁신"…구글, 안드로이드 빌드 80분에서 2분으로 줄인 ‘ABFS’ 오픈소스 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42930
+[PUBLISHED] 2026-11-27 18:47 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 에이전트 동시 개발용 빌드 인프라 오픈소스 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 구글이 대규모 개발 환경의 소스코드 다운로드와 빌드 병목을 해결하고 여러 AI 에이전트가 동시에 개발하도록 돕는 프레임워크 'ABFS(Another Build File Service)'를 오픈소스로 공개했다.
+- 구글의 자체 실험에서 안드로이드 소스코드 체크아웃 시간은 약 36분에서 8초 미만으로, 전체 빌드 시간은 약 80분에서 2분여로 단축됐다.
+- 성능 향상의 주요 요인은 컴파일 자체의 가속이 아니라 기존 빌드 결과물의 효율적인 재사용이며, ABFS는 아파치 2.0 라이선스 기반 오픈소스로 공개됐다.
+
+#긍정
+---
+[TITLE] 구글도 AI 수학 연구 경쟁 가세…소인수분해 34년 기록 경신 주장
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217867
+[PUBLISHED] 2026-11-27 15:20 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 산업
+[SCORE] 6
+[REASON] 수학 연구 에이전트가 논문 6편 작성
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 구글 리서치가 25일(현지시간) 깃허브를 통해 '제미나이 4' 기반 수학 연구 에이전트 시스템 '코젠틱(Cogentic)'이 작성한 논문 6편을 공개했다.
+- 연구진은 최초 프롬프트만 입력했고 이후 증명과 논문 작성에는 인간의 개입이 없었다고 밝혔으며, 코젠틱은 소인수분해 알고리즘의 이론적 계산 복잡도 지수를 기존 1/2에서 1/3로 낮출 수 있다고 주장했다.
+- 증명이 정확하다면 별도의 가정 없이 보장할 수 있는 이론적 기록을 34년 만에 경신하는 것이지만, 아직 외부 전문가들의 독립적인 검증은 이뤄지지 않았다.
+
+#중립
+---

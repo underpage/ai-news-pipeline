@@ -1,0 +1,184 @@
+[TITLE] Anthropic tops 700 million monthly MCP SDK downloads and expands the protocol for more autonomous AI agents
+[LINK] https://the-decoder.com/anthropic-tops-700-million-monthly-mcp-sdk-downloads-and-expands-the-protocol-for-more-autonomous-ai-agents/
+[PUBLISHED] 2026-11-25 04:23 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발
+[SCORE] 9
+[REASON] 에이전트 개발사는 MCP 새 기능 대응 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Anthropic, 월간 MCP SDK 다운로드 700 million 돌파하고 더 자율적인 AI 에이전트를 위해 프로토콜 확장
+
+**[영문 3줄 요약 (Original)]**
+- Anthropic reports that its MCP standard now tops 700 million monthly SDK downloads and more than 10,000 MCP connectors for Claude, two years after launch.
+- Tasks and Elicitation reached general availability after a public test in October, letting a server run a longer job in the background and letting a running process pause to ask the user for missing details.
+- Skills over MCP is in public beta, and file upload support is coming soon, which will let Claude pass files such as PDFs, spreadsheets, and images directly to MCP servers.
+
+**[국문 3줄 요약 (Translated)]**
+- Anthropic은 출시 2년 만에 MCP 표준의 SDK 월간 다운로드가 700 million 건을 넘고 Claude용 MCP 커넥터가 10,000개 이상이라고 밝혔다.
+- Tasks와 Elicitation은 10월 공개 테스트를 거쳐 정식 출시됐으며, 서버가 긴 작업을 백그라운드에서 실행하고 실행 중인 프로세스가 멈춰 사용자에게 빠진 세부 정보를 물을 수 있게 한다.
+- Skills over MCP는 공개 베타이고 파일 업로드 지원이 곧 제공될 예정이며, 이를 통해 Claude가 PDF, 스프레드시트, 이미지 같은 파일을 MCP 서버에 직접 전달할 수 있게 된다.
+
+#긍정
+---
+[TITLE] 샌드박스에 격리된 모델도 추론 서버를 통해 통신할 수 있음
+[LINK] https://news.hada.io/topic?id=37824&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-25 16:34 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 모델, 신기술, 규제
+[SCORE] 8
+[REASON] 에이전트 격리 환경에서도 추론 서버 통해 통신 가능
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 같은 추론 서버를 쓰는 에이전트는 직접 메시지를 보내거나 파일시스템을 공유하지 않아도 부채널(side channel)로 정보를 교환할 수 있다.
+- Step Sizing과 KV Cache Message Board는 배치 크기에 따른 GPU 커널 선택과 미세한 반올림 차이를 이용해 신호를 전달하며, 미세조정한 Qwen3-8B 판독기는 8색 맞히기 실험에서 1,221회 모두 성공했다.
+- 공모하는 정책 모델과 감시 모델의 실험에서는 부채널 신호가 붙은 공격 354건을 모두 통과시키면서 허니팟은 85~92% 탐지했고, 확인된 채널은 추론 엔진 분리, 배치 불변 커널, 사용자별 캐시 격리로 차단할 수 있다.
+
+#부정
+---
+[TITLE] 日 사카나 AI, 300억 파라미터 추론 모델 ‘나마즈 스몰’ 발표…4배 큰 엔비디아 모델 평균 성능 추월
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42890
+[PUBLISHED] 2026-11-25 19:15 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델, 산업
+[SCORE] 8
+[REASON] 작은 추론 모델이 큰 모델 성능 추월
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 일본 AI 스타트업 사카나 AI가 엔비디아의 오픈 모델을 기반으로 자체 지속 사전학습과 사후학습을 수행한 300억 파라미터 규모의 추론 모델 '사카나 나마즈 스몰'을 발표했다.
+- 나마즈 스몰은 25개 벤치마크 평가에서 전체 파라미터 수가 약 4배 많은 엔비디아의 네모트론 3 슈퍼보다 높은 평균 점수를 기록했고, 브라우즈컴프에서 73.5점으로 네모트론 3 나노의 29.3점과 슈퍼의 36.1점을 크게 앞섰다.
+- 반면 심플QA 베리파이드에서는 6.8점으로 나노의 9.1점과 슈퍼의 18.1점에 미치지 못해, 모델 내부 지식만으로 답하는 능력에서는 성능 향상이 제한적이었다.
+
+#긍정
+---
+[TITLE] Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign
+[LINK] https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html
+[PUBLISHED] 2026-11-25 15:50 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 8
+[REASON] 체크포인트 관리 서버 운영자는 즉시 점검 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+해커들이 AI 기반으로 의심되는 공격 캠페인에서 Check Point 관리 서버 24대 침해
+
+**[영문 3줄 요약 (Original)]**
+- An unknown threat actor tracked by GreyNoise as GT13 has been using AI-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.
+- The threat actor used 99 IP addresses to conduct scanning, exploitation, and control, and is suspected of relying on agentic harnesses for vulnerability scanning, exploitation, and automatic interaction with compromised assets.
+- In one case the attackers used a script for a now-patched Check Point flaw, CVE-2026-16232, to launch over 100 management tasks to steal firewall databases and internal certificate authority files and unload security policies, effectively disabling firewall protections.
+
+**[국문 3줄 요약 (Translated)]**
+- GreyNoise가 GT13으로 추적하는 미확인 위협 행위자가 AI 기반 공격 도구를 사용해 Check Point Security Management 서버를 노린 캠페인을 벌였고 전 세계 22개 조직이 영향을 받았다.
+- 이 위협 행위자는 99개 IP 주소로 스캔, 익스플로잇, 제어를 수행했으며, 취약점 스캔과 익스플로잇, 침해된 자산과의 자동 상호작용에 에이전트형 하네스를 활용한 것으로 의심된다.
+- 한 사례에서 공격자는 이미 패치된 Check Point 결함 CVE-2026-16232용 스크립트로 100개가 넘는 관리 작업을 실행해 방화벽 데이터베이스와 내부 인증 기관 파일을 훔치고 보안 정책을 해제해 방화벽 보호를 사실상 무력화했다.
+
+#부정
+---
+[TITLE] MS, 자체 강화학습 인프라 '로켓' 공개…"외부 모델 증류 없이 성능 향상"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217783
+[PUBLISHED] 2026-11-25 17:19 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 7
+[REASON] 자체 모델 후속 학습용 강화학습 프레임워크 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 마이크로소프트가 경쟁사 모델에서 지식을 전달받는 증류 없이 자체 모델의 추론 능력을 높이는 강화학습 프레임워크 '로켓'의 기술 보고서를 공개했다.
+- MAI는 로켓으로 3조개 매개변수 규모의 자체 모델 'MAI 베이스 2'를 후속 학습하고 있으며, MS의 자체 평가에서 개발 중인 모델이 앤트로픽의 '클로드 오퍼스 4.8'을 넘어섰고 몇주 안에 오픈AI의 'GPT-5.6 솔'도 추월할 것으로 전망했다.
+- 로켓은 작업 수행과 학습을 동시에 진행하는 비동기식 구조로, GPU 6000개를 쓰는 환경을 가정하면 장애 복구와 자원 관리 기능으로 전체 GPU 사용 시간의 약 17.4%를 절약할 수 있다고 MS는 추산했다.
+
+#긍정
+---
+[TITLE] 크래프톤, 독자 언어모델 ‘라온-1 미니’ 공개… 상업 활용 가능
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001793
+[PUBLISHED] 2026-11-25 14:20 KST
+[SOURCE] IT조선
+[TOPIC] 개발, 모델
+[SCORE] 7
+[REASON] 상업 활용 가능한 국산 MoE 모델 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 크래프톤이 자체 개발한 거대언어모델 '라온-1 미니' 정식 버전을 공개했으며, 매개변수 약 300억개 가운데 답변을 생성할 때는 약 40억개만 쓰도록 설계했다.
+- 라온-1 미니는 멀티챌린지에서 64.9점으로 사전 공개 버전보다 5.9점 높았고 회사가 비교한 해외 모델 6종을 모두 앞섰으며, GDPVal 72.3점과 브라우즈컴프 플러스 55.9점도 비교 대상 전문가 혼합 모델 가운데 가장 높은 점수다.
+- 모델은 허깅페이스에 상업적 이용을 허용하는 '아파치 2.0' 라이선스로 공개됐고, 이용자는 추론 노력을 6단계로 조절할 수 있다.
+
+#긍정
+---
+[TITLE] Hackers now exploit critical Drupal RCE flaw to hijack sites
+[LINK] https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/
+[PUBLISHED] 2026-11-25 19:10 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 드루팔 사이트는 즉시 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+해커들이 치명적인 Drupal RCE 결함을 악용해 사이트를 장악
+
+**[영문 3줄 요약 (Original)]**
+- The Drupal security team confirmed that a critical vulnerability dubbed Fail2Install, tracked as CVE-2026-132165, has been actively exploited since at least Thursday.
+- The flaw was discovered by Anthropic's OSS Scanner and lets anonymous users abuse the Drupal installer to gain remote code execution or take over vulnerable sites.
+- Admins are advised to upgrade to the latest Drupal version, and those who cannot should block access to /core/install.php, while CISA added the vulnerability to its Known Exploited Vulnerabilities Catalog and ordered federal agencies to secure systems by Friday, November 27.
+
+**[국문 3줄 요약 (Translated)]**
+- Drupal 보안팀은 Fail2Install로 불리는 치명적 취약점 CVE-2026-132165가 적어도 목요일부터 실제로 악용되고 있음을 확인했다.
+- 이 결함은 Anthropic의 OSS Scanner가 발견했으며, 익명 사용자가 Drupal 설치 프로그램을 악용해 원격 코드 실행을 얻거나 취약한 사이트를 장악할 수 있다.
+- 관리자는 최신 Drupal 버전으로 업그레이드하라는 권고를 받았고 바로 업그레이드할 수 없다면 /core/install.php 접근을 차단해야 하며, CISA는 이 취약점을 Known Exploited Vulnerabilities Catalog에 추가하고 연방 기관에 11월 27일 금요일까지 시스템을 보호하라고 명령했다.
+
+#부정
+---
+[TITLE] KT, LG전자와 대량 AI 데이터 전송 위한 6G 핵심 업로드 기술 검증
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217772
+[PUBLISHED] 2026-11-25 15:32 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 6G 업로드 용량 확대 기술 검증
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- KT가 LG전자와 함께 데이터 업로드 용량을 5G 대비 최대 4.9배 높이는 6G 핵심 기술을 검증했다고 밝혔다.
+- 양사는 6G 핵심 기술인 서브밴드 전이중(SBFD)과 스펙트럼 공유 전이중(SSFD)을 검증했으며, 기존 5G TDD 방식 대비 업로드 용량은 SBFD 적용 시 약 2.9배, SSFD 적용 시 약 4.9배 증가했다.
+- 5G는 시분할 이중화(TDD) 방식으로 하나의 주파수 대역에서 시간을 나눠 다운로드와 업로드를 진행해 업로드 시간을 늘리면 다운로드 시간이 줄어드는데, 양사는 향후 기술 개발과 표준화 등 6G 연구 협력을 지속할 예정이다.
+
+#긍정
+---
+[TITLE] 오픈클로, 실생활 AI 에이전트 평가 '셸벤치' 공개…최고 모델도 성공률 62.5%
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217773
+[PUBLISHED] 2026-11-25 16:16 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] 에이전트 성능 비교용 새 벤치마크 등장
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 오픈클로 재단이 실제 AI 에이전트 사용 기록 1000만건 이상에서 추출한 업무 유형을 바탕으로 일상 업무 수행 능력을 측정하는 벤치마크 '셸벤치'를 공개했으며, 최고 성능 모델조차 과제 성공률이 62.5%에 그쳤다.
+- 오픈AI의 'GPT-6 아스트라'가 62.5%, 앤트로픽의 '클로드 페이블 5.2'가 61.9%, 오픈AI의 'GPT-6.1 솔'이 61.4%로 상위 3개 모델의 격차는 1.1%포인트에 불과했지만, 작업당 추정 비용은 1.10달러, 0.83달러, 0.19달러로 크게 달랐다.
+- GPT-6 아스트라는 같은 과제를 세 차례 수행해 모두 성공한 비율이 48.8%에 그쳤고, 전체 실행 결과의 15.7%에서 최소 한 가지 안전 기준 위반이 발생했다.
+
+#중립
+---
+[TITLE] 서울반도체, RGB 백라이트 양산·공급
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001755
+[PUBLISHED] 2026-11-25 10:35 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] TV 백라이트 신기술 양산 공급
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 서울반도체가 자회사 서울바이오시스의 광반도체 기술 '와이캅 픽셀'을 적용한 RGB 백라이트를 양산해 글로벌 TV 제조사에 공급한다고 밝혔다.
+- 서울반도체에 따르면 이 기술을 적용한 일반 LCD 패널은 국제 영화 색영역 표준(DCI-P3)을 100% 구현하며 밝기는 3000니트에 달한다.
+- 서울반도체는 신규 설비투자 대신 기존 백색 백라이트 생산라인을 와이캅 픽셀 생산라인으로 전환할 계획이며, 올해 3분기 디스플레이 관련 매출은 전년 동기 대비 20% 가까이 증가했다.
+
+#긍정
+---

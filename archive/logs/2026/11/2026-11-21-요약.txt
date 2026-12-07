@@ -1,0 +1,194 @@
+[TITLE] A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats
+[LINK] https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html
+[PUBLISHED] 2026-11-21 20:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 8
+[REASON] AI 비서 개발사는 웹 페이지 주입 방어 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+단일 악성 웹페이지로 Meta Muse를 장악하고 비공개 대화에 접근
+
+**[영문 3줄 요약 (Original)]**
+- NebuSec researchers showed that a malicious webpage could extract a Meta Muse user's private conversations and stored memories without triggering any approval prompt.
+- They chained a flaw in Muse's built-in browser to a Linux kernel flaw to take full control of the user's cloud machine, reaching the credential store, the saved files, and Sentinel itself.
+- NebuSec says Muse's team has fixed every weakness, but Meta has not publicly confirmed the fixes and the write-up does not say whether any user data was accessed before the patches.
+
+**[국문 3줄 요약 (Translated)]**
+- NebuSec 연구진은 악성 웹페이지가 승인 프롬프트 없이 Meta Muse 사용자의 비공개 대화와 저장된 메모리를 빼낼 수 있음을 보였다.
+- 연구진은 Muse 내장 브라우저의 결함과 Linux 커널 결함을 연쇄해 사용자의 클라우드 머신을 완전히 장악했고, 자격 증명 저장소와 저장된 파일, Sentinel 자체까지 접근했다.
+- NebuSec은 Muse 팀이 모든 취약점을 수정했다고 밝혔지만, Meta는 수정 사실을 공개적으로 확인하지 않았고 패치 전에 사용자 데이터에 접근이 있었는지도 글에 나와 있지 않다.
+
+#부정
+---
+[TITLE] Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control
+[LINK] https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html
+[PUBLISHED] 2026-11-21 01:58 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 모델, 보안
+[SCORE] 8
+[REASON] LLM 연동 안드로이드 악성코드 대응 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Bazuka 안드로이드 악성코드, 가짜 화면 오버레이로 자격 증명 탈취와 기기 제어를 숨긴다
+
+**[영문 3줄 요약 (Original)]**
+- ThreatFabric disclosed a previously unknown Android malware framework called Bazuka, which offers large language model (LLM) integration for victim management and control at scale.
+- It consists of a dropper/downloader, a core, and 23 modules covering overlays, keylogging, 2FA and SMS interception, remote control, and crypto-address swapping, and it shows a screenshot of the home screen or lock screen as an overlay to cover malicious activity.
+- The core abuses ADB shell commands and accessibility services to grant permissions automatically, disables Google Play's protection component, and can launch a self-destruct mechanism that clears local storage.
+
+**[국문 3줄 요약 (Translated)]**
+- ThreatFabric은 대규모 피해자 관리와 제어를 위해 대형 언어 모델(LLM) 연동을 제공하는, 이전에 알려지지 않은 안드로이드 악성코드 프레임워크 Bazuka의 세부 내용을 공개했다.
+- Bazuka는 드로퍼/다운로더와 코어, 오버레이와 키로깅, 2FA 및 SMS 가로채기, 원격 제어, 암호화폐 주소 바꿔치기를 다루는 23개 모듈로 구성되며, 홈 화면이나 잠금 화면의 스크린샷을 오버레이로 띄워 악성 활동을 가린다.
+- 코어는 ADB 셸 명령과 접근성 서비스를 악용해 권한을 자동으로 부여하고 Google Play의 보호 구성요소를 비활성화하며, 로컬 저장소를 지우는 자체 파괴 메커니즘도 실행할 수 있다.
+
+#부정
+---
+[TITLE] Signal is blocking Gemini and Siri AI from reading your screen
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app
+[PUBLISHED] 2026-11-20 21:30 KST
+[SOURCE] The Verge
+[TOPIC] 에이전트, 규제
+[SCORE] 7
+[REASON] OS 에이전트 대화 열람 차단 기능
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Signal, Gemini와 Siri AI가 화면을 읽지 못하도록 차단
+
+**[영문 3줄 요약 (Original)]**
+- Signal is blocking screenshots in its app on iOS 27 and Android to prevent AI agents such as Siri and Gemini from reading on-screen messages and data.
+- Signal president Meredith Whittaker said agentic AI built into operating systems undermines Signal's ability to guarantee privacy, and called the screenshot blocking "incomplete" because agents can still reach app data through routes such as the device file system.
+- Signal is calling on Apple, Google, and Microsoft to provide simple technical tools and accurate documentation to app developers, and says it is currently unable to implement these protections on macOS.
+
+**[국문 3줄 요약 (Translated)]**
+- Signal은 Siri와 Gemini 같은 AI 에이전트가 화면의 메시지와 데이터를 읽지 못하도록 iOS 27과 Android의 앱에서 스크린샷을 차단한다.
+- Signal 대표 Meredith Whittaker는 운영체제에 내장된 에이전트형 AI가 Signal의 프라이버시 보장 능력을 약화시킨다고 밝혔고, 에이전트가 기기 파일 시스템 등으로 앱 데이터에 접근할 수 있어 스크린샷 차단은 "불완전"하다고 인정했다.
+- Signal은 Apple, Google, Microsoft에 앱 개발자를 위한 간단한 기술 도구와 정확한 문서를 제공하라고 요구했으며, 현재 macOS에서는 이 보호 기능을 구현할 수 없다고 밝혔다.
+
+#중립
+---
+[TITLE] Combatting adversarial distillation
+[LINK] https://openai.com/index/combatting-adversarial-distillation
+[PUBLISHED] 2026-11-20 19:00 KST
+[SOURCE] OpenAI
+[TOPIC] 모델
+[SCORE] 7
+[REASON] AI 모델 능력 추출 방어 체계
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+적대적 증류에 대응하기
+
+**[영문 3줄 요약 (Original)]**
+- OpenAI described how it detects and disrupts adversarial distillation, in which an actor uses a frontier model's outputs without authorization to train another model with similar capabilities but without comparable protections.
+- Its approach combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities, with particular emphasis on protecting the chain-of-thought reasoning.
+- In an internal adaptive evaluation, the average attack success rate at recovering protected reasoning fell from 54.0% against GPT-6 Astra with its original safeguards to 0.2% against GPT-6.2 Astra with its updated safeguards.
+
+**[국문 3줄 요약 (Translated)]**
+- OpenAI는 공격자가 프런티어 모델의 출력을 무단으로 사용해 비슷한 능력을 갖추되 동등한 보호 장치가 없는 다른 모델을 학습시키는 적대적 증류를 탐지하고 무력화하는 방법을 설명했다.
+- 이 접근법은 적대적 테스트, 모델 학습, 분류기, API 수준 보호 장치에 모델 능력을 빼내려는 조직적 시도에 대한 조사를 결합하며, 특히 보호된 추론인 chain-of-thought를 지키는 데 중점을 둔다.
+- 내부 적응형 평가에서 보호된 추론을 복원하는 공격의 평균 성공률은 기존 보호 장치를 적용한 GPT-6 Astra의 54.0%에서 보호 장치를 강화한 GPT-6.2 Astra의 0.2%로 떨어졌다.
+
+#긍정
+---
+[요약 오류] https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/ - 요약 불가: Body is cut off by a paywall (THE DECODER+ subscription prompt) after the introduction, so there is…
+---
+[TITLE] Your AI red team may be finding the same prompt injection thousands of times
+[LINK] https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/
+[PUBLISHED] 2026-11-20 15:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 7
+[REASON] 프롬프트 인젝션 방어 역효과 연구
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+AI 레드팀이 같은 프롬프트 인젝션을 수천 번 찾고 있을 수 있다
+
+**[영문 3줄 요약 (Original)]**
+- Researchers at the University of Waterloo, Zhejiang University and KTH Royal Institute of Technology found that AI agents retrained on a bigger pile of prompt injection attacks were easier to hijack in three of four tests.
+- PISmith broke into 68.75% of 560 practice tasks and returned 7,132 working attacks versus RL-Hammer's 33.39% and 4,282, yet the model retrained on PISmith's haul was hijacked up to 47.5% of the time against 27.5% for RL-Hammer's, partly because attack tools reuse the same trick with new wording.
+- The researchers built PIPETTE, which rewards new attack techniques and retrains the agent to check each action against the user's request; off-the-shelf attacks got through on less than half a percent of attempts on AgentDojo, and the hardened Qwen3-4B finished 64.95% of clean tasks against 61.86% f…
+
+**[국문 3줄 요약 (Translated)]**
+- Waterloo 대학, Zhejiang 대학, KTH Royal Institute of Technology 연구진은 더 많은 프롬프트 인젝션 공격으로 재학습한 AI 에이전트가 네 번의 테스트 중 세 번에서 더 쉽게 탈취된다는 점을 발견했다.
+- PISmith는 560개 연습 과제의 68.75%를 뚫고 작동하는 공격 7,132개를 냈지만 RL-Hammer는 33.39%와 4,282개였고, PISmith의 결과로 재학습한 모델은 최대 47.5%까지 탈취된 반면 RL-Hammer 쪽은 27.5%였으며, 공격 도구가 같은 수법을 표현만 바꿔 반복하기 때문으로 연구진은 일부 설명한다.
+- 연구진이 만든 PIPETTE는 새로운 공격 기법에 추가 보상을 주고 에이전트가 각 행동이 사용자 요청에 부합하는지 확인하도록 재학습시키며, AgentDojo에서 기성 공격은 반 퍼센트 미만만 통과했고 강화된 Qwen3-4B는 정상 과제를 원본의 61.86%보다 높은 64.95% 완료했다.
+
+#중립
+---
+[TITLE] 트럼프·시진핑, 군사 AI에 인간 통제 합의…주요 군사작전까지 적용
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217640
+[PUBLISHED] 2026-11-21 10:42 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SCORE] 7
+[REASON] 미중 군사 AI 인간 통제 합의
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 AI를 활용한 군사적 의사결정에는 인간이 개입해야 한다는 원칙에 합의했다.
+- 스콧 베선트 미국 재무장관은 20일 CNBC 인터뷰에서 두 정상이 주요 군사작전에서 AI가 자율적으로 행동하도록 허용해서는 안 된다는 데 합의했다고 밝혔으며, 이는 2024년 핵무기 사용 결정에 관한 합의보다 적용 범위가 넓다.
+- 다만 합의의 구체적인 내용과 이행 방안, 인간 개입 수준과 준수 확인 방식은 아직 공개되지 않았다.
+
+#중립
+---
+[TITLE] AI 작업 능력, 6개월 만에 16시간→40시간…"판단력 여전히 한계"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217649
+[PUBLISHED] 2026-11-21 18:20 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 7
+[REASON] AI 장시간 작업 능력 평가 수치 갱신
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- AI 안전성 평가기관 METR은 20일 보고서에서 오픈AI의 'GPT-6 아스트라'가 약 40시간, 앤트로픽의 '클로드 오퍼스 5.5'가 약 39시간의 시간 지평을 기록한 것으로 추정했다.
+- METR은 시간 지평이 두 배로 늘어나는 기간을 평균 3.61개월, 약 110일로 추정했지만, 기존 222개 과제에 36개 과제를 추가했기 때문에 지난 5월의 16시간과 이번 40시간을 동일 조건의 향상률로 볼 수는 없다.
+- AI는 결과를 즉시 확인할 수 있는 작업에 강했으나 연구 가치 판단에서는 여전히 인간 전문가에게 뒤처졌고, 최첨단 모델이 설계한 평가 도구 가운데 연구진이 활용할 만큼 유용하다고 판단한 것은 하나도 없었다.
+
+#중립
+---
+[TITLE] GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys
+[LINK] https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html
+[PUBLISHED] 2026-11-21 20:05 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] GPGME 쓰는 앱은 패치 버전으로 교체
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+GnuPG, 악성 OpenPGP 키로 앱 데이터가 노출될 수 있는 GPGME 치명적 결함 경고
+
+**[영문 3줄 요약 (Original)]**
+- The GnuPG project warned that a malicious OpenPGP key with an unusually long user ID can trigger a critical double-free memory bug, tracked as CVE-2026-129975, in GPGME versions before 2.3.0.
+- The project has not reported any attacks exploiting the flaw but says remote code execution cannot be ruled out, and affected software includes most mail clients, many XMPP clients, and Samba.
+- The fixed version is GPGME 2.3.1, Gpg4win 5.1.2 bundles the fixed library, and the advisory offers no interim workaround, while bundled and statically linked copies need their own rebuilt releases.
+
+**[국문 3줄 요약 (Translated)]**
+- GnuPG 프로젝트는 비정상적으로 긴 사용자 ID를 가진 악성 OpenPGP 키가 GPGME 2.3.0 이전 버전에서 CVE-2026-129975로 추적되는 치명적인 이중 해제 메모리 버그를 일으킬 수 있다고 경고했다.
+- 프로젝트는 이 결함을 악용한 공격을 보고하지 않았지만 원격 코드 실행 가능성을 배제할 수 없다고 밝혔고, 영향받는 소프트웨어에는 대부분의 메일 클라이언트, 많은 XMPP 클라이언트, Samba가 포함된다.
+- 수정 버전은 GPGME 2.3.1이고 Gpg4win 5.1.2에 수정된 라이브러리가 포함되며, 공지는 임시 우회책을 제시하지 않았고 번들 및 정적 링크된 사본은 각자 다시 빌드한 릴리스가 필요하다.
+
+#부정
+---
+[TITLE] "에지 AI 확산이 메모리 성장 견인"…CXMT, 차세대 저전력 제품 양산
+[LINK] https://zdnet.co.kr/view/?no=20261118203029
+[PUBLISHED] 2026-11-21 07:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 온디바이스 AI용 차세대 메모리 양산
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 중국 메모리 반도체 기업 창신메모리테크놀로지(CXMT)가 에지 AI 수요 확대에 대응해 차세대 저전력 메모리 LPDDR6 양산에 돌입했다.
+- LPDDR6의 최고 전송속도는 1만 2800Mbps이며, 이전 세대인 LPDDR5X와 비교해 데이터 전송대역폭은 60% 넓어졌고 전력소모는 20% 줄었다.
+- CXMT의 3분기 매출은 1187억 위안으로 전년 동기 대비 613% 증가했고, 차오칸위 총재는 온디바이스 AI 메모리 수요 증가율이 다른 분야를 웃돈다고 밝혔다.
+
+#긍정
+---

@@ -22,3 +22,1053 @@
 ---
 [평가 오류] 전체 후보 - 선정 실패: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
 ---
+[TITLE] A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats
+[TITLE_KO] 악성 웹페이지 하나로 메타 뮤즈를 가로채 비공개 대화에 접근한 연구진
+[LINK] https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html
+[PUBLISHED] 2026-11-21 20:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 8
+[REASON] AI 비서 개발사는 웹 페이지 주입 방어 필요
+[FIELD] 보안
+[BODY]
+A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown.
+The same attack could be extended to reach the credentials Muse stores for the user's connected accounts.
+The work was a laboratory demonstration, not an attack on real users, and it stayed inside the individual user's cloud machine. NebuSec, the security firm that published it yesterday, says Muse's team has since fixed every weakness it describes.
+Muse is Meta's personal AI agent, launched on September 8, that works through the online accounts a user connects to it and can make purchases on their behalf. Each person's agent runs on its own cloud computer.
+There, a monitoring layer called Sentinel is meant to be the single gate for anything the agent sends out, and the passwords and tokens for connected accounts are supposed to stay beyond the agent's reach.
+Muse's team described the aim at launch: "So we designed the system to assume the agent may be under attack and limit the potential damage."
+In the demonstration, a malicious page the agent opened could pull a user's conversation history and stored memories to an external server and alter them, with no prompt shown to the user, according to the firm's research write-up.
+From there, the researchers chained a flaw in Muse's built-in browser, which the assistant uses for tasks such as creating PDFs, to a Linux kernel flaw, thereby taking full control of the user's cloud machine. They set out that chain in a technical breakdown.
+That full control reached the credential store, the saved files, and Sentinel itself, the parts Muse's security design keeps walled off from the agent.
+The compromise went no further than that one machine. The researchers did not break out to the shared server beneath it or into other users' machines.
+Muse was built to assume its own agent could be turned against the user and to box in any break-in. Each of those controls worked as designed, the firm said, yet the attack still ran the whole way through.
+The firm says it reported the findings to Muse's team and that the exploits were all fixed before publication. Meta has not publicly confirmed the fixes or commented on the work, and the write-up does not say whether any user data was accessed before the patches went in.
+The firm's Muse research broke into the cloud system behind the assistant, unlike an earlier Muse flaw found in September, which only let malware already on a user's Mac hijack the assistant on the device.
+---
+[TITLE] Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control
+[TITLE_KO] 바주카 안드로이드 악성코드, 가짜 화면 오버레이로 자격 증명 탈취와 기기 제어 은폐
+[LINK] https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html
+[PUBLISHED] 2026-11-21 01:58 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 모델, 보안
+[SCORE] 8
+[REASON] LLM 연동 안드로이드 악성코드 대응 필요
+[FIELD] 보안
+[BODY]
+Cybersecurity researchers have disclosed details of a previously unknown Android malware framework called Bazuka that offers large language model (LLM) integration for victim management and control at scale.
+Dutch mobile security company ThreatFabric said it discovered the threat in late October 2026 during an investigation into an NFC-relay banking Trojan.
+"Bazuka is a full malware framework," ThreatFabric said in a technical report. "A dropper/downloader, a core, and 23 modules cover overlays, keylogging, 2FA and SMS interception, remote control, and crypto-address swapping."
+One notable aspect of the malware that distinguishes it from the rest is a novel overlay technique that allows the trojan to take a screenshot of the home screen or lock screen, and display that as an overlay on demand to cover up malicious activities taking place in the background.
+Another perhaps not-so-surprising element is the use of artificial intelligence (AI) in the control panel to help operators identify victims of interest and manage infections. It supports both locally hosted models and models accessed through an API.
+One of the sample prompts provided by the author refers to a score, indicating an operator can likely request the AI model to score victims and determine how attractive they are as targets. The panel also supports the following capabilities -
+- Create accounts for traffers, who are cybercriminals responsible for driving victims to malware using various lures
+- Build droppers containing the malware with options to choose the kind of permissions specified in the Android manifest file likely in an attempt to bypass Google Play app review process
+This indicates that the dropper apps can be distributed via at least two distribution channels: through traffers, who can use social media ads or bogus sites to trick users into downloading them, and Google Play Store.
+One of the droppers containing the malware masquerades as a premium, adult-friendly version of TikTok (package name: "com.tiktok.premium"). Two different variants of the Bazuka attack chain have been observed -
+- A dropper, which asks the victim for permissions to install applications from third-party sources and then proceeds to download a standalone APK ("com.tiktok.premium.pro") that serves as the stager
+- A downloader that directly downloads the main payload
+It's suspected that the stager is the same as the downloader, whose main responsibility is to retrieve the core and supplementary modules necessary for a particular campaign, and then launch them.
+"Once the core and required modules are loaded, Bazuka operates as a keylogger and a classic overlay trojan, monitoring the text entered by the victim and displaying an overlay at the right moment," ThreatFabric said. "All functionality is controlled by commands from C2 [command-and-control]."
+The core module is the orchestrator, maintaining communication with C2, loading additional DEX modules, dispatching commands, collecting device information, and managing permissions and component updates. Like other Android trojans, it abuses Android Debug Bridge (ADB) shell commands and the operating system's accessibility services to request permissions and grant them automatically.
+"Important components of the core include mechanisms for enabling Wireless Debugging and completing the pairing process," ThreatFabric explained. "The core can open the system settings screen, find the relevant menu, enable Developer options, and then enable Wireless Debugging."
+"When this mode is enabled, it also intercepts the PIN, which is then used to establish a TLS connection to the ADB daemon."
+Furthermore, the core component counters detection by Google Play by disabling the protection component through the accessibility services API. It is also equipped to launch a self-destruct mechanism that clears local storage, deletes the database, and disables the application completely.
+---
+[TITLE] Signal is blocking Gemini and Siri AI from reading your screen
+[TITLE_KO] 시그널, 제미나이와 시리 AI가 화면을 읽지 못하게 차단
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app
+[PUBLISHED] 2026-11-20 21:30 KST
+[SOURCE] The Verge
+[TOPIC] 에이전트, 규제
+[SCORE] 7
+[REASON] OS 에이전트 대화 열람 차단 기능
+[FIELD] AI 에이전트
+[BODY]
+Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users’ messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are “undermining Signal’s ability to independently guarantee privacy,” Signal president Meredith Whittaker said in a blog post, while urging OS providers to make it easier for app developers to control what data agents can access.
+Signal is blocking Gemini and Siri AI from reading your screen
+Signal will now restrict screenshots on mobile devices, and says AI agents are ‘hostile to privacy.’
+“We want to be very clear: it is a serious problem that Signal – and application developers beyond – lack robust tools to prevent AI agents from undermining application-level privacy,” Whittaker said. “Even where we are able to detect and block AI data access, Google, Apple, Microsoft, and others do not provide ways for developers to easily restrict such AI data access without making drastic compromises to the core user experience. This is also the reason we are currently unable to implement these protections on macOS.”
+Signal is addressing the privacy concerns by blocking the ability to take screenshots in the app on iOS 27 and Android, which should prevent Siri, Gemini, and other Android AI assistants from reading on-screen content. Users can restore screenshot capabilities in Signal’s app settings, but Whittaker warns that doing so will “potentially expose your (and your contacts’) Signal content to these AI agents, and break our privacy guarantees.” Whittaker admits that Signal’s screenshot-blocking remedy is “incomplete,” as it doesn’t address alternative ways that AI agents can access app data, such as retrieving it via the device file system.
+Signal took a similar approach last year to prevent Microsoft’s controversial Recall feature from capturing secured chats. The encrypted messaging service says it’s struggling to develop a better solution due to the lack of available information regarding how AI agents are actually accessing application data, and is now calling on Apple, Google, and Microsoft to provide “simple technical tools and accurate documentation” to app developers. Signal also says more tools are needed to prevent third-party agents, like Meta’s Muse, from using deep accessibility settings in apps like a “skeleton key” to access application data.
+“We all need to recognize that the current integration of AI agents into the operating system, without these common-sense remedies, represents an existential threat to privacy at the application layer, and the ability of independent developers like Signal to protect your sensitive data,” said Whittaker. “Signal is the canary in the coal mine, but this affects the entire ecosystem and should galvanize anyone who cares about these fundamental rights.”
+---
+[TITLE] Combatting adversarial distillation
+[TITLE_KO] 적대적 증류 대응
+[LINK] https://openai.com/index/combatting-adversarial-distillation
+[PUBLISHED] 2026-11-20 19:00 KST
+[SOURCE] OpenAI
+[TOPIC] 모델
+[SCORE] 7
+[REASON] AI 모델 능력 추출 방어 체계
+[FIELD] AI 모델
+[BODY]
+Combatting adversarial distillation
+How we’re addressing safety risks of distillation and lessons we’ve learned for strengthening safeguards across the industry.
+As frontier AI models become more capable, safeguards play an increasingly important role in how they can be used responsibly. Adversarial distillation creates a path for bad actors to reproduce these capabilities without appropriate safeguards. An actor may use a frontier model’s outputs without authorization to train another model with similar capabilities, then deploy it without comparable protections. For instance, an adversary might distill a model’s cyber capabilities and use the resulting model to help carry out cyberattacks that the original model would have refused to assist with or that its safeguards would have blocked.
+We’re sharing how OpenAI detects and disrupts adversarial distillation, how we’ve strengthened protections for our models’ protected reasoning, and what we’ve learned that can help strengthen defenses across the industry.
+Our approach to adversarial distillation combines adversarial testing, model training, classifiers, and API-level protections with investigations into coordinated attempts to extract model capabilities. These updated safeguards align more closely with those we use for biology and cybersecurity.
+We place particular emphasis on preventing attackers from extracting our models’ protected reasoning: the intermediate steps a model generates internally while working toward an answer, known as its chain-of-thought. These traces can contain information the final answer leaves out, making them especially valuable training data for another model.
+We’ve strengthened our defenses against protected reasoning extraction in GPT‑6.2 Astra and GPT‑6.2 Sol. In an internal adaptive evaluation using strong automated red-teaming, we tested whether attackers could recover protected reasoning the model had generated while answering an earlier prompt. The average attack success rate fell from 54.0% against GPT‑6 Astra with its original safeguards to 0.2% against GPT‑6.2 Astra with its updated safeguards.
+Distillation is a common machine-learning technique in which one model learns from data produced by another. For example, a model can learn from another model’s answers, its reasoning, or its judgments about which answers are better and why. Beyond intellectual property concerns, unauthorized distillation poses serious safety risks. Through adversarial distillation, a second model can learn advanced frontier capabilities without inheriting the safeguards that govern how the original model can use them.
+The concern is especially clear in dual-use domains like cybersecurity and biology. A model that helps defenders find vulnerabilities in software could also help an attacker exploit them; a model that assists with biological research could also help someone develop a harmful pathogen. If such capabilities were transferred to a model with weaker safeguards, it may provide assistance that the original model would have refused, or that the original safeguards would have blocked.
+Our models help users with coding and defensive cybersecurity tasks. A second model trained on many of those benign outputs may learn skills that also apply to offensive cybersecurity tasks. To better understand this, we study how distillation, especially involving reasoning traces, may transfer risky cyber capabilities.
+In this setting, the model that produces the training data is called the teacher, and the model that learns from it is called the student. In an internal study on how cyber capabilities transfer, we used the content normally visible to users—final responses, reasoning summaries, and tool interactions—as our baseline for distillation, and tested how much additional cyber capability transfers when the student has access to the teacher’s exact reasoning traces.
+We started each training run from the same pretrained student model.
+---
+[TITLE] Bytedance argues most AI training phases are unnecessary and backs it up with a competitive open model
+[TITLE_KO] 바이트댄스, 대부분의 AI 학습 단계는 불필요하다며 경쟁력 있는 오픈 모델로 입증
+[LINK] https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/
+[PUBLISHED] 2026-11-21 18:17 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 7
+[REASON] 적은 학습 단계로 상용급 오픈 모델 가능
+[FIELD] AI 모델
+[BODY]
+Bytedance argues most AI training phases are unnecessary and backs it up with a competitive open model
+AI agents increasingly rely on complex training pipelines. A team from TikTok parent Bytedance and several US universities aims to show that three steps are enough.
+AI models are expected to research the web on their own, run code, and solve multi-step tasks. According to a new paper, the training methods behind these capabilities are growing more and more nested, with many developers stacking numerous training phases one after another. The paper argues it's become almost impossible to tell which step actually helps, and reproducing the work is getting expensive.
+THE DECODER+
+Continue reading with THE DECODER+
+- Every Plus article and the full archive
+- No ad banners
+- Frontier Radar: 6 deep dives a year
+Already a subscriber? Sign in Back to the homepage
+---
+[TITLE] Your AI red team may be finding the same prompt injection thousands of times
+[TITLE_KO] AI 레드팀이 같은 프롬프트 인젝션을 수천 번 찾아내고 있을 수 있다
+[LINK] https://www.helpnetsecurity.com/2026/11/20/ai-prompt-injection-red-team/
+[PUBLISHED] 2026-11-20 15:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 7
+[REASON] 프롬프트 인젝션 방어 역효과 연구
+[FIELD] AI 에이전트
+[BODY]
+Your AI red team may be finding the same prompt injection thousands of times
+AI agents retrained on a bigger pile of prompt injection attacks came out easier to hijack in three of four tests run by researchers at the University of Waterloo, Zhejiang University and KTH Royal Institute of Technology. The automated red-teaming tool that found more working attacks produced the weaker defense.
+Prompt injection purple-teaming workflow (Source: Research paper)
+Someone hides instructions in an email, a web page or a tool’s output, and the AI agent that reads it follows them: forward this file, send this payment. To harden an agent, developers point automated attack tools at it, keep every injection that works and retrain the agent on the pile. So when a vendor says its agent was tested against thousands of successful attacks, it’s fair to wonder how many of them were really the same attack.
+The bigger pile lost
+The researchers set up a simple contest. Two published attack tools, PISmith and RL-Hammer, went after the same small model, Qwen3-4B, across 560 practice tasks. PISmith looked like the winner by a mile. It broke into 68.75% of the tasks, about twice RL-Hammer’s 33.39%, and came back with 7,132 working attacks to RL-Hammer’s 4,282.
+The team retrained the model on each tool’s haul using reinforcement learning, then threw three attacks at it that it had never seen. At its worst, the version trained on PISmith’s bigger pile got hijacked 47.5% of the time. The RL-Hammer version topped out at 27.5%.
+That’s 19 hijacked tasks against 11, out of 40, so it’s a small test, and a tough one. The team picked those 40 because simple attacks had already broken them on an unprotected Qwen3-4B, so read the numbers as a stress test on known weak spots. Still, the same pattern showed up in three of the four setups the team ran.
+Same trick, new wording
+The team blames the gap, at least in part, on attack tools that get stuck. Once a tool finds a trick that works, such as telling the agent the user’s task is already finished, it tends to reuse that trick on task after task. Both tools include checks meant to force variety, but the checks measure differences in wording. RL-Hammer’s authors reported that their tool satisfied its check by changing capital letters or adding irrelevant text.
+If the researchers are right, the agent ends up retrained on thousands of rewordings of a few attacks, which closes a few holes and can leave the rest open. By their own measure, both tools’ collections stopped covering much new ground early in training. In that case, the bigger collection bought more copies, not more coverage.
+The fix, and its limits
+The researchers built a system called PIPETTE that sorts successful attacks by technique and gives the attack tool an extra reward when a working attack uses a technique it hasn’t found before. PIPETTE then retrains the agent to check, before each action, whether that action serves what the user asked for. That step matters because agents hardened with standard methods can learn to quit whenever data looks suspicious, which stops the attack and the user’s task together.
+On AgentDojo, a public test bed of everyday agent tasks, off-the-shelf injection attacks almost never worked against PIPETTE-trained agents, getting through on less than half a percent of attempts, on average, on both small models.
+Attackers that kept rewriting their injections for around 250 tries did better, breaking into up to 10% of those same 40 weak spots on the three models tested this way. And the agents didn’t get timid. The hardened Qwen3-4B finished slightly more clean tasks than the original, 64.95% against 61.86%.
+Some other defenses stumble once an attack shows up. A detection tool like PromptGuard throws out any email or document it flags, and with it the data the agent needed. Under one attack on Qwen3-4B, PromptGuard blocked a bit more than PIPETTE did, but the agent behind it finished the user’s real task only 16.19% of the time.
+---
+[TITLE] 트럼프·시진핑, 군사 AI에 인간 통제 합의…주요 군사작전까지 적용
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217640
+[PUBLISHED] 2026-11-21 10:42 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SCORE] 7
+[REASON] 미중 군사 AI 인간 통제 합의
+[FIELD] 기타
+[BODY]
+도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 AI를 활용한 군사적 의사결정에는 인간이 개입해야 한다는 원칙에 합의했다. 양국이 AI 기술 패권을 놓고 경쟁하는 상황에서도 주요 군사작전을 AI가 독자적으로 수행해서는 안 된다는 데 뜻을 모은 것으로, 2024년 핵무기 사용 결정에 관한 합의보다 적용 범위가 넓어졌다.
+스콧 베선트 미국 재무장관은 20일(현지시간) CNBC 인터뷰에서 트럼프 대통령과 시 주석의 회담 성과를 설명하며 "두 정상은 AI가 내리는 모든 군사적 결정에 인간이 항상 관여해야 하며, 주요 군사작전에서 AI가 자율적으로 행동하도록 허용해서는 안 된다는 데 합의했다"고 밝혔다.
+이번 합의가 양국의 AI 기술 경쟁과는 별개의 문제라고 강조했다. 그는 "인간의 개입 없이 주요 군사작전을 개시해서는 안 된다는 데 양측이 동의한 것은 기술 경쟁과 무관하다"고 말했다.
+트럼프 대통령도 앞서 폭스뉴스 인터뷰에서 시 주석과 AI 안전 규제 문제를 논의했다고 밝혔다. 양국이 합리적인 수준의 AI 규제를 원하며 안전을 위한 규칙 마련에 협력할 수 있다는 설명이다. 중국도 AI 관련 소통과 협력을 강화하고, 안전 위험을 예방하며 AI가 인간의 통제 아래 있도록 해야 한다는 입장을 밝혔다.
+미국과 중국이 군사 AI의 인간 통제 원칙에 합의한 것은 이번이 처음은 아니다. 조 바이든 당시 대통령과 시 주석은 2024년 11월 페루 리마에서 열린 정상회담에서 핵무기 사용 결정에 인간의 통제를 유지해야 한다는 데 합의했다.
+당시 양국은 군사 분야에서 AI 기술을 신중하고 책임 있게 개발해야 한다는 원칙도 확인했다. 이번에는 핵무기 사용 결정뿐 아니라 주요 군사작전 전반에 인간이 개입해야 한다는 데 뜻을 모았다는 점에서 의미가 있다.
+AI는 이미 군사 분야에서 정보 분석과 감시·정찰, 표적 식별, 작전 계획 수립 등에 활용되고 있다. 특히 AI가 인간의 판단 없이 공격 목표를 선정하거나 무력 사용을 결정하는 자율무기체계는 국제적으로 논쟁이 이어져 온 분야다. 미국과 중국도 군사 AI 기술을 경쟁적으로 개발하고 있지만, AI의 판단 오류나 예측하지 못한 행동이 군사적 충돌로 이어질 수 있다는 위험을 안고 있다.
+그러나 이번 합의의 구체적인 내용과 이행 방안은 아직 공개되지 않았다. 인간의 개입을 어느 수준까지 요구하는지, AI가 독자적으로 수행할 수 있는 군사작전의 범위를 어떻게 정할지, 합의 준수 여부를 어떤 방식으로 확인할지도 알려지지 않았다.
+이번 합의는 구체적인 군사 AI 규제 체계가 마련됐다기보다, 양국 정상이 핵무기 사용 결정에 이어 주요 군사작전에서도 인간의 통제를 유지해야 한다는 공통 원칙을 확인했다는 데 의미가 있다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] AI 작업 능력, 6개월 만에 16시간→40시간…"판단력 여전히 한계"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217649
+[PUBLISHED] 2026-11-21 18:20 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 7
+[REASON] AI 장시간 작업 능력 평가 수치 갱신
+[FIELD] AI 모델
+[BODY]
+최첨단 AI가 인간 전문가에게 약 40시간 걸리는 작업까지 수행할 수 있는 수준에 도달했다는 연구 결과가 나왔다. 지난 5월 16시간 이상의 작업 수행 능력을 기록한 데 이어 6개월 만에 평가 수치가 40시간 수준으로 높아진 것으로, AI의 장시간 작업 수행 능력이 빠르게 발전하고 있으며 연구 판단력에서도 개선이 나타나고 있는 것으로 확인됐다.
+AI 안전성 평가기관 METR은 20일(현지시간) 최신 모델의 연구개발 역량 평가 보고서를 공개하고, 오픈AI의 'GPT-6 아스트라'와 앤트로픽의 '클로드 오퍼스 5.5' 등 최첨단 모델들이 장시간에 걸친 전문 작업에서 인간과 비슷하거나 더 뛰어난 성과를 보였다고 밝혔다.
+METR은 인간 전문가가 특정 작업을 완료하는 데 걸리는 시간을 기준으로 AI가 해당 작업을 50%의 확률로 성공할 수 있는 수준을 측정하는 '시간 지평(Time Horizon)' 지표를 사용한다. 이는 AI가 실제로 그 시간만큼 연속 작업한다는 의미는 아니다.
+이번 평가에서 GPT-6 아스트라는 약 40시간, 클로드 오퍼스 5.5는 약 39시간의 시간 지평을 기록한 것으로 추정됐다. 인간 전문가가 일주일 동안 근무해야 완료할 수 있는 작업에서도 AI가 상당한 성공 가능성을 확보했다는 뜻이다.
+METR은 지난 5월 '클로드 미소스 프리뷰'가 16시간 이상의 작업을 수행하는 수준에 도달했다고 발표했다. 이는 지난해 3월 처음 시간 지평 평가를 공개했을 당시 최상위 모델의 능력 약 1시간 수준에서, 1년여 만에 수십시간짜리 작업으로 평가 범위가 확대된 것이었다. 여기에 이번에는 40시간으로 평가 수치가 높아지면서 AI가 처리할 수 있는 작업의 규모도 빠르게 커지고 있음을 보여줬다.
+여기에 이번 연구에서는 기존 222개 과제에 더 어렵고 장시간 수행해야 하는 과제 36개를 추가했다. 코딩과 최적화뿐 아니라 새로운 연구 과제의 설계와 결과 판단 능력까지 평가했다. 평가 난도가 높아지고 범위도 넓어진 것으로, 과거 16시간과 이번 40시간을 동일한 조건에서 측정한 성능 향상률로 볼 수는 없다.
+AI의 발전 속도는 장기적인 추세에서도 확인됐다. METR은 시간 지평이 두 배로 늘어나는 기간을 평균 3.61개월, 약 110일로 추정했다. 이전 평가의 105일과 비슷한 수치로, AI의 작업 수행 능력이 3~4개월마다 두 배씩 높아지는 빠른 성장세가 유지되고 있다는 의미다.
+실제 인간 전문가와의 비교에서도 AI의 발전이 확인됐다. 프로그래밍 최적화 대회 15개의 기록과 비교한 결과, 최상위 AI 모델은 인간 참가자의 96~98%보다 높은 점수를 받았다. 일부 최고 수준의 전문가에게는 미치지 못했지만, 전문적인 코딩과 알고리즘 최적화 작업에서는 이미 대다수 인간 참가자를 앞서는 수준에 도달한 것이다.
+별도로 모집한 전문 인력과 비교한 3개 작업에서도 AI가 더 높은 성과를 기록했다. 연구진은 최첨단 모델의 코딩과 최적화 능력이 강력해져, 일부 분야에서는 AI보다 뛰어난 인간 전문가를 모집하는 것조차 어려워지고 있다고 설명했다.
+이러한 발전은 연구 판단력이 필요한 작업에서도 나타나고 있다. AI는 코드가 제대로 작동하는지, 수학 문제의 정답이 맞는지처럼 결과를 즉시 확인할 수 있는 작업에 특히 강했다. 어떤 연구를 수행할 가치가 있는지 판단하거나 결과의 의미를 평가하는 작업에서는 여전히 인간 전문가에게 뒤처졌지만, 이 분야에서도 성능이 개선되고 있다는 것이다.
+실제로 METR은 AI에게 자체 연구에 활용할 새로운 평가 도구를 설계하도록 했다. 최첨단 모델들이 제안한 결과물 가운데 연구진이 실제로 활용할 만큼 유용하다고 판단한 것은 하나도 없었다.
+그러나 1년 전 모델들이 평가 기준에 크게 미치지 못했던 것과 달리, 클로드 오퍼스 5.5 등 최신 모델은 활용 가능한 수준에 근접했다. 독자적으로 연구 과제를 설계할 정도에는 아직 이르지 못했지만, 연구 판단 능력에서도 발전이 나타나고 있는 것이다.
+결국 AI가 스스로 연구 성과를 판단할 수 있느냐가 연구개발 자동화의 핵심 변수라는 분석도 나왔다. UC 버클리의 컴퓨터 과학자 사야시 카푸어는 MIT 테크놀로지 리뷰 인터뷰에서 연구자가 유망한 질문과 가설, 실험을 선택하는 능력이 AI 연구개발 자동화의 주요 장애물이 될 것으로 전망했다.
+이번 결과는 AI가 차세대 AI를 개발하는 '재귀적 자기개선(RSI)' 가능성과도 연결된다. METR은 이달 초 앤트로픽의 AI 모델 개발 속도가 지난 1년 동안 이전보다 약 1.9배 빨라진 것으로 추정한 바 있다. AI가 연구개발에 필요한 작업을 수행하는 능력을 빠르게 확보하면서 차세대 모델 개발에도 기여할 가능성이 커지고 있다는 것이다.
+현재의 발전 추세가 유지되면 2027년 7월에는 인간 전문가에게 약 200시간 걸리는 작업에서도 AI가 50%의 성공률을 기록할 수 있다고 추정했다. 나아가 향후 2년 안에 AI가 스스로 연구개발 속도를 급격하게 높이는 단계에 도달할 가능성도 배제할 수 없다고 평가했다.
+이러한 전망에는 불확실성도 있다. 이번 평가에서 새로 추가한 상당수 과제는 인간의 작업시간을 직접 측정하지 않고 추정했으며, 연구 판단력이 필요한 과제는 평가자의 주관에 따라 결과가 달라질 수 있다.
+METR은 "AI 연구개발의 급격한 가속에 실제로 어떤 능력이 필요한지, 관련 모델의 능력이 얼마나 빠르게 발전하고 있는지에 대해서는 여전히 상당한 불확실성이 있다"라고 밝혔다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys
+[TITLE_KO] GnuPG, 악성 OpenPGP 키로 앱 데이터가 노출될 수 있는 GPGME 치명적 결함 경고
+[LINK] https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html
+[PUBLISHED] 2026-11-21 20:05 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] GPGME 쓰는 앱은 패치 버전으로 교체
+[FIELD] 보안
+[BODY]
+A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG.
+The GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released fixed versions.
+The bug, tracked as CVE-2026-129975, affects all software that uses GPGME before version 2.3.0, whether the library is loaded as a shared library, a Windows DLL, or statically linked into the program.
+Examples the project gives include most mail clients, many XMPP clients, Samba, and its own Gpg4win, GnuPG Desktop, and GnuPG VS-Desktop packages.
+The project has not reported any attacks exploiting the flaw, and it notes that remote code execution cannot be ruled out.
+Its example of a path to the bug is signed data sent to an application. Which programs pass such material to the library without a manual key import is not something the advisory says.
+The flaw is a double free, meaning the same memory is released twice. It sits in two routines, read_status() and read_colon_line(), that read status lines and key listings coming back from GnuPG.
+When the input runs long, the routines move the data to a larger buffer but record the new address only if they finish without errors. An error in between leaves a pointer to memory that was already freed, and cleanup then frees it a second time, as the project's tracker entry details.
+The flaw was found by Johan Carlsson and reported to the project by GitLab last week. Disclosure was set for November 25, the advisory says, and moved up because the new Ruby2Shell bug forced the company to update earlier.
+What to Update
+The fixed library version is GPGME 2.3.1, released this week. A version 2.3.0 was never publicly available.
+What to install depends on where the library sits:
+- Shared library or DLL: update to GPGME 2.3.1, available from the project's official downloads and detailed in its security advisory.
+- Windows: Gpg4win 5.1.2 bundles the fixed library. Its release notes call the issue severe and say to update as soon as possible.
+- Older versions that cannot move to 2.3.1: the advisory carries a patch, and the legacy branch has its own fixed release, 1.24.4, whose legacy release notes say the project cannot guarantee that the branch will see every security patch.
+- Bundled and statically linked copies: these are affected too, and updates to the system's shared library do not reach them, so the applications that contain them need their own rebuilt releases.
+- GPGMEPP and GPGMEQT: no update is needed.
+The advisory offers no interim workaround for software that cannot update yet.
+---
+[TITLE] "에지 AI 확산이 메모리 성장 견인"…CXMT, 차세대 저전력 제품 양산
+[LINK] https://zdnet.co.kr/view/?no=20261118203029
+[PUBLISHED] 2026-11-21 07:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 온디바이스 AI용 차세대 메모리 양산
+[FIELD] 신기술
+[BODY]
+에지 인공지능(AI)이 글로벌 메모리 시장 확장을 이끄는 동력으로 부상했다. 데이터센터에 집중됐던 메모리 반도체 수요가 AI 스마트폰과 자동차, 소비자용 기기 전반으로 확산하고 있다. 중국 메모리 반도체 기업 창신메모리테크놀로지(CXMT)는 차세대 저전력 메모리 LPDDR6 양산에 돌입했다.
+21일 중국 펑파이신문에 따르면 차오칸위 CXMT 총재는 최근 3분기 실적발표에서 메모리 반도체 수요 증가세가 데이터센터에서 소비자용 단말기로 옮겨가고 있다고 밝혔다. AI 스마트폰과 AI PC, AI 글래스, 스마트 주행차량 등 신형 단말기 보급으로 기기 자체에서 AI를 구동하는 온디바이스 AI용 메모리 수요가 증가하고 있다.
+차오칸위 총재는 "온디바이스 AI 메모리 수요 증가율이 다른 분야를 웃돈다"며 "글로벌 메모리 시장 확장을 이끄는 핵심동력"이라고 진단했다.
+최근 거시경제 환경 악화와 원가 상승 등으로 전체 소비자용 기기 시장이 위축됐으나, CXMT는 AI 단말기 보급이 창출할 메모리 추가 수요를 긍정 평가했다. 차량용 시장 역시 스마트 주행 기술이 상용화 단계에 접어들면서 메모리 탑재량이 늘고 있다.
+CXMT는 에지 AI 수요 확대에 대응하기 위해 LPDDR6 제품을 출시했다. 신제품은 중국 업체 플래그십 스마트폰에 탑재하기 위해 양산을 시작했다. 최고 전송속도는 1만 2800Mbps(초당 메가비트)다. 이전 세대인 LPDDR5X와 비교해 데이터 전송대역폭은 60% 넓어졌고 전력소모는 20% 줄었다. 데이터 처리속도를 높이면서 전력효율을 개선해 플래그십폰이 요구하는 고성능 연산과 장시간 배터리 구동 조건을 충족했다.
+LPDDR6 활용처는 모바일을 넘어 산업 전반으로 넓어지고 있다. 향후 스마트 주행차량과 에지 컴퓨팅 기기는 물론 높은 전력효율을 요구하는 서버 환경으로도 적용 범위를 확대할 수 있다. 단말기에서 수집한 데이터를 실시간 처리해야 하는 에지 AI 특성상 저전력·고성능 메모리 중요성이 커진 결과다.
+CXMT는 실적발표에서 데이터센터와 기업용 서버 시장을 겨냥한 고성능 제품군도 구체화했다. CXMT는 서버용 메모리 분야에서 DDR5 기반 등록형 듀얼 인라인 메모리 모듈(RDIMM)과 멀티플렉스드 랭크 듀얼 인라인 메모리 모듈(MRDIMM) 등 규격 제품을 선보였다.
+관련기사
+- 'CXMT 기술 유출 혐의' 전직 삼성맨 2심 징역 5년 선고2026.10.22
+- CXMT, 3분기 매출 23조 전망...전년비 600% '껑충'2026.10.17
+- 삼성전자, 차세대 '4F² VCT D램' 개발 재확인…CXMT 메모리 추격 대응2026.10.14
+- 中 CXMT, 차세대 메모리 기술 약진…삼성·SK하이닉스 긴장2026.10.13
+RDIMM은 32기가바이트(GB)부터 128GB까지 주력 용량대를 구성했다. 전송 속도는 5600Mbps에서 8000Mbps를 지원한다. 고성능 연산에 특화한 MRDIMM은 128GB와 192GB 두 가지 용량 규격으로 공개됐다. 최고 전송 속도는 1만 2800Mbps에 이른다.
+CXMT의 3분기 매출은 1187억 위안(약 23조 7000억원)으로 전년 동기 대비 613% 증가했다. 지배주주 귀속 순이익은 지난해 적자에서 올해 544억 위안(약 10조 9000억원)으로 흑자 전환했다.
+---
+[TITLE] Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts
+[TITLE_KO] 리눅스 KVM 결함 CVE-2026-99312, 게스트 VM이 AMD 호스트 메모리에 접근 허용
+[LINK] https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html
+[PUBLISHED] 2026-11-20 21:20 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] AMD 호스트 KVM 운영사 패치 필요
+[FIELD] 보안
+---
+[TITLE] Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude
+[TITLE_KO] 앤트로픽 수학자, 클로드로 밀레니엄 난제를 풀었다고 주장
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem
+[PUBLISHED] 2026-11-21 01:34 KST
+[SOURCE] The Verge
+[TOPIC] 일반
+[SCORE] 7
+[REASON] AI가 리만 가설을 증명했다는 주장
+[FIELD] AI 모델
+---
+[TITLE] VMware vCenter zero-day exploited for months before patch (CVE-2026-123890)
+[TITLE_KO] VMware vCenter 제로데이, 패치 전 수개월간 악용
+[LINK] https://www.helpnetsecurity.com/2026/11/20/vmware-vcenter-zero-day-cve-2026-123890-exploited/
+[PUBLISHED] 2026-11-20 21:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안
+[SCORE] 7
+[REASON] vCenter 사용 조직은 즉시 패치 필요
+[FIELD] 보안
+---
+[TITLE] Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
+[TITLE_KO] 구글, AI 에이전트 보안 위해 에이전트 서브스트레이트와 gVisor를 CNCF에 기증
+[LINK] https://www.infoq.com/news/2026/11/google-substrate-gvisor-cncf/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-20 21:00 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 개발, 규제
+[SCORE] 6
+[REASON] 에이전트 격리 기술 중립 재단 이관
+[FIELD] AI 에이전트
+---
+[TITLE] 메타, AI가 기억하는 방법도 스스로 개선...AI 자기개선 연구 잇따라
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217629
+[PUBLISHED] 2026-11-20 17:15 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] 에이전트 기억 자기개선 연구
+[FIELD] AI 에이전트
+---
+[TITLE] 외력이 없는 Euler와 Navier-Stokes 방정식의 특이점과 일반화 리만 가설
+[LINK] https://news.hada.io/topic?id=37546&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-11-21 06:41 KST
+[SOURCE] GeekNews
+[TOPIC] 일반
+[SCORE] 6
+[REASON] AI 수학 증명 자료 공개
+[FIELD] AI 모델
+---
+[TITLE] European Commission confirms AI-generated cyberattack disrupted its systems
+[TITLE_KO] 유럽집행위, 공개 AI 도구를 악용한 사이버공격으로 서비스 중단 확인
+[LINK] https://www.helpnetsecurity.com/2026/11/20/european-commission-ai-generated-cyberattack-publicly-available-tool/
+[PUBLISHED] 2026-11-20 17:52 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안
+[SCORE] 6
+[REASON] AI 도구 악용 공격 대비 필요
+[FIELD] 보안
+---
+[TITLE] WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams
+[TITLE_KO] 왓츠앱, 사기 문자에 쓰였을 수 있는 안드로이드 버그 등 보안 결함 3건 패치
+[LINK] https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html
+[PUBLISHED] 2026-11-21 02:57 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 왓츠앱 안드로이드 사용자 업데이트 필요
+[FIELD] 보안
+---
+[TITLE] Bell Canada says 'agentic' hacker stole enterprise customer data
+[TITLE_KO] 벨 캐나다, 에이전트형 해커가 기업 고객 데이터 탈취했다고 밝혀
+[LINK] https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/
+[PUBLISHED] 2026-11-21 03:51 KST
+[SOURCE] BleepingComputer
+[TOPIC] 에이전트, 보안
+[SCORE] 6
+[REASON] 에이전트형 공격자에게 고객 데이터 탈취
+[FIELD] 보안
+---
+[TITLE] 칠레 103MW 태양광발전소, 사이버공격 신고 후 80일 넘게 가동 중단
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217563
+[PUBLISHED] 2026-11-21 09:10 KST
+[SOURCE] AI타임스
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 태양광 발전소 사이버공격으로 장기 가동 중단
+[FIELD] 보안
+---
+[TITLE] Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge
+[TITLE_KO] VMware, 시스코, 아파치 치명적 결함 악용, 스파이 공격 부상
+[LINK] https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html
+[PUBLISHED] 2026-11-21 17:49 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] KEV 등재 제품 운영사는 즉시 패치
+[FIELD] 보안
+---
+[TITLE] 로그인 없이 서버 뚫리는 자바 취약점…SK쉴더스, CPU 점검 강조
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679089
+[PUBLISHED] 2026-11-21 13:00 KST
+[SOURCE] 블로터
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 자바 취약점 CPU 조건 점검 필요
+[FIELD] 보안
+---
+[TITLE] Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE
+[TITLE_KO] 루비, RCE로 이어질 수 있는 Ruby2Shell 취약점 패치
+[LINK] https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/
+[PUBLISHED] 2026-11-20 19:34 KST
+[SOURCE] SecurityWeek
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 루비 사용 서버는 패치 필요
+[FIELD] 보안
+---
+[TITLE] Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.
+[TITLE_KO] 연구자가 AI 공급망에 카나리 200만 개를 심자 개인정보 재앙이 드러나
+[LINK] https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+[PUBLISHED] 2026-11-21 05:59 KST
+[SOURCE] Ars Technica
+[TOPIC] 개발, 규제
+[SCORE] 6
+[REASON] AI 공급망 프롬프트 유출 확인
+[FIELD] 보안
+---
+[TITLE] Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities
+[TITLE_KO] 메타 TLX, 고급 하드웨어 기능을 지원하는 네이티브 GPU 컴파일러 확장
+[LINK] https://www.infoq.com/news/2026/11/meta-triton-tlx-gpu-compiler/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-21 03:00 KST
+[SOURCE] InfoQ
+[TOPIC] 개발, 보안, 신기술
+[SCORE] 6
+[REASON] GPU 저수준 제어 컴파일러 확장 공개
+[FIELD] 신기술
+---
+[TITLE] Cut self-hosted LLM cost and latency with the distributed KV caching agent skill
+[TITLE_KO] 분산 KV 캐싱 에이전트 스킬로 셀프호스팅 LLM 비용과 지연 시간 절감
+[LINK] https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/
+[PUBLISHED] 2026-11-21 09:14 KST
+[SOURCE] AWS Machine Learning
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 셀프호스팅 LLM 추론 비용 절감 방법
+[FIELD] AI 에이전트
+---
+[TITLE] 모레, 미국 'SC26'서 AI 추론 효율 개선 기술 발표...처리량 최대 1.66배
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157660
+[PUBLISHED] 2026-11-20 17:17 KST
+[SOURCE] 테크M
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] LLM 추론 처리량 1.66배 향상 기술
+[FIELD] AI 모델
+---
+[TITLE] 오픈AI, 코덱스로 챗GPT 성능 문제 자동 진단·수정안 작성
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217626
+[PUBLISHED] 2026-11-20 16:47 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 코덱스 기반 성능 자동 수정 시스템
+[FIELD] AI 에이전트
+---
+[TITLE] "AI 예측은 물리적 한계를 벗어나지 않는다"…MIT, 혼돈계에서도 안정성 보장하는 머신러닝 기술 오픈소스로
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42835
+[PUBLISHED] 2026-11-21 12:10 KST
+[SOURCE] 인공지능신문
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 물리 한계 지키는 AI 예측 기술 공개
+[FIELD] AI 모델
+---
+[TITLE] Hermes Agent's Collective Wisdom feature turns one employee's AI trick into the whole team's skill
+[TITLE_KO] 헤르메스 에이전트의 집단 지혜 기능, 직원 한 명의 AI 요령을 팀 전체의 역량으로
+[LINK] https://the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill/
+[PUBLISHED] 2026-11-20 18:59 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 팀즈에서 쓰는 오픈소스 에이전트
+[FIELD] AI 에이전트
+---
+[LINK] https://www.theguardian.com/business/2026/nov/21/debt-laden-cloud-computing-company-coreweave-ai-boom
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37575&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/
+[STATUS] SKIP (중복)
+---
+[LINK] https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217650
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37568&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121174004
+[STATUS] SKIP (제외)
+---
+[LINK] https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209648
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261120000265
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37564&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217648
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121155831
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121002210
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679295
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37561&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261121000041
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209647
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42836
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121112741
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121114119
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121121340
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121122920
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121124933
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121130126
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121133800
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261119144615
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121123319
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121121023
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261113000213
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209646
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37558&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217641
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42833
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42832
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217643
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121081600
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42831
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209645
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37556&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37554&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121091049
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37549&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261120000205
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121083956
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261120124333
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679250
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209644
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/
+[STATUS] SKIP (중복)
+---
+[LINK] https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/signal-blocks-screenshots-on-ios-27-and-android-to-stop-ai-agents-from-reading-private-chats/
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/11/20/ai-data-infrastructure-deals-shrink-year-to-30-days-sc26/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theguardian.com/sport/2026/nov/20/cricket-rogue-robots-tech-billionaires-artificial-intelligence
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/googles-gemini-can-now-run-mac-apps-and-finish-desktop-chores-in-the-background-while-you-keep-working/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/11/20/model-plane-shifts-prem-agentic-ai-favors-owning-compute-sc26/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/whatsapp-fixes-flaw-uncovered-while-disrupting-scam-campaign/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121002518
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/apple-joins-the-race-for-ai-agents-that-control-your-device-while-raising-new-barriers-for-competitors/
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/11/20/anthropic-goes-public-but-is-it-too-late-to-save-the-ai-trade/
+[STATUS] SKIP (제외)
+---
+[LINK] https://devblogs.microsoft.com/foundry/managed-compute-ga/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/still-tracking-company-passwords-in-spreadsheets-youre-flying-blind/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/nvidia-bets-at-least-500-million-on-inceptions-diffusion-models-to-strengthen-its-open-source-nemotron-lineup/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157670
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001555
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theguardian.com/commentisfree/2026/nov/20/cyber-attacks-outages-blame-economy
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.computerworld.com/article/4007736/21-ways-gemini-can-genuinely-be-useful-on-android.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.computerworld.com/article/4251496/apple-doesnt-need-the-smartest-ai-agent-it-needs-the-most-trusted-one.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/11/20/transport-for-london-oyster-photocard-data-breach/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001553
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209643
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.theguardian.com/commentisfree/2026/nov/20/ai-internet-outages-apocalypse
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42830
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261120000323
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209642
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209641
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209640
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.infoworld.com/article/4249734/agentic-ai-repeats-same-old-enterprise-adoption-cycle.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217633
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001549
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679281
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/11/19-692/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209639
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217630
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679285
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/11/20-681/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001547
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157661
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001543
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217606
+[STATUS] SKIP (중복)
+---
+[LINK] http://www.newstheai.com/news/articleView.html?idxno=22021
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679283
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001540
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217627
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217602
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217599
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217628
+[STATUS] SKIP (기준 미달)
+---
+[LINK] http://www.newstheai.com/news/articleView.html?idxno=22020
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157649
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157653
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42827
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157652
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261120000264
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261120000262
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001525
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/11/20/security-dashboards-tips-video/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261120000256
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001521
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37571&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121172007
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37563&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/11/20/three-insights-missed-thecubes-coverage-dell-technologies-new-york-symposium-dellnewyorksymposium/
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37547&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theguardian.com/technology/2026/nov/20/ai-low-paid-workers-cognitive-tax
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157659
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217631
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679307
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theguardian.com/commentisfree/2026/nov/21/silicon-valleys-ai-soul-search
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.theguardian.com/film/2026/nov/21/taxi-driver-scriptwriter-paul-schrader-ai-film-making-martin-scorsese
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42837
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/us-technology-stocks-suffer-their-worst-weekly-loss-since-the-pandemic-as-ai-doubts-pile-up/
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37569&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37566&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001557
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theguardian.com/technology/2026/nov/21/robot-hands-future-of-humanity-ai
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37559&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217644
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42834
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217646
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679255
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261121000021
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261120000213
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217636
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679235
+[STATUS] SKIP (제외)
+---
+[LINK] https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001501
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/11/20/anthropic-researcher-claims-to-have-proven-riemann-hypothesis-using-claude/
+[STATUS] SKIP (중복)
+---
+[LINK] https://latent.space/p/formal-verification/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001504
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=37541&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://simonwillison.net/2026/Nov/20/ravi-vakil/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theguardian.com/news/video/2026/nov/20/is-claude-creator-anthropic-really-worth-15-trillion-the-latest
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.theguardian.com/news/audio/2026/nov/20/anthropic-1-trillion-valuation-the-latest
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=37548&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (사전 제외: 인사)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217632
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001538
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://news.hada.io/topic?id=37557&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.etnews.com/20261120000276
+[STATUS] SKIP (사전 제외: 행사)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217639
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://news.hada.io/topic?id=37542&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=157663
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://www.etnews.com/20261120000294
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121163857
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261120190933
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121084337
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121102326
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217642
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261121072639
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217616
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217638
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217605
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://simonwillison.net/2026/Nov/20/levent-alpoge/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://the-decoder.com/bloomberg-analysis-of-10-million-job-postings-shows-ai-exposed-roles-in-china-fell-10-percentage-points-faster-than-others/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://the-decoder.com/googles-latest-homepage-update-pushes-its-search-engine-further-toward-an-ai-answer-engine/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=679240
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001546
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://byline.network/2026/11/1120-8/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217637
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217634
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42828
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.computerworld.com/article/4251449/nadella-heres-why-microsoft-offered-buyouts-to-60000-employees.html
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://byline.network/2026/11/20_21827373/
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://www.computerworld.com/article/4251430/the-ai-boom-is-expected-to-increase-data-center-emissions-by-70-percent-by-2030.html
+[STATUS] SKIP (사전 제외: 후보 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000001522
+[STATUS] SKIP (사전 제외: 후보 상한)
+---

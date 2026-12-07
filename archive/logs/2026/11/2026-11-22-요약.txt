@@ -1,0 +1,216 @@
+[TITLE] Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature
+[LINK] https://www.infoq.com/news/2026/11/claude-code-leaking-secrets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-22 20:00 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 클로드 코드 사용 팀은 저장소 비밀 점검
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Claude Code가 "다시 묻지 않기" 기능으로 비밀 정보를 유출해 왔다
+
+**[영문 3줄 요약 (Original)]**
+- Apiiro found that Claude Code has been exposing secrets in public repositories because it saves approved shell commands as permanent rules in .claude/settings.local.json to implement the "Don't Ask Again" feature.
+- The company identified 1,122 secrets in claude/settings.local.json files and another 1,160 in git history, shared settings.json, and chat transcripts, affecting 63 organizations, and generic scanners such as gitleaks and TruffleHog failed to flag all of them.
+- Apiiro recommends untracking the file with git rm --cached, adding it to .gitignore, rotating every credential it has contained, and referencing secrets through environment variables instead of typing them into commands.
+
+**[국문 3줄 요약 (Translated)]**
+- Apiiro는 Claude Code가 "다시 묻지 않기" 기능을 구현하려고 승인된 셸 명령을 .claude/settings.local.json에 영구 규칙으로 저장하는 탓에 공개 저장소에서 비밀 정보가 노출되고 있음을 확인했다.
+- Apiiro는 claude/settings.local.json 파일에서 1,122개, git 기록과 공유 settings.json, 채팅 기록에서 1,160개의 비밀 정보를 찾았고 63개 조직이 영향을 받았으며, gitleaks와 TruffleHog 같은 일반 비밀 스캐너는 이를 모두 잡아내지 못했다.
+- Apiiro는 git rm --cached로 파일을 추적에서 제외하고 .gitignore에 추가하며 파일에 들어 있던 모든 자격 증명을 교체하고, 비밀 정보를 명령에 직접 입력하지 말고 환경 변수로 참조하라고 권고한다.
+
+#부정
+---
+[TITLE] 싱킹머신즈, 노트북서 구동하는 264억 매개변수 '잉클링 2 미니' 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217656
+[PUBLISHED] 2026-11-22 12:09 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 8
+[REASON] 노트북용 소형 오픈웨이트 모델 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 싱킹머신즈가 노트북에서도 실행할 수 있는 소형 AI 모델 '잉클링 2 미니'를 공개했으며, 전체 매개변수는 264억개이고 모델 메모리 사용량은 약 20GB이다.
+- 24개 계층 가운데 중간 12개 계층을 토큰마다 세 차례 반복 실행하는 루프형 트랜스포머 구조를 적용해, 1000억개 미만 오픈웨이트 모델 가운데 '딥SWE v1.1'에서 48.2%, '발스 인덱스 v2.2'에서 46.5%를 기록했다.
+- 다만 일반적인 지식 검색 능력은 비슷한 크기의 다른 모델과 큰 차이가 없고, 여러 조건이 얽힌 지시 수행과 다중 대화에서는 큐원3.8-27B보다 낮은 성능을 보였다.
+
+#긍정
+---
+[TITLE] 오픈AI, 음성 모델 'GPT-라이브-1.1' 출시…대기 요금 60% 인하
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217655
+[PUBLISHED] 2026-11-22 12:01 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 8
+[REASON] 음성 에이전트 개발사 새 모델 적용
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 오픈AI가 음성 에이전트 개발을 위한 실시간 음성 모델 'GPT-라이브-1.1'을 API로 출시했으며, 다국어 발음과 음성 인식, 지시 수행 능력을 개선했다.
+- 새로 도입한 '스탠바이' 설정은 개발자가 5~60초 사이에서 유휴 시간을 정하면 그 시간 동안 음성이 감지되지 않을 때 모델 추론을 일시 중단한다.
+- 요금은 스탠바이 상태에서 분당 0.02달러로 일반 활성 상태의 분당 0.05달러보다 60% 저렴하며, 백엔드 모델과 도구 사용에 따른 비용은 별도로 부과된다.
+
+#긍정
+---
+[TITLE] Lean and Mathlib community officially confirms Levent Alpöge's proof of the Riemann hypothesis is correct
+[LINK] https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/
+[PUBLISHED] 2026-11-22 20:08 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SCORE] 7
+[REASON] AI 수학 증명 검증 완료 확인
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Lean과 Mathlib 커뮤니티, Levent Alpöge의 리만 가설 증명이 맞다고 공식 확인
+
+**[영문 3줄 요약 (Original)]**
+- The Lean and Mathlib community confirmed that Levent Alpöge's proof of the Riemann hypothesis is correct.
+- Alpöge, a Stanford mathematician, published the proof on Nov. 20, 2026, as 17 million lines of code written in Lean, and dozens of people ran the code independently and got the same result.
+- The solution arrived much earlier than expected, as forecasters on Metaculus had put the expected date at May 2035 and Terence Tao said last month he expected the problem to fall to a combination of humans and AI around 2050 or so.
+
+**[국문 3줄 요약 (Translated)]**
+- Lean과 Mathlib 커뮤니티는 Levent Alpöge의 리만 가설 증명이 맞다고 확인했다.
+- 스탠퍼드 수학자 Alpöge는 2026년 11월 20일에 Lean으로 작성한 1700만 줄의 코드로 증명을 공개했고, 수십 명이 독립적으로 코드를 실행해 같은 결과를 얻었다.
+- 해법은 예상보다 훨씬 일찍 나왔으며, Metaculus 예측자들은 예상 시점을 2035년 5월로 보았고 Terence Tao는 지난달 인간과 AI의 결합으로 2050년쯤 풀릴 것으로 예상했다고 밝혔다.
+
+#긍정
+---
+[TITLE] Google Announces Agent Compute Engine for Secure AI Agent Execution
+[LINK] https://www.infoq.com/news/2026/11/google-agent-compute-engine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-22 15:30 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] 에이전트 격리 실행 서비스 출시
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Google, 안전한 AI 에이전트 실행을 위한 Agent Compute Engine 발표
+
+**[영문 3줄 요약 (Original)]**
+- Google announced Agent Compute Engine, a managed service that runs AI agents in isolated microVMs with checkpointing to suspend and resume execution environments.
+- It keeps credentials, API keys, and OAuth refresh tokens outside the agent sandbox, using an external Agent Gateway to authenticate requests and inject the required secrets.
+- An independent analysis notes that the deep dive gives no boot time, price or density figure for Agent Compute Engine itself, and that the service is targeted for preview in the coming months.
+
+**[국문 3줄 요약 (Translated)]**
+- Google은 격리된 microVM에서 AI 에이전트를 실행하고 체크포인트로 실행 환경을 일시 중단하고 재개할 수 있는 관리형 서비스 Agent Compute Engine을 발표했다.
+- 이 서비스는 자격 증명, API 키, OAuth 리프레시 토큰을 에이전트 샌드박스 밖에 두고, 외부 Agent Gateway가 요청을 인증하며 필요한 비밀 정보를 주입한다.
+- 한 외부 분석은 심층 설명이 Agent Compute Engine 자체의 부팅 시간, 가격, 밀도 수치를 제시하지 않으며 서비스가 앞으로 몇 달 안에 프리뷰를 목표로 한다고 지적한다.
+
+#긍정
+---
+[TITLE] Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps
+[LINK] https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html
+[PUBLISHED] 2026-11-22 14:03 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] ghostscript 쓰는 업로드 서버 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+연구진, 인기 앱의 파일 업로드로 Ghostscript 샌드박스 탈출 RCE 시연
+
+**[영문 3줄 요약 (Original)]**
+- A now-patched flaw in Ghostscript, tracked as CVE-2026-125396, allows a crafted file to escape the program's security sandbox and run commands on the server that processes it.
+- Security firm pwn.ai showed that upload, preview, and print features in about ten common applications could be tricked into feeding Ghostscript such a file, and there have been no reports of the flaw being used in attacks.
+- Artifex fixed the flaw in version 10.08.0, but updating the host operating system does not update a separate copy of Ghostscript bundled inside a container image or application.
+
+**[국문 3줄 요약 (Translated)]**
+- 이미 패치된 Ghostscript의 CVE-2026-125396 결함은 조작된 파일이 프로그램의 보안 샌드박스를 탈출해 이를 처리하는 서버에서 명령을 실행하게 할 수 있다.
+- 보안 업체 pwn.ai는 약 열 개의 일반 애플리케이션에서 업로드, 미리보기, 인쇄 기능이 그런 파일을 Ghostscript에 넘기도록 속일 수 있음을 보였으며, 이 결함이 공격에 쓰였다는 보고는 없다.
+- Artifex는 버전 10.08.0에서 결함을 수정했지만, 호스트 운영체제를 업데이트해도 컨테이너 이미지나 애플리케이션에 번들된 별도의 Ghostscript 사본은 업데이트되지 않는다.
+
+#부정
+---
+[TITLE] Microsoft Entra Connect Health flaw exploited to steal tenant data
+[LINK] https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/
+[PUBLISHED] 2026-11-22 03:01 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 엔트라 이용 조직은 점검 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Microsoft Entra Connect Health 결함이 악용돼 테넌트 데이터 유출
+
+**[영문 3줄 요약 (Original)]**
+- Microsoft warned that attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized read-only access to administrator email addresses and tenant configuration information.
+- The exposed information included tenant IDs, display names, initial domain names, license tiers, directory synchronization status, and an expired certificate, but not user passwords, password hashes, authentication tokens, or Azure subscription information.
+- Microsoft deployed a server-side fix and says no customer remediation is required, but recommends alerting security teams to phishing, using phishing-resistant multifactor authentication, and examining Entra audit and sign-in logs.
+
+**[국문 3줄 요약 (Translated)]**
+- Microsoft는 공격자가 Entra Connect Health 서비스의 취약점을 악용해 관리자 이메일 주소와 테넌트 구성 정보에 무단으로 읽기 전용 접근을 했다고 경고했다.
+- 노출된 정보에는 테넌트 ID, 표시 이름, 초기 도메인 이름, 라이선스 등급, 디렉터리 동기화 상태, 만료된 인증서가 포함됐지만 사용자 비밀번호, 비밀번호 해시, 인증 토큰, Azure 구독 정보는 노출되지 않았다.
+- Microsoft는 서버 측 수정을 배포했고 고객 조치는 필요 없다고 밝혔지만, 보안 팀에 피싱 가능성을 알리고 피싱 방지 다단계 인증을 쓰며 Entra 감사 및 로그인 로그를 점검하라고 권고한다.
+
+#부정
+---
+[TITLE] AWS Lambda Now Runs GPU Inference with 48 Concurrent Invocations Sharing One Model per GPU
+[LINK] https://www.infoq.com/news/2026/11/aws-lambda-gpu-managed-instances/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-11-22 15:27 KST
+[SOURCE] InfoQ
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 서버리스 GPU 추론 지원
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+AWS Lambda, GPU당 모델 하나를 공유하는 동시 호출 48개로 GPU 추론 지원
+
+**[영문 3줄 요약 (Original)]**
+- AWS added GPU support to AWS Lambda, letting Event Functions on Lambda Managed Instances run on EC2 G-series instances deployed as container images.
+- Concurrent invocations in one environment share a single copy of the model in GPU memory, up to 48 per environment, and the feature is priced at the EC2 On-Demand rate plus a 9.75 percent management fee and the standard $0.20 per million requests.
+- Limits include container images up to 32 GB, 2 to 32 GB of memory, 3 to 48 GB of accelerator memory, and a timeout of up to 90 minutes for asynchronous and event source mapping invocations.
+
+**[국문 3줄 요약 (Translated)]**
+- AWS는 AWS Lambda에 GPU 지원을 추가해 Lambda Managed Instances의 Event Functions를 컨테이너 이미지로 배포해 EC2 G 시리즈 인스턴스에서 실행할 수 있게 했다.
+- 한 환경 안의 동시 호출은 GPU 메모리의 모델 사본 하나를 환경당 최대 48개까지 공유하며, 요금은 EC2 온디맨드 요금에 9.75퍼센트 관리 수수료와 백만 건당 0.20달러의 표준 요청 요금을 더한 것이다.
+- 제한은 컨테이너 이미지 최대 32 GB, 메모리 2에서 32 GB, 가속기 메모리 3에서 48 GB이며, 비동기 및 이벤트 소스 매핑 호출의 타임아웃은 최대 90분이다.
+
+#긍정
+---
+[TITLE] ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs
+[LINK] https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html
+[PUBLISHED] 2026-11-20 16:11 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 클릭픽스 통한 신규 원격 제어 악성코드
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+ROMULUS ClickFix 공격, 사용자를 감시하고 PC를 제어하는 RAT 전달
+
+**[영문 3줄 요약 (Original)]**
+- Threat actors have been observed using the ROMULUS ClickFix malware delivery platform to deliver a previously undocumented remote access trojan (RAT) that shares similarities with CNCMachineRMS.
+- Blackpoint Cyber says ROMULUS distributes CNCMachineRMS alongside LegionLoader through separate infection chains, using a malicious MSI installer that masquerades as Stardock Smart DeElevation Tool and starts a DLL sideloading chain.
+- The trojan enables remote desktop control, screen streaming, microphone and camera capture, file management, and system reconnaissance, and communicates with attacker-controlled infrastructure through DNS over HTTPS (DoH).
+
+**[국문 3줄 요약 (Translated)]**
+- 위협 행위자들이 ROMULUS ClickFix 악성코드 전달 플랫폼을 사용해, CNCMachineRMS와 유사점을 가진 이전에 문서화되지 않은 원격 접근 트로이 목마(RAT)를 전달하는 것이 관찰됐다.
+- Blackpoint Cyber에 따르면 ROMULUS는 CNCMachineRMS를 LegionLoader와 함께 별도의 감염 체인으로 배포하며, Stardock Smart DeElevation Tool로 위장해 DLL 사이드로딩 체인을 시작하는 악성 MSI 설치 파일을 사용한다.
+- 이 트로이 목마는 원격 데스크톱 제어, 화면 스트리밍, 마이크와 카메라 캡처, 파일 관리, 시스템 정찰을 가능하게 하며 DNS over HTTPS(DoH)를 통해 공격자 인프라와 통신한다.
+
+#부정
+---
+[TITLE] 제미나이, 산불 무전 30초 이내 감지…음성 인식 오류율 38%에서 22.34%로 낮춰
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42839
+[PUBLISHED] 2026-11-22 13:53 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 소방 무전 인식 오류율 개선 사례
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 구글이 비영리 산불 경보 서비스 워치 듀티와 협력해 제미나이로 잡음이 심한 소방 무전에서 산불 발생 정보를 30초 이내에 탐지하는 기술을 개발했다.
+- 잡음으로 품질이 저하된 VHF 무전 음성의 단어 오류율은 기존 38%에서 22.34%로 감소했고, 현재 약 400개 활성 무전 채널에서 하루 200시간 이상의 음성을 텍스트로 변환하고 있다.
+- AI는 초기 정보를 전달할 뿐이고, 화재 여부의 최종 확인과 경보 발령은 워치 듀티 담당자들이 수행했다.
+
+#긍정
+---

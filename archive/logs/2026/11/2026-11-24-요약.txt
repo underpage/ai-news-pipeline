@@ -38,3 +38,219 @@
 ---
 [요약 오류] https://www.aitimes.kr/news/articleView.html?idxno=42859 - 요약 실패: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
 ---
+[TITLE] 오픈AI·시스코, 오픈소스 보안 런타임 시루도 공개...시스템 재시작 없이 리눅스 보호한다
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42867
+[PUBLISHED] 2026-11-24 11:07 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 재시작 없이 취약점 공격 차단하는 오픈소스 런타임 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 오픈AI와 시스코는 23일(현지시간) 보안 패치가 배포되거나 시스템이 재시작될 때까지 기다리지 않고 가동 중인 리눅스 시스템을 보호할 수 있는 오픈소스 보안 런타임 시루도(Shirudo)를 공개했다.
+- 통제된 실험 환경에서 코덱스가 생성한 임시 방어 코드를 적용해 엘라스틱서치를 재시작하지 않고 자바포셸(Java4Shell) 취약점을 악용한 공격 시도를 차단했으며, eBPF 기술과 암호학적 서명, TPM 기반 하드웨어 검증이 적용됐다.
+- 시루도는 현재 정식 출시 이전의 개발 단계이고 도입하려면 시루도 전용 패치가 적용된 리눅스 커널과 TPM 2.0 등이 필요하며, 임시 방어 코드가 영구적인 보안 패치를 대체하지는 않는다.
+
+#긍정
+---
+[TITLE] Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes
+[LINK] https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/
+[PUBLISHED] 2026-11-24 07:05 KST
+[SOURCE] TechCrunch
+[TOPIC] 에이전트, 개발
+[SCORE] 8
+[REASON] 코드 검토와 수정 및 승인 자동화 에이전트 출시
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+앤트로픽, AI 에이전트가 코드 변경을 검토하고 수정하고 승인하는 Claude Ship 출시
+
+**[영문 3줄 요약 (Original)]**
+- Anthropic announced Claude Ship on Monday, a suite of AI agents that automate code reviews, fixes, and approvals of routine code changes.
+- It consists of Code Review, which is already generally available, and two beta agents: PR Steward, which handles failing CI checks, merge conflicts, and Code Review feedback, and Claude Approvals, which applies an approval policy the team writes as a file in the repository.
+- Claude Ship is rolling out to Claude Team and Enterprise plans for repositories on GitHub, and Anthropic suggests running the approval functionality in observe-only mode first.
+
+**[국문 3줄 요약 (Translated)]**
+- 앤트로픽은 월요일 일상적인 코드 변경의 검토, 수정, 승인을 자동화하는 AI 에이전트 모음인 Claude Ship을 공개했다.
+- 이 제품은 이미 정식 제공 중인 Code Review와 베타 단계의 두 에이전트로 구성되며, PR Steward는 실패한 CI 검사와 병합 충돌, Code Review 피드백을 처리하고 Claude Approvals는 팀이 저장소에 파일로 작성한 승인 정책을 적용한다.
+- Claude Ship은 GitHub 저장소를 쓰는 Claude Team과 Enterprise 요금제에 제공되며, 앤트로픽은 승인 기능을 먼저 관찰 전용 모드로 실행해 볼 것을 권한다.
+
+#긍정
+---
+[TITLE] OpenAI updates ChatGPT to handle complex everyday questions, web searches, and images more reliably
+[LINK] https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/
+[PUBLISHED] 2026-11-24 05:39 KST
+[SOURCE] The Decoder
+[TOPIC] 모델, 규제
+[SCORE] 8
+[REASON] 챗GPT 기본 모델 변경 및 복합 지시·이미지 이해 성능 개선
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+오픈AI, 챗GPT를 업데이트해 복잡한 일상 질문과 웹 검색, 이미지를 더 안정적으로 처리
+
+**[영문 3줄 요약 (Original)]**
+- OpenAI is rolling out a chat-tuned version of GPT-6.2 Sol worldwide to Plus, Pro, Business, and Enterprise users, saying it handles complex requests and web searches better than GPT-6.
+- In internal tests, GPT-6.2 understands images better (71.7 vs. 47.4 percent) and follows difficult instructions more often (78.1 vs. 62.5 percent).
+- According to the system card, GPT-6.2 follows safety policies in 91 to 94 percent of difficult conversations, up from 77 to 80 percent for GPT-6, and these numbers apply only to ChatGPT's chat mode.
+
+**[국문 3줄 요약 (Translated)]**
+- 오픈AI는 채팅에 맞춰 조정한 GPT-6.2 Sol을 Plus, Pro, Business, Enterprise 사용자에게 전 세계에 배포하고 있으며, GPT-6보다 복잡한 요청과 웹 검색을 더 잘 처리한다고 밝혔다.
+- 내부 테스트에서 GPT-6.2는 이미지 이해(71.7 대 47.4퍼센트)와 어려운 지시 수행(78.1 대 62.5퍼센트)에서 더 나은 결과를 보였다.
+- 시스템 카드에 따르면 GPT-6.2는 어려운 대화의 91~94퍼센트에서 안전 정책을 따라 GPT-6의 77~80퍼센트보다 높아졌으며, 이 수치는 챗GPT의 채팅 모드에만 적용된다.
+
+#긍정
+---
+[TITLE] Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day
+[LINK] https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html
+[PUBLISHED] 2026-11-24 15:02 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 보안
+[SCORE] 8
+[REASON] CISA의 활성 악용 취약점 등록 및 에이전트 공격 사례 확인
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+해커, N-able MailAssure 결함 악용하고 AI 에이전트는 MONAI Label 제로데이 악용
+
+**[영문 3줄 요약 (Original)]**
+- CISA added two flaws affecting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog on Monday, citing evidence of active exploitation.
+- CVE-2026-134624 (CVSS score: 9.3) is an SSRF flaw in N-able MailAssure, while CVE-2026-133968 (CVSS score: 9.8) is a path traversal flaw in MONAI Label that could allow an unauthenticated remote attacker to write arbitrary files and potentially achieve remote code execution.
+- The MONAI Label flaw was linked to an agentic attack in which a suspected China-nexus actor used the AI-powered engine CAIRN, and the agents exploited the zero-day in about 11 minutes to write arbitrary files to the server.
+
+**[국문 3줄 요약 (Translated)]**
+- CISA는 월요일 N-able MailAssure와 MONAI Label에 영향을 주는 취약점 두 건을 실제 악용 증거를 근거로 알려진 악용 취약점(KEV) 목록에 추가했다.
+- CVE-2026-134624(CVSS 점수 9.3)는 N-able MailAssure의 SSRF 취약점이고 CVE-2026-133968(CVSS 점수 9.8)은 MONAI Label의 경로 탐색 취약점으로, 인증 없는 원격 공격자가 임의 파일을 쓰고 원격 코드 실행까지 일으킬 수 있다.
+- MONAI Label 취약점은 중국 연계로 의심되는 공격자가 AI 기반 엔진 CAIRN을 활용한 에이전트형 공격과 연결됐으며, 에이전트는 이 제로데이를 약 11분 만에 악용해 서버에 임의 파일을 썼다.
+
+#부정
+---
+[TITLE] AI 에이전트가 양자 알고리즘 최적화한다…구글 딥마인드, 핵융합 연산 비용 11.8분의 1로 줄여
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42868
+[PUBLISHED] 2026-11-24 14:07 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 신기술
+[SCORE] 8
+[REASON] AI 에이전트 협업으로 양자 알고리즘 연산 비용 대폭 절감
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 구글 딥마인드와 구글 퀀텀 AI 공동 연구진은 다수의 AI 에이전트가 독립적으로 연구하고 협업과 수학적 형식 검증으로 양자 알고리즘의 효율을 크게 개선한 성과를 23일(현지시간) 공개했다.
+- 제미나이 4 기반 에이전트들이 관성밀폐 핵융합 연구용 양자회로의 컴퓨팅 비용을 약 11.8분의 1로 줄이고 오류 정정된 큐비트 요구량을 5650개에서 4338개로 낮췄으며, 광화학 시뮬레이션 비용은 8분의 1로 줄이고 아크사인 연산은 290배 개선했다.
+- 다만 개선 수치는 실제 대규모 양자컴퓨터에서 측정한 실행 속도가 아니라 수학적 검증과 자원 비용 평가에 기반한 결과이며, 연구진은 린 기반 양자 알고리즘 라이브러리와 검증된 해법을 깃허브에 오픈소스로 공개했다.
+
+#긍정
+---
+[TITLE] Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model
+[LINK] https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/
+[PUBLISHED] 2026-11-24 00:13 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델
+[SCORE] 8
+[REASON] 가중치 공유 루프 구조 적용한 대형 코딩 특화 모델 출시
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+Z.ai, 오픈AI에 이어 루프 트랜스포머 영역에 진출하며 750B 플래그십 모델 공개
+
+**[영문 3줄 요약 (Original)]**
+- Z.ai introduced GLM-5.4, a 750B-parameter flagship and its first large model built on a loop transformer that runs 28 layers twice to increase depth without adding parameters.
+- Dedicated gates control how much new output flows back into the data stream, both passes share the KV cache, and the second pass reuses the sparse attention selection from the first to keep memory and compute costs manageable.
+- According to Z.ai, the model reaches performance comparable to models with 2 to 3 trillion parameters, and in a 30B test the loop version raised AIME25 scores from 19.2 to 30.4 points.
+
+**[국문 3줄 요약 (Translated)]**
+- Z.ai는 28개 레이어를 두 번 실행해 파라미터를 늘리지 않고 깊이를 높이는 루프 트랜스포머 기반의 첫 대형 모델인 750B 파라미터 플래그십 GLM-5.4를 공개했다.
+- 전용 게이트가 새 출력이 데이터 흐름으로 되돌아가는 정도를 조절하고, 두 패스가 KV 캐시를 공유하며 두 번째 패스가 첫 패스의 희소 어텐션 선택을 재사용해 메모리와 연산 비용을 관리 가능한 수준으로 유지한다.
+- Z.ai에 따르면 이 모델은 2조에서 3조 파라미터 모델에 견줄 성능을 내며, 30B 테스트에서는 루프 버전이 AIME25 점수를 19.2에서 30.4점으로 끌어올렸다.
+
+#긍정
+---
+[TITLE] AWS launches 5 new open decision models for AI agents
+[LINK] https://thenewstack.io/aws-strands-decider-v2/
+[PUBLISHED] 2026-11-24 03:00 KST
+[SOURCE] The New Stack
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 에이전트 판단 작업에 특화된 오픈 의사결정 모델 제품군 공개
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+AWS, AI 에이전트용 오픈 의사결정 모델 5종 공개
+
+**[영문 3줄 요약 (Original)]**
+- AWS on Monday launched Strands Decider v2, a family of five open decision models based on Google's Gemma 4 and ranging from 2B to 31B parameters, all under the Apache 2.0 license.
+- A decision model does not generate text but takes a state and a fixed set of possible answers and returns a probability for each, and Strands Decider 2 lets every token attend to the whole state in both directions.
+- AWS says the 31B model averages 82.1 across six public text benchmarks, ahead of Google's Gemini Decision 1 at 79.4, although it trails some competitors on three of the six benchmarks.
+
+**[국문 3줄 요약 (Translated)]**
+- AWS는 월요일 Google의 Gemma 4를 기반으로 2B에서 31B 파라미터까지 이르는 오픈 의사결정 모델 다섯 개 제품군 Strands Decider v2를 Apache 2.0 라이선스로 공개했다.
+- 의사결정 모델은 텍스트를 생성하지 않고 상태와 고정된 가능한 답변 집합을 받아 각 답변의 확률을 반환하며, Strands Decider 2는 상태의 모든 토큰이 전체 상태를 양방향으로 참조하도록 했다.
+- AWS에 따르면 31B 모델은 공개 텍스트 벤치마크 여섯 개에서 평균 82.1을 기록해 Google의 Gemini Decision 1의 79.4를 앞섰지만, 여섯 개 중 세 개 벤치마크에서는 일부 경쟁 모델에 뒤진다.
+
+#긍정
+---
+[TITLE] OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits
+[LINK] https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/
+[PUBLISHED] 2026-11-24 03:42 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 차세대 모델 성능 급변 지점 공개 및 안전 상한선 합의 촉구
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+오픈AI, 다음 AI 시스템이 안전 점검을 앞지를 수 있다고 경고하고 경쟁사에 공동 한도 합의 촉구
+
+**[영문 3줄 요약 (Original)]**
+- OpenAI chief scientist Jakub Pachocki proposes making perplexity an industry standard for measuring AI progress and published internal perplexity scores for the GPT series, up to an unreleased model beyond GPT-6.
+- He says capabilities emerge at specific thresholds, with fluent conversation in GPT-3.5 at around 0.99, chain-of-thought reasoning in GPT-4 at about 0.91, and transformative capabilities in cybersecurity and math below 0.8.
+- Pachocki calls for leading labs to agree on shared limits until better oversight methods exist, because newer models could bypass existing safety checks.
+
+**[국문 3줄 요약 (Translated)]**
+- 오픈AI 수석 과학자 Jakub Pachocki는 퍼플렉시티를 AI 진전의 업계 표준 척도로 삼자고 제안하며 GPT-6 이후의 미공개 모델까지 포함한 GPT 시리즈의 내부 퍼플렉시티 점수를 공개했다.
+- 그는 능력이 특정 임계값에서 나타난다며, GPT-3.5는 약 0.99에서 유창한 대화를, GPT-4는 약 0.91에서 사고 사슬 추론을 가능하게 했고 0.8 아래에서 사이버보안과 수학의 혁신적 능력이 나타났다고 설명했다.
+- Pachocki는 더 나은 감독 방법이 나오기 전까지 주요 연구소들이 공동 한도에 합의해야 한다고 촉구했으며, 이는 더 새로운 모델이 기존 안전 점검을 우회할 수 있기 때문이다.
+
+#중립
+---
+[TITLE] AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms
+[LINK] https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html
+[PUBLISHED] 2026-11-23 17:24 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 8
+[REASON] AI 지원 사이버 공격으로 다수 은행서 무단 금융 거래 발생
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+AI 지원 사이버 공격, 인도 은행과 핀테크 기업에서 무단 결제 유발
+
+**[영문 3줄 요약 (Original)]**
+- The Indian Computer Emergency Response Team (CERT-In) warned that threat actors are carrying out AI-assisted cyber attacks that have resulted in unauthorized financial transactions at banking and financial services entities and technology service providers.
+- In the observed incidents, attackers abused business applications and service provider workflows and modified business records or approval relationships, then used legitimate payment processes to process unauthorized transactions without raising any alert.
+- CERT-In also found AI-driven agentic offensive frameworks being used for automated reconnaissance, rapid exploit generation and parallel intrusion tasks, with agentic tooling compressing the time between initial access and final impact from days to a few hours.
+
+**[국문 3줄 요약 (Translated)]**
+- 인도 컴퓨터긴급대응팀(CERT-In)은 위협 행위자들이 AI를 활용한 사이버 공격을 벌이고 있으며 그 결과 은행과 금융 서비스 기관, 기술 서비스 제공업체에서 무단 금융 거래가 발생했다고 경고했다.
+- 관찰된 사건에서 공격자들은 비즈니스 애플리케이션과 서비스 제공업체 워크플로우를 악용하고 업무 기록이나 승인 관계를 수정한 뒤 정상적인 결제 절차를 이용해 어떤 경보도 울리지 않고 무단 거래를 처리했다.
+- CERT-In은 또한 AI 기반 에이전트형 공격 프레임워크가 자동 정찰, 빠른 익스플로잇 생성, 병렬 침투 작업에 쓰이고 있음을 확인했으며, 에이전트형 도구가 최초 접근에서 최종 피해까지의 시간을 며칠에서 몇 시간으로 줄였다고 밝혔다.
+
+#부정
+---
+[TITLE] MIT, 노트북에서 구동하는 소형 AI로 아날로그 반도체 설계 자동화…최첨단 대형 AI에 근접한 성능 구현
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42859
+[PUBLISHED] 2026-11-23 19:03 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SCORE] 7
+[REASON] 노트북 구동 소형 AI로 아날로그 반도체 설계 자동화
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- MIT 연구진은 노트북에서 실행할 수 있는 소형 언어모델로 복잡한 아날로그 반도체 회로 설계를 자동화하는 AI 학습 기술 슬릭(SLIC, Small LM Iterating on Circuits)을 개발했다고 23일(현지시간) 밝혔다.
+- 슬릭은 검증 가능한 보상을 활용한 다단계 강화학습으로 소형 모델이 설계안을 수정하고 시뮬레이션 결과를 학습에 반영하게 하며, 목표 성능 회로 설계 과제에서 최신 GPT 모델인 GPT-6 아스트라에 근접한 성능을 보이면서 컴퓨팅 자원은 훨씬 적게 썼다.
+- 다만 MIT는 공식 발표에서 구체적인 설계 시간 단축률이나 비용 절감률을 공개하지 않았으며, 연구 결과는 12월 6일부터 12일까지 호주 시드니에서 열리는 NeurIPS 2026에서 발표될 예정이다.
+
+#긍정
+---

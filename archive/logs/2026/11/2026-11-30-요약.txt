@@ -1,0 +1,192 @@
+[TITLE] ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks
+[LINK] https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
+[PUBLISHED] 2026-11-30 21:04 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] AI 침투 테스트 도구가 악용돼 오픈소스판 폐기
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+ThreatBook, 해커들이 공격 자동화에 악용한 CyberStrikeAI 오픈소스판 폐기
+
+**[영문 3줄 요약 (Original)]**
+- ThreatBook, which acquired the open-source AI penetration testing platform CyberStrikeAI, said it is immediately discontinuing the tool following its abuse by threat actors.
+- Before its removal the project had over 1,300 forks and 7,400 stars on GitHub, and CyberStrikeAI was used in a campaign targeting the education sector and in a cloud intrusion that affected two AWS accounts and seven Amazon EKS clusters.
+- Cybersecurity agencies from Italy and Switzerland warned about automated attacks using agentic tools like ARTEX, CyberStrikeAI, CAIRN, PentAGI, and DeepSeek Harness.
+
+**[국문 3줄 요약 (Translated)]**
+- 오픈소스 AI 침투 테스트 플랫폼 CyberStrikeAI를 인수한 ThreatBook이 위협 행위자들의 악용을 이유로 이 도구를 즉시 중단한다고 밝혔다.
+- 삭제 전 이 프로젝트는 GitHub에서 1,300개가 넘는 포크와 7,400개의 스타를 받았으며, CyberStrikeAI는 교육 분야 대상 공격 캠페인과 두 개의 AWS 계정과 일곱 개의 Amazon EKS 클러스터에 영향을 준 클라우드 침입에 쓰였다.
+- 이탈리아와 스위스의 사이버보안 기관은 ARTEX, CyberStrikeAI, CAIRN, PentAGI, DeepSeek Harness 같은 에이전트형 도구를 이용한 자동화된 공격을 경고했다.
+
+#부정
+---
+[TITLE] Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
+[LINK] https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+[PUBLISHED] 2026-11-30 14:46 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 얼랭 OTP 사용 서비스는 TLS 인증 우회 결함 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+치명적인 Erlang/OTP TLS 결함, 공격자가 서버를 사칭하고 암호화 트래픽을 가로챌 수 있어
+
+**[영문 3줄 요약 (Original)]**
+- A critical flaw tracked as CVE-2026-124286, with a CVSS score of 9.1 out of 10.0, was disclosed in the Erlang/OTP TLS client implementation, letting an attacker impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
+- A malicious server can complete a TLS 1.2 handshake without sending a Certificate message, so an attacker in an adversary-in-the-middle position can read and modify all traffic even when the client is configured for full server authentication.
+- It affects OTP = 17.0 and is fixed in 29.0.3, 28.5.0.9, and 27.3.4.14, while TLS 1.3 connections are not affected, so users should move to a patched release or restrict the client to TLS 1.3.
+
+**[국문 3줄 요약 (Translated)]**
+- Erlang/OTP TLS 클라이언트 구현에서 CVE-2026-124286으로 추적되는 치명적 결함이 공개됐으며, CVSS 점수는 10.0점 만점에 9.1점으로 공격자가 정상 HTTPS/TLS 서버를 사칭하고 암호화된 통신을 가로챌 수 있다.
+- 악성 서버가 Certificate 메시지를 보내지 않고도 TLS 1.2 핸드셰이크를 완료할 수 있어, 중간자 위치의 공격자는 클라이언트가 전체 서버 인증으로 설정돼 있어도 모든 트래픽을 읽고 수정할 수 있다.
+- OTP = 17.0이 영향을 받으며 29.0.3, 28.5.0.9, 27.3.4.14에서 수정됐고 TLS 1.3 연결은 영향을 받지 않으므로, 사용자는 패치된 릴리스로 옮기거나 클라이언트를 TLS 1.3으로 제한해야 한다.
+
+#부정
+---
+[TITLE] KT, 기업용 AI '믿음 K3.0 프로' 공개...추론·코딩 역량 강화
+[LINK] https://zdnet.co.kr/view/?no=20261130143831
+[PUBLISHED] 2026-11-30 14:55 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 추론과 코딩을 강화한 기업용 모델 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- KT가 30일 고난도 추론과 코딩, 업무 자동화 성능을 강화한 기업용 AI 모델 믿음 K3.0 프로를 공개했다.
+- 전체 1200억개 매개변수 가운데 120억개만 추론 과정에서 활성화하는 구조로 B200 GPU 한 장에서도 구동할 수 있으며, 종합지수(AAII v5)에서 엔비디아 동급 모델을 앞섰다고 KT는 설명했다.
+- 현재 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용됐으며, KT는 연내 기술 보고서를 공개하고 정식 버전을 출시할 예정이다.
+
+#긍정
+---
+[TITLE] 현대차·기아 로봇 플랫폼 '모베드' 양산 1호 첫 인도...방사성폐기물 관리에 투입
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217952
+[PUBLISHED] 2026-11-30 16:25 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 모바일 로봇 플랫폼 양산 1호 인도
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 현대차·기아가 30일 경북 경주 한국원자력환경공단에서 모바일 로봇 플랫폼 모베드(MobED) 양산 1호 제품을 인도했으며, 방사성폐기물 관리 시설에 투입된다.
+- 모베드는 자율주행으로 지상 지원시설 외곽의 벽면 균열과 유해가스 농도를 점검하고 내부에서는 화재, 대기오염, 인적 사고 등 위험 요소를 감시하며, 수집된 데이터는 실시간 통합 관제 시스템과 연동된다.
+- 현대차·기아는 양산 1호기 인도를 계기로 산업현장 적용을 가속화하고, 모베드 얼라이언스를 통해 고객 맞춤형 톱모듈과 산업별 특화 솔루션을 개발할 방침이다.
+
+#긍정
+---
+[TITLE] 구글 딥마인드 수장 “제미나이4 개발에 AI 참여”…재귀적 자기개선 확인
+[LINK] https://www.etnews.com/20261130000308
+[PUBLISHED] 2026-11-30 13:40 KST
+[SOURCE] 전자신문
+[TOPIC] 모델
+[SCORE] 6
+[REASON] AI가 모델 개발에 참여하는 재귀적 자기개선 언급
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 코레이 카바쿨루 구글 딥마인드 수석부사장이 29일 영국 파이낸셜타임스와의 인터뷰에서 제미나이4 등 최근 AI 모델 역량 도약과 출시 주기 단축에 재귀적 자기개선 기술이 기여했다고 밝혔다.
+- 19일 팟캐스트에서 그는 차세대 제미나이 개발에 투입되는 컴퓨팅 자원 일부를 AI 에이전트가 제어하며 실험을 수행하고 있다고 설명했으나, 인간 개입 없이 AI가 스스로 성능을 개선하는 완전한 재귀적 자기개선 단계에는 이르지 못했다고 덧붙였다.
+- AI가 스스로 성능을 개선하는 과정에서 인간이 AI의 역량과 행동을 예측하거나 통제하기 어려워질 가능성이 있으나, 카바쿨루 SVP는 인간의 감독을 결코 포기하지 않겠다고 강조했다.
+
+#중립
+---
+[TITLE] MadApe phishing kit steals Microsoft 365 access without ever asking for a password
+[LINK] https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/
+[PUBLISHED] 2026-11-30 18:52 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 비밀번호 없이 MS365 접근권을 가로채는 피싱 키트
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+MadApe 피싱 키트, 비밀번호를 요구하지 않고 Microsoft 365 접근 권한을 탈취
+
+**[영문 3줄 요약 (Original)]**
+- Group-IB revealed a previously undocumented phishing kit called MadApe that gives its operators access to Microsoft 365 accounts without collecting a password on any of its phishing pages.
+- The kit abuses Microsoft's Device Code authentication by showing the victim a device code to paste at microsoft.com/devicelogin, so authentication takes place on a legitimate Microsoft domain and operators can receive an access token and, where supported, a refresh token.
+- Group-IB mapped 155 root domains and found the kit deployed on subdomains or URL paths tied to 97 of them, with domain registrar Dynadot handling 86.4% of the registrations analyzed.
+
+**[국문 3줄 요약 (Translated)]**
+- Group-IB가 이전에 문서화되지 않은 피싱 키트 MadApe를 공개했으며, 이 키트는 피싱 페이지 어디에서도 비밀번호를 수집하지 않고 운영자에게 Microsoft 365 계정 접근 권한을 준다.
+- 이 키트는 피해자에게 microsoft.com/devicelogin에 붙여 넣을 디바이스 코드를 보여 주는 방식으로 Microsoft의 Device Code 인증을 악용해, 인증이 정상 Microsoft 도메인에서 이뤄지며 운영자는 액세스 토큰과 지원되는 경우 리프레시 토큰을 받을 수 있다.
+- Group-IB는 155개의 루트 도메인을 파악해 그중 97개와 연결된 서브도메인이나 URL 경로에 키트가 배포된 것을 확인했으며, 분석한 등록 건의 86.4%는 도메인 등록기관 Dynadot가 처리했다.
+
+#부정
+---
+[TITLE] 텐센트, 전문가용 3D 생성 AI ‘하이3D 3.6’ 공개…게임·영화·3D 프린팅 제작 혁신
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=42957
+[PUBLISHED] 2026-11-30 18:27 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 전문 제작용 3D 생성 모델 새 버전 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 텐센트가 전문 3D 콘텐츠 제작 워크플로에 최적화된 차세대 3D 생성 AI 모델 하이3D 3.6(Hy3D 3.6)을 30일 공개했다.
+- 고밀도 폴리곤 기반 3D 모델과 PBR 텍스처 생성 성능을 강화한 네이티브 3D 생성 모델로, 텐센트는 수백 명의 전문 3D 아티스트와 모델러를 대상으로 한 블라인드 평가에서 비교 대상 모델보다 형상 품질, 텍스처 품질, 사용성 등에서 우수했다고 밝혔다.
+- 하이3D 3.6은 텐센트 클라우드의 토큰허브를 통해 API로 제공되고 텐센트 디자인 미오라, LAP, 워크랠리에도 통합됐으며, 혼위안 3D 생성 엔진에서는 하루 5회 무료로 이용할 수 있다.
+
+#긍정
+---
+[TITLE] Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
+[LINK] https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html
+[PUBLISHED] 2026-11-30 17:51 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] AI로 고액 피해자를 고르는 안드로이드 악성코드
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+안드로이드 악성코드, 은행 182곳을 노리고 AI로 돈 많은 피해자를 찾아낸다
+
+**[영문 3줄 요약 (Original)]**
+- CloudSEK disclosed an Android banking and cryptocurrency malware called Godfather Tech that is designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
+- The commercial toolkit supports remote device takeover, fake overlays to collect credentials and two-factor authentication (2FA) codes, and sending the victim's SMS messages to a large language model (LLM) to estimate their financial position and prioritize wealthy targets.
+- The malware is assessed to be built on Flying Eagle, an Android application builder and device control framework, and it is distinct from the GodFather banking trojan that has been active in the wild since late 2022.
+
+**[국문 3줄 요약 (Translated)]**
+- CloudSEK가 56개 국가와 지역의 은행 182곳과 38개 암호화폐 및 결제 플랫폼을 사칭하도록 설계된 안드로이드 뱅킹 및 암호화폐 악성코드 Godfather Tech의 세부 내용을 공개했다.
+- 이 상용 툴킷은 원격 기기 장악, 자격 증명과 이중 인증(2FA) 코드를 수집하는 가짜 오버레이, 피해자의 SMS 메시지를 대규모 언어 모델(LLM)에 보내 재정 상태를 추정하고 부유한 대상을 우선하는 기능을 지원한다.
+- 이 악성코드는 안드로이드 애플리케이션 빌더 및 기기 제어 프레임워크인 Flying Eagle을 기반으로 만들어진 것으로 평가되며, 2022년 말부터 활동해 온 뱅킹 트로이목마 GodFather와는 별개이다.
+
+#부정
+---
+[TITLE] 알리바바, 사진 한 장으로 탐험하는 월드 모델 ‘A봇-월드’ 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=217950
+[PUBLISHED] 2026-11-30 17:10 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 6
+[REASON] 사진 한 장으로 탐험하는 월드 모델 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 알리바바 산하 아맵이 사진 한 장을 바탕으로 캐릭터를 움직이며 탐험할 수 있는 영상을 실시간 생성하는 월드 모델 A봇-월드 0.5(ABot-World 0.5)의 경량 모델 아이리스 가중치를 24일 공개하고 25일 대형 모델 헤일로를 소개했다.
+- 아이리스는 엔비디아 RTX 5090 한 대에서 초당 21프레임으로 실시간 생성하며, 헤일로는 B200 한 대에서 480p, 네 대에서 720p 영상과 동기화된 오디오를 초당 24프레임으로 생성한다.
+- 아이리스와 아이리스-BiT의 가중치와 코드는 아파치 2.0 라이선스로 공개했지만 헤일로는 가중치를 공개하지 않았고, 리액터에서 API 호출이나 온라인 체험으로 이용할 수 있다.
+
+#긍정
+---
+[TITLE] 태니엄 '에이전트사이트' 공개...엔드포인트 AI 에이전트 실시간 감시·통제
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=209846
+[PUBLISHED] 2026-11-30 14:38 KST
+[SOURCE] 데일리시큐
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] 섀도 AI 에이전트를 실시간 파악하는 보안 제품
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 태니엄이 기업 내부 단말기에서 작동하는 AI 에이전트와 AI 모델, MCP 서버를 실시간으로 파악하고 통제하는 신제품 태니엄 에이전트사이트(Tanium AgentSight)를 연례 컨퍼런스에서 공개했다고 30일 밝혔다.
+- IT 부서의 승인 없이 직원 PC에서 구동되는 섀도 AI가 확산하는 가운데, 에이전트사이트는 실시간 엔드포인트 가시성 기술로 설치된 모든 AI 요소를 식별하고 세션과 시작 프롬프트 단위로 활동 내역을 시간순으로 기록해 기준선을 벗어나면 즉시 경고한다.
+- 온프레미스와 망 분리 환경을 모두 지원하며 윈도, 맥OS, 리눅스 전반에서 로컬 AI 모델, 코딩 에이전트, MCP 서버 등을 찾아내고, 향후에는 비인가 AI를 일괄 차단하거나 삭제하는 통제 기능도 강화한다.
+
+#긍정
+---
