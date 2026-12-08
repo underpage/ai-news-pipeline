@@ -170,7 +170,7 @@ def test_decide_handles_duplicates_exclusions_and_caps():
     scored[5]["impact"] = 8          # 합계가 같은 4번과 6번 중 6번의 파급력이 더 높음
     listed, decisions = evaluate.decide(news_list, scored, list_slots=3, list_n=5, min_score=4)
 
-    # 매체 상한은 max(2, LIST_N // 5) = 2. 3번은 1번과 매체가 같지만 1번이 중복으로 빠져 상한에 걸리지 않음
+    # 매체 상한은 max(2, LIST_N // 4) = 2. 3번은 1번과 매체가 같지만 1번이 중복으로 빠져 상한에 걸리지 않음
     # 합계가 같으면 주제 순서가 아니라 파급력으로 가른다 (6번 보안 기사가 앞)
     assert listed == [1, 2, 5]
     assert decisions == {0: "중복", 1: "목록", 2: "목록", 3: "순위 밖", 4: "기준 미달", 5: "목록", 6: "제외"}

@@ -6,7 +6,7 @@
 날짜(YYYY-MM-DD)를 생략하면 오늘. 작업 파일은 summary-work/날짜.json (커밋 제외).
 작업 파일의 각 항목에 있는 prompt를 아무 LLM(또는 사람)에게 주고, 받은 JSON을 answer에 넣은 뒤 import 한다.
 answer는 기사 하나의 객체({"lang": ..., "title_ko": ..., ...})나 그 객체 하나를 담은 배열(프롬프트가 요구하는 형식) 모두 받는다.
-Gemini로 다시 시도하려면 이 스크립트 대신 RUN_DATE=날짜로 summarize.py와 publish.py를 차례로 실행한다.
+사용자가 Gemini 재시도를 요청한 때만, 이 스크립트 대신 RUN_DATE=날짜로 summarize.py와 publish.py를 차례로 실행한다 (수동 복구는 Gemini를 부르지 않음, AGENT.md "수동 복구").
 """
 import os
 import sys
