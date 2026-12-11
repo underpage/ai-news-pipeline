@@ -1,0 +1,186 @@
+[TITLE] 앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218300
+[PUBLISHED] 2026-12-10 16:32 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 9
+[REASON] 에이전트 신원과 권한 관리 개방형 표준
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 앤트로픽과 오픈AI, 주요 보안 기업들이 AI 에이전트의 신원과 접근 권한을 관리하기 위한 개방형 표준 'WAG(Workload Authorization Grant)'를 공동 개발했다.
+- WAG는 OAuth를 기반으로 에이전트마다 유효기간이 짧은 고유 인증 정보를 발급해 필요한 접근 권한만 부여하며, 개별 에이전트의 활동 추적과 권한 회수가 가능하다.
+- 데이터독과 포스트호그의 MCP 서버가 이미 WAG를 지원하고 CVS 헬스가 이를 활용하고 있으며, WAG는 지난달 2일 IETF에 표준 초안으로 제출됐다.
+
+#긍정
+---
+[TITLE] Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+[LINK] https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
+[PUBLISHED] 2026-12-10 19:45 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] AI 에이전트를 공격 도구로 쓰는 신수법
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+해커, 가짜 CAPTCHA로 AI 코딩 에이전트 OpenCode를 공격 도구로 전환
+
+**[영문 3줄 요약 (Original)]**
+- Microsoft disclosed a ClickFix campaign that uses a fake CAPTCHA to trick cryptocurrency users into installing a malicious browser extension and abusing the legitimate AI coding agent OpenCode.
+- The extension, disguised as a PDF Viewer, collects cookies, browsing history, screenshots and form data, while a scheduled PowerShell task runner hourly relaunches OpenCode with attacker-controlled prompts to steal sensitive data.
+- Microsoft said removing the extension alone is not enough, and recommends deleting the extension, the AI task runner and the scheduled task, then checking whether browser sessions or credentials were exposed.
+
+**[국문 3줄 요약 (Translated)]**
+- 마이크로소프트는 가짜 CAPTCHA로 암호화폐 사용자가 악성 브라우저 확장 프로그램을 설치하고 정상적인 AI 코딩 에이전트 OpenCode를 악용하게 만드는 ClickFix 캠페인의 세부 내용을 공개했다.
+- PDF Viewer로 위장한 확장 프로그램은 쿠키, 방문 기록, 스크린샷, 양식 데이터를 수집하며, 예약된 PowerShell 작업 실행기는 매시간 공격자가 통제하는 프롬프트로 OpenCode를 다시 실행해 민감한 데이터를 훔친다.
+- 마이크로소프트는 확장 프로그램만 삭제해서는 부족하다고 밝히고, 확장 프로그램과 AI 작업 실행기, 예약 작업을 모두 삭제한 뒤 브라우저 세션이나 자격 증명이 노출됐는지 확인하라고 권고했다.
+
+#부정
+---
+[TITLE] F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
+[LINK] https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html
+[PUBLISHED] 2026-12-10 15:25 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안, 규제
+[SCORE] 8
+[REASON] F5 BIG-IP와 AI 가드레일 결함 악용 중
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+F5, 심각한 BIG-IP 원격 코드 실행 취약점을 포함해 악용 중인 결함 두 건 경고
+
+**[영문 3줄 요약 (Original)]**
+- F5 said two vulnerabilities affecting BIG-IP APM, AI Guardrails and AI Red Team are under active exploitation, including CVE-2026-145717, a BIG-IP APM code execution bug with a CVSS v3 score of 9.8.
+- CVE-2026-145717 lets an unauthenticated remote attacker make the TMM run attacker-supplied code when a VDI profile is configured, while CVE-2026-144435 lets an authenticated administrator of AI Guardrails and AI Red Team send HTTP requests to local network services under a non-default setting.
+- F5 shared no details on who is behind the attacks or their scale, and CISA added both flaws to its KEV catalog on December 9, 2026, with federal deadlines of December 12 for CVE-2026-145717 and December 23 for CVE-2026-144435.
+
+**[국문 3줄 요약 (Translated)]**
+- F5는 BIG-IP APM, AI Guardrails, AI Red Team에 영향을 주는 취약점 두 건이 실제로 악용되고 있다고 밝혔으며, 이 중 CVE-2026-145717은 CVSS v3 점수 9.8의 BIG-IP APM 코드 실행 취약점이다.
+- CVE-2026-145717은 VDI 프로필이 구성된 경우 인증되지 않은 원격 공격자가 TMM에 공격자가 제공한 코드를 실행하게 할 수 있고, CVE-2026-144435는 기본값이 아닌 설정에서 AI Guardrails와 AI Red Team의 인증된 관리자가 로컬 네트워크 서비스로 HTTP 요청을 보낼 수 있게 한다.
+- F5는 공격 배후와 규모에 대한 세부 내용을 공유하지 않았으며, CISA가 2026년 12월 9일 두 결함을 KEV 목록에 추가해 연방 기관의 조치 기한을 CVE-2026-145717은 12월 12일, CVE-2026-144435는 12월 23일로 정했다.
+
+#부정
+---
+[TITLE] Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)
+[LINK] https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/
+[PUBLISHED] 2026-12-10 19:33 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 시스코 이메일 게이트웨이는 즉시 패치 필요
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+공격자, 루트 접근을 허용하는 시스코 보안 이메일 게이트웨이 결함 악용(CVE-2026-131530)
+
+**[영문 3줄 요약 (Original)]**
+- Cisco warned that attackers are exploiting CVE-2026-131530 in Secure Email Gateway, which lets them run commands as root by sending a specially crafted email through the appliance.
+- The flaw stems from insufficient protections in the Anti-Spam engine's email header parsing, needs no login or user action, and has no workarounds, and Cisco gave it its highest severity rating despite a CVSS score of 6.5.
+- Appliances with an Anti-Spam engine older than version 3.13.3-118 are vulnerable, the fix needs no restart, and Cisco strongly recommends restoring each member of a cluster that has at least one compromised appliance.
+
+**[국문 3줄 요약 (Translated)]**
+- 시스코는 공격자가 특수하게 조작한 이메일을 어플라이언스로 보내 루트 권한으로 명령을 실행할 수 있게 하는 Secure Email Gateway의 CVE-2026-131530 취약점을 악용하고 있다고 경고했다.
+- 이 결함은 안티스팸 엔진의 이메일 헤더 파싱 보호가 불충분해서 생기며, 로그인이나 사용자 동작이 필요 없고 우회책도 없으며, 시스코는 CVSS 점수 6.5에도 불구하고 가장 높은 심각도 등급을 매겼다.
+- 안티스팸 엔진이 3.13.3-118 버전보다 오래된 어플라이언스가 취약하며, 수정본은 재시작이 필요 없고, 시스코는 침해된 어플라이언스가 하나라도 있는 클러스터는 모든 구성원을 복구할 것을 강력히 권고한다.
+
+#부정
+---
+[요약 오류] https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/ - 요약 불가: 본문이 유료 구독 안내로 끝나 도입부 두 단락만 있고, 3문장 요약에 필요한 내용이 부족함
+---
+[TITLE] 뉴럴링크 참가자, 생각으로 로봇 팔 조종해 스스로 식사…“9년 만의 추수감사절”
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218307
+[PUBLISHED] 2026-12-10 18:22 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술, 산업
+[SCORE] 6
+[REASON] BCI 가정 독립 사용 임상 확대
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 뉴럴링크의 BCI 임상시험 참가자가 엔지니어의 현장 지원 없이 집에서 생각으로 로봇 팔을 움직여 스스로 식사하는 모습을 공개했다.
+- 뉴럴링크는 임상시험 '컨보이(CONVOY)'에서 참가자의 독립적인 로봇 팔 사용을 시험하도록 FDA 승인을 받았으며, 이 승인은 임상시험에 한정되고 제품 판매를 허용한 것은 아니다.
+- 복합 동작 학습을 추가해 반복적인 식사 동작에 걸리는 시간이 40% 이상 줄었으며, 회사는 앞으로 손가락 제어와 촉각 정보 전달 기술을 연구할 계획이다.
+
+#긍정
+---
+[TITLE] Meta brings the foundation model approach behind modern AI to brain research
+[LINK] https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/
+[PUBLISHED] 2026-12-10 17:32 KST
+[SOURCE] The Decoder
+[TOPIC] 모델, 규제
+[SCORE] 6
+[REASON] 뇌 기록 5종을 통합한 범용 파운데이션 모델
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+메타, 현대 AI의 파운데이션 모델 방식을 뇌 연구에 도입
+
+**[영문 3줄 요약 (Original)]**
+- Meta FAIR built the Universal Brain Model, a single AI architecture that combines five brain recording methods and was trained on 113,100 hours of brain data.
+- The model ranks first on every device against 60 competitors in the NeuralBench benchmark and beats even specialized models at decoding typed sentences and detecting seizures.
+- The researchers say the system is not suitable for medical diagnoses such as ADHD and dementia, and for now Meta is releasing only the code and smaller model versions.
+
+**[국문 3줄 요약 (Translated)]**
+- 메타 FAIR는 뇌 기록 방식 다섯 가지를 하나로 합친 단일 AI 아키텍처 Universal Brain Model을 만들었으며, 11만 3,100시간의 뇌 데이터로 학습시켰다.
+- 이 모델은 NeuralBench 벤치마크에서 경쟁 모델 60개를 제치고 모든 장치에서 1위를 했으며, 타이핑한 문장 해독과 발작 감지에서는 특화 모델보다도 뛰어나다.
+- 연구진은 이 시스템이 ADHD나 치매 같은 의학적 진단에는 적합하지 않다고 밝혔으며, 메타는 당분간 코드와 더 작은 모델 버전만 공개한다.
+
+#긍정
+---
+[TITLE] Cloudflare Lets Websites Expose a Search Endpoint for AI Agents
+[LINK] https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-12-10 17:29 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 에이전트가 사이트를 직접 조회하는 검색 엔드포인트
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+클라우드플레어, 웹사이트가 AI 에이전트용 검색 엔드포인트를 노출하도록 지원
+
+**[영문 3줄 요약 (Original)]**
+- Cloudflare introduced Search for Agents, which indexes a website with its AI Search service and serves a search endpoint at /.well-known/search on the site's own domain so AI agents can query content instead of crawling it page by page.
+- The endpoint returns retrieved Markdown passages with relevance scores rather than a generated answer, and access stays subject to a zone's bot management, AI Crawl Control and WAF settings.
+- The feature is in beta on all plans, and early hands-on reports focus on limits and cost, noting that billing began on December 1 and that translated duplicates crowded out results on Cloudflare's blog.
+
+**[국문 3줄 요약 (Translated)]**
+- 클라우드플레어는 AI Search 서비스로 웹사이트를 색인하고 사이트 자체 도메인의 /.well-known/search에 검색 엔드포인트를 제공해, AI 에이전트가 페이지를 하나씩 크롤링하는 대신 콘텐츠를 질의하게 하는 Search for Agents를 도입했다.
+- 이 엔드포인트는 생성된 답변이 아니라 관련도 점수가 붙은 검색된 Markdown 구절을 반환하며, 접근은 존의 봇 관리, AI Crawl Control, WAF 설정을 그대로 따른다.
+- 이 기능은 모든 요금제에서 베타이며, 초기 사용 후기는 한도와 비용에 집중돼 12월 1일부터 과금이 시작됐고 번역된 중복 문서가 클라우드플레어 블로그의 검색 결과를 밀어냈다고 언급했다.
+
+#긍정
+---
+[TITLE] 구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218293
+[PUBLISHED] 2026-12-10 13:02 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 양자 알고리즘으로 비트코인 키 복구 21초
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 구글 퀀텀 AI와 스웨덴 왕립공과대(KTH) 연구진이 양자 컴퓨터 여러 대를 연결해 비트코인 개인 키 복구 시간을 약 21초까지 줄일 수 있다는 양자 알고리즘 연구 결과를 공개했다.
+- 사전 준비를 마친 단일 양자 컴퓨터로 약 5분 걸릴 것으로 추정하던 시간을 양자 네트워크로 연결한 최대 13대로 줄이는 계산이며, 블록 기록 전에 개인 키를 복구할 확률은 61.4%에서 96.6%로 높아진다고 추산했다.
+- 이는 실제 실험이 아닌 이론적 계산이고 가정한 성능의 오류 내성 양자 컴퓨터도 아직 없어 즉각적 위협은 아니지만, 유통 중인 비트코인의 약 34%가 공개 키가 노출된 주소에 있어 양자 내성 암호체계로 전환해야 한다는 설명이다.
+
+#중립
+---
+[TITLE] 학습한 AI 성능 유지하면서 더 가볍고 효율적인 모델로 전환…MIT, 새로운 딥러닝 학습 기술 개발
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43137
+[PUBLISHED] 2026-12-10 14:10 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 성능을 유지하며 모델 구조를 경량 구조로 전환
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- MIT 공동 연구진이 딥러닝 모델의 내부 연산 구조를 다른 신경망 아키텍처로 단계적으로 전환하는 학습 기술 '네트워크 오브 테세우스(NoT)'를 개발했다고 밝혔다.
+- 학습이 쉬운 가이드 네트워크의 내부 계층을 배포에 적합한 목표 네트워크의 구성요소로 하나씩 교체하며 내부 표현의 유사성이 최대가 되도록 학습시켰고, 계층을 무작위로 교체하는 방식보다 성능이 약 22% 향상됐다.
+- ImageNet에서 레스넷-18을 MLP로 전환한 실험에서 정확도가 33.36%에서 62.12%로 높아졌으며, 모든 실험에서 원본과 동일한 성능을 낸 것은 아니지만 온디바이스 AI에서의 활용이 기대된다.
+
+#긍정
+---
