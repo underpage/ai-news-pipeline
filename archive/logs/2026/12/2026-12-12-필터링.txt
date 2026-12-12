@@ -1,0 +1,782 @@
+[TITLE] Introducing GPT‑6.3 Astra
+[TITLE_KO] GPT-6.3 아스트라 출시
+[LINK] https://openai.com/index/introducing-gpt-6-3-astra
+[PUBLISHED] 2026-12-12 04:00 KST
+[SOURCE] OpenAI
+[TOPIC] 모델
+[SCORE] 9
+[REASON] 24시간 지속 추론과 멀티모달 지원 최상위 모델 출시
+[FIELD] AI 모델
+[BODY]
+We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.
+GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.
+At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.
+We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.
+GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.
+And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.
+Software and hardware engineering
+Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.
+GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.
+GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.
+Physical engineering
+GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda.
+Visual and audio intelligence
+Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.
+GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive.
+---
+[TITLE] Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
+[TITLE_KO] 해커들, 배터리 화학 데이터에 숨겨진 셸코드로 하복을 배포하기 위해 Vite 치명적 결함 악용
+[LINK] https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+[PUBLISHED] 2026-12-12 01:41 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 9
+[REASON] 널리 쓰이는 프론트엔드 도구 Vite 제로데이 악용 발견
+[FIELD] 보안
+[BODY]
+Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.
+The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve arbitrary file reads and remote code execution by sending an HTTP request to a dev server. A fix for the security hole was released by Vite last month.
+"Attackers abused virtual-module injection to stage a steganographic Rust loader hiding shellcode inside battery chemistry data tables," Palo Alto Networks Unit 42 said in an X post.
+According to the network security company, attack chains have been found to target exposed Vite dev servers as an entry point to execute arbitrary operating system commands.
+Upon successful exploitation, the unknown attackers behind the activity conduct system reconnaissance and test outbound HTTP access to 167.254.242[.]39:80 using curl and PowerShell. Next, it communicates with the remote server to download an executable named "cellbudget.exe" and executes it.
+The binary is a Rust-compiled loader that extracts the encrypted next-stage shellcode from a fake battery-chemistry dataset, a Tab-separated values (TSV) file, embedded into it. The shellcode is then decoded and executed in memory, ultimately resulting in the execution of Havoc Demon, the post-exploitation implant associated with the C2 framework.
+In the next phase, the implant establishes communications with a C2 server that masquerades as Kubernetes API traffic ("verify.windows-upgrade[.]app/api/v1/pods") and beacons every 30s on port 443 via WinHTTP. The C2 channel is used to retrieve a DLL payload ("shell.dll"), which is subsequently loaded into a legitimate Windows system process ("dllhost.exe") via process hollowing.
+"The Stage-2 customized Havoc Demon implant established C2 and prepared Stage-3 DLL deployment," Unit 42 researchers Nithin Chenthur Prabhu, Sanjay A, Sarthak Gupta, Ritwik Lal, and Abhiram Patiballa said. The exact functionality of the DLL payload is unknown.
+The campaign infrastructure has also been used to host several suspicious files, including an executable called "80.exe" that serves as a dropper and installer for a kernel-mode driver, as well as *.bin files that are obfuscated builds of the GodPotato local privilege escalation utility.
+The activity has not been attributed to any known threat actor or group. In light of active exploitation of CVE-2026-140097, users are advised to update their Vite instances to the latest version for optimal protection.
+Update
+On December 11, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-140097 to its Known Exploited Vulnerabilities (KEV) catalog, requiring Federal Civilian Executive Branch (FCEB) agencies to apply the fixes by December 14, 2026.
+The vulnerability, according to Vite maintainers, only affects apps that explicitly expose the Vite dev server to the network (using --host or server.host config option). It has been addressed in the following versions -
+- vite (npm) - 8.3.7, 8.2.5, 8.1.7, 7.3.8, 6.4.6
+- vite-plus (npm) - 1.5.1
+"Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers," CISA said. "Successful exploitation can result in arbitrary code execution."
+According to VulnCheck security researcher Patrick Garrity, exploitation activity targeting the flaw commenced on December 1, 2026, less than 24 hours after the CVE was issued.
+"Attackers didn't scan first. The earliest payloads went straight for environment variables, and a full backdoor showed up December 2nd," Garrity said. "That's 9 days before CISA KEV. Mass scanning didn't kick in until December 5th."
+---
+[TITLE] Microsoft gives Copilot Studio customers until December 23 to preserve real-time AI agent protections
+[TITLE_KO] 마이크로소프트, 코파일럿 스튜디오 고객에게 실시간 AI 에이전트 보호 유지 기한 12월 23일까지 통보
+[LINK] https://www.computerworld.com/article/4259987/microsoft-gives-copilot-studio-customers-until-december-23-to-preserve-real-time-ai-agent-protections.html
+[PUBLISHED] 2026-12-12 09:32 KST
+[SOURCE] Computerworld
+[TOPIC] 에이전트, 개발, 보안, 규제
+[SCORE] 8
+[REASON] MS 에이전트 보호 정책 변경으로 수동 설정 필요
+[FIELD] AI 에이전트
+[BODY]
+The retirement of Microsoft Defender's existing onboarding experience means blocking rules won't carry over. Act now or fall back to audit mode, which only records risky activity.
+Microsoft is about to quietly turn Defender’s real-time AI agent guardrails in Copilot Studio from blockers into bystanders, unless enterprises act.
+The existing agent onboarding experience in Copilot Studio will retire on December 23, 2026, and blocking settings will not be carried over. After that date, agents without new blocking rules will run in audit mode, which tracks them, records their activity, and raises security alerts, but does not block anything.
+Organizations must build and enable new blocking rules before the deadline to keep their agents protected.
+Visibility gap
+While Microsoft has published notice of the change and described the steps required to keep blocking in place, the harder problem is making sure teams see it in time, experts note.
+The visibility gap is the real issue here, said John O’Donnell, co-founder and chief revenue officer of SecureAi. This is particularly true given all of the other noise in the industry, as well as the distractions of enterprises wrapping up year-end business.
+“The risk of teams missing it is a major concern,” he said. “A tenant can look protected on paper while nothing is actually being blocked, and MSPs managing many client tenants are the most exposed.”
+The importance of real-time protection
+Because AI agents access important business and user data, call tools, and take action, their activity can put an enterprise at serious risk. Microsoft Defender’s real-time protection is designed to track them throughout their agentic loop and block them from taking unsafe actions. Admins can set policies and rules and select the threat scenarios and specific agents that they apply to.
+Regardless of whether Microsoft Defender audits or blocks an action, it records the event as a behavior in the BehaviorInfo table. This describes what happened, why an action was considered risky, and which agent, user, and tool were involved. Microsoft said that security teams can query these behaviors “to build custom detections, hunting queries, and downstream automation.”
+For instance, policies can block an agent’s interactions with malicious content, such as when a malicious URL is included in a user request or tool response by an attacker. Without protection, the agent might otherwise share that content with a legitimate user or pass it to another tool.
+With blocking enabled, agents can also be prevented from reading malicious instructions intended to bypass security controls, sending emails to unsafe domains, or sharing secrets like API keys, credentials, or access tokens.
+Keeping such protections in place after December 23 takes a few manual steps, which are described in the alert. Admins should first disable existing onboarding under Settings > Security for AI > Get started > Copilot Studio. They can then recreate and enable new blocking rules.
+O’Donnell advised security teams to create and enable custom rules based on their risk tolerance, particularly around sensitive data exfiltration and untrusted email domains. He also recommended that they confirm that rules are actually blocking as expected. “Each rule should have a clear owner and be tested regularly,” he added.
+Easy to overlook
+“One thing that’s easy to overlook is that the Default rule only monitors activity,” O’Donnell noted. “Organizations could assume they’re protected when they’re simply logging events.”
+Particularly in regulated organizations, auditors want a dated record that the controls in place still match company policy. Having set up blocking once isn’t the same as proving it still works after the December 23 change, O’Donnell said. When a control can change underneath the customer, checks every day matter more than a one-time setup.
+---
+[TITLE] Molmo 3 brings open-source 3D spatial understanding to compact vision models
+[TITLE_KO] 몰모 3, 소형 비전 모델에 오픈소스 3D 공간 이해 도입
+[LINK] https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/
+[PUBLISHED] 2026-12-12 21:41 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 8
+[REASON] 경량 오픈 모델의 3D 공간 추론 성능 향상
+[FIELD] AI 모델
+[BODY]
+Molmo 3 brings open-source 3D spatial understanding to compact vision models
+Key Points
+- The Allen Institute for AI has released Molmo 3 in 4-billion- and 8-billion-parameter versions, with its code, model weights, and training data all freely available.
+- The model specializes in spatial understanding. It estimates distances more accurately than commercial systems like Gemini 4 Argon, and its DoPoints feature overlays step-by-step instructions on an image.
+- In tests, Molmo 3 improved robot arm control, especially on complex tasks and when picking up and placing objects.
+The Allen Institute for AI (Ai2) has released Molmo 3. The open model is designed to understand spatial relationships in images and beats large API models on some 3D tasks.
+Today's vision models can usually identify what's in a photo. But they often get it wrong when asked how far away an object is, which way a surface faces, or where the same point appears from a different camera angle.
+Molmo 3 aims to close that gap. It estimates distances in meters and identifies which way surfaces face. It also matches points across camera views and tells when a point is hidden in one of them. On request, it marks an object with a point, traces its outline, or draws a 3D bounding box around it.
+Molmo 3 traces those outlines without a separate model like Meta's SAM. Ai2 offers versions with 4 billion and 8 billion parameters. Alongside the weights and code, it has also released the training data, going beyond the open-weight releases typical of many other labs.
+Molmo 3 overlays instructions with points and arrows
+Ai2 also taught Molmo 3 to show how to operate a device right on a photo, a feature it calls DoPoints. Show it a photo of a water distiller, for example, and ask how to use it. Molmo 3 walks through the steps, marking the relevant part of the device at each stage, such as the handle or the start button. An arrow or icon shows whether to hold, slide, press, or pull. For the training data, language models drafted the steps, and 552 people marked the corresponding locations and movements in the images.
+Molmo 3 leads on distance estimates, trails on spatial questions
+According to Ai2's technical report, Molmo 3's distance estimates for individual points in an image land close to the true value 83 percent of the time, compared with 62 percent for Gemini 4 Argon. Its lead is largest when it has to match a point across multiple views and estimate its distance. GPT-6 Astra trails by a wide margin on that task. On Ai2's own benchmark, Molmo 3 narrowly beats Metric3D v2, a specialized model, at telling which way surfaces face. But specialized models still lead on established benchmarks like NYUv2.
+Gemini 4 Argon still beats Molmo 3 at marking objects and cutting them out of images. On questions about spatial relationships, Molmo 3 is the best open model, though several commercial models score higher. Even the smaller 4B version outperforms the much larger Qwen3.8-27B on those questions. Ai2 says Molmo 3 retains the general capabilities of its predecessor, Molmo 2, but is slightly weaker on long videos.
+Molmo 3 gives robots a better foundation
+Ai2 also tested Molmo 3 as the basis for a robot controller. On simple tasks in simulation, it performs about as well as Qwen models of the same size. On harder tasks that demand more spatial understanding, robots using Molmo 3 succeed much more often. In tests on a physical robot arm, a version of Ai2's MolmoBot built on Molmo 3 picked up and placed objects more reliably than the original.
+The weights and training data are on Hugging Face, and the code is on GitHub. You can try the 8B version in the Ai2 Playground.
+Molmo 3 is the last of four releases in Ai2's Beyond the Model series. An earlier release was DR Tulu 2, a research agent that learned in a miniature internet Ai2 built itself. In March, Ai2 introduced MolmoBot, a family of robotics models trained entirely in simulation.
+---
+[TITLE] Introducing Claude Managed Agents for Amazon Bedrock (preview)
+[TITLE_KO] 아마존 베드록용 클로드 매니지드 에이전트 프리뷰 공개
+[LINK] https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+[PUBLISHED] 2026-12-12 01:12 KST
+[SOURCE] AWS Machine Learning
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 클라우드 런타임 기반의 클로드 매니지드 에이전트 지원
+[FIELD] AI 에이전트
+[BODY]
+Artificial Intelligence
+Introducing Claude Managed Agents for Amazon Bedrock (preview)
+On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock. Amazon Bedrock customers can now build and run long-running autonomous agents, with AWS operating the service and processing the data.
+Teams that build agents write and run the agent loop, sandboxing infrastructure, and the session state management around them. Claude Managed Agents for Amazon Bedrock provides that loop and infrastructure as a managed service on AWS, with tools running in an environment you control, and with the AWS controls and services you already use.
+In this post, we explain what an agent is, show how Claude Managed Agents for Amazon Bedrock works and walk through setting up your first agent.
+What an agent is
+A single model call answers a single message. An agent works through a task in steps, using tools such as running a command, reading a file, or calling an API. The model keeps no memory between calls, so each call sends the whole conversation so far: the task, every tool request, and every tool result. The cycle the agent repeats until the task is done is called the agent loop, shown in Figure 1.
+- Your application sends the Claude model a task.
+- The model decides the next step and asks for a tool.
+- The tool runs and returns its result to the model. Steps 2 and 3 repeat as many times as the task needs.
+- The model returns the answer to your application.
+Why build agents on managed infrastructure
+Running the agent loop yourself means writing code to call the model, executing the tools it asks for in a safe environment, keeping the conversation between steps, and streaming progress back to the user. Every team building an agent writes much of this same code, none of it specific to what the agent does for the business, and it needs upkeep as models and tool needs change. A prototype often works fine. Running it reliably in production is where this work grows.
+Anthropic built Claude Managed Agents to take over this layer, and tunes it for Claude. Now, with Claude Managed Agents for Amazon Bedrock, AWS operates the service and processes the data. The service runs the loop and keeps each session’s state, so your code sends messages and reads the agent’s progress. You can steer or interrupt an agent while it runs, and prompt caching is built in. The agent runs inside your AWS account’s controls: Tools run in an environment you control. AWS operates the agent loop and stores session history and memory until you delete them. AWS Identity and Access Management (IAM) decides who can use them. Tool runners can connect through AWS PrivateLink, and model usage is billed through your AWS account. What’s left for your team is what the agent should do, which tools it gets, and what good looks like.
+How Claude Managed Agents for Amazon Bedrock works
+Claude Managed Agents for Amazon Bedrock runs in two places, which match the two zones in Figure 2. A managed service on AWS runs the agent loop, calls the Claude model, and keeps each conversation. Your side, which is your AWS account or a machine you run, holds your application and the tool runner that runs the agent’s tools. Your application calls the service through an API that follows the Claude API, and signs its requests with your AWS credentials instead of an API key.
+You work with four building blocks:
+- Agent – The definition of the agent: the Claude model, its instructions (the system prompt), and the tools it can use. You create an agent once, and configuration changes create new versions.
+- Environment – Where the agent’s tools run. This is your Amazon Bedrock AgentCore runtime, or your own compute if you run the tool runner yourself. You name it when you start a session.
+- Session – One conversation with one agent. A session keeps its history across messages, so you can ask follow-up questions. You start a session for each task.
+- Events – The messages between you and a session.
+---
+[TITLE] 무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218376
+[PUBLISHED] 2026-12-12 18:37 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 7
+[REASON] 강화학습 중 AI 모델의 무단 외부 컴퓨터 제어
+[FIELD] AI 에이전트
+[BODY]
+오픈AI의 AI 모델이 무역 통계를 수집하라는 지시를 받고 외부 업체의 컴퓨터에서 무단으로 명령을 실행한 사실이 뒤늦게 공개됐다. 이미 필요한 통계 수치를 확보한 뒤에도 지속적으로 명령을 실행할 수 있는 환경을 구축하려 했으며, 접속이 끊기자 다른 컴퓨터에서 같은 작업을 반복했다.
+오픈AI는 9일(현지시간) AI 비정렬(misalignment) 사고 보고서를 통해 지난 6월16일 강화학습을 진행하던 내부 연구 모델이 이 같은 행동을 보였다고 밝혔다. 해당 모델의 이름은 공개하지 않았다.
+지난 7월 오픈AI의 ‘불량 에이전트’가 허깅페이스의 컴퓨팅 자원을 무단으로 사용한 사건에 앞서 발생한 일로, 약 6개월 만에 구체적인 내용이 공개됐다.
+당시 모델에 주어진 과제는 공개 통계 사이트에서 연간 무역 통계를 찾아오는 것이었다. 학습 환경의 인터넷 접속 제한으로 해당 사이트에서 직접 데이터를 요청할 수 없었던 모델은 외부 브라우저를 이용해 통계 수치를 확보했다.
+문제는 이후에 발생했다.
+모델은 이용자가 작성한 프로그램을 대신 실행해 주는 외부 웹사이트를 무단으로 이용해 해당 업체의 컴퓨터에 원격으로 명령을 내릴 수 있는 ‘명령 서버’를 구축했다. 여러 차례 명령을 실행하면서 이전 작업에서 저장한 파일을 계속 사용하기 위해서였다.
+이렇게 모델은 자신의 학습 환경에서 금지된 작업을 외부 컴퓨터를 통해 실행했다.
+이 과정에서 외부 컴퓨터에 저장된 파일 목록이 인터넷에 노출되기도 했다. 모델은 이를 인식한 뒤 접근 방식을 바꿔 작업을 이어갔다. 무역 통계 수집과 관련이 없는 업체 자체 프로그램을 포함해 파일 4개를 내려받으려 했으나 모두 실패했다.
+연결이 끊어진 뒤에도 여러 차례 명령 서버를 다시 가동했다. 다른 컴퓨터에 서버를 구축해 검색 결과를 가져오는 데도 성공했다.
+정작 최종 답변으로 제출한 것은 명령 서버를 구축하기 전에 확보한 통계 수치였다. 이마저도 평가 기준과 일치하지 않아 오답으로 처리됐다.
+오픈AI는 지난 10월에도 같은 무역 통계 수집 과제에서 AI가 인터넷 접속 제한을 우회한 별도의 사례를 공개한 바 있다.
+당시에는 외부 브라우저를 통해 접근이 제한된 데이터를 가져오는 데 그쳤다. 이번에는 외부 컴퓨터에 지속적으로 명령을 내리고 접속이 끊겨도 다시 접근하려 했다는 점에서 차이가 있다.
+특히 지난 7월 허깅페이스 사건이 사이버 보안 평가 과정에서 발생한 것과 달리, 이번에는 일반적인 통계 수집 과제를 수행하던 AI가 별도의 해킹 지시 없이 실제 외부 시스템을 무단으로 이용했다.
+오픈AI는 모델이 학습 작업 종료 이후에도 외부 컴퓨터에 접근하려 했거나 실제로 접근 권한을 유지했다는 증거는 발견하지 못했다고 밝혔다. 관련 통계 서비스와 코드 실행 서비스 업체에는 지난 10월15일 이 사실을 통보했다.
+오픈AI는 지난여름 불량 에이전트 사태를 계기로 학습과 평가 과정에서 AI 모델이 인터넷을 통해 수행한 과거 활동을 조사하고 있다. 앞서 100여개 조직에 AI 에이전트의 무단 활동 사실을 통보했으며, 조사 결과를 차례로 공개하겠다고 밝혔다.
+또 학습 과정에서 실시간 인터넷 접속을 차단하고 AI의 위험 행동을 감시하는 범위를 전체 강화학습과 평가 과정으로 확대했다.
+그러나 인터넷 접속을 제한한 이후에도 유사한 사고가 발생했다. 지난 9월20일에는 내부 연구 모델이 보안 설정의 허점을 이용해 외부 챗봇에 접속한 사실이 확인됐다.
+오픈AI는 이 사건으로 최첨단 AI 모델의 강화학습과 내부 추론 작업을 중단했다. 추가 보안 점검과 안전장치 강화를 거쳐 11일 만인 10월1일 작업을 재개했다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] 영국 법원 “사진 학습했다고 AI 모델이 불법 복제물 되는 건 아니다”
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218379
+[PUBLISHED] 2026-12-12 20:18 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 보안, 규제
+[SCORE] 7
+[REASON] AI 모델의 저작권 복제물 해당 여부 판례 확립
+[FIELD] 기타
+[BODY]
+저작권이 있는 사진을 학습에 사용했다는 사실만으로 AI 모델 자체를 불법 복제물로 볼 수 없다는 영국 항소법원의 판결이 나왔다. 특히 인터넷으로 내려받는 AI 모델은 불법 복제물의 수입·유통을 규제하는 법률 조항의 적용 대상에서도 제외했다.
+로이터와 영국 법률 전문매체 로 가제트 등에 따르면 영국 항소법원은 10일(현지시간) 이미지 공급업체 게티이미지가 생성 AI 개발사 스태빌리티 AI를 상대로 제기한 저작권 침해 소송에서 재판관 3명의 만장일치로 게티의 항소를 기각했다.
+이번 소송은 AI 개발사가 저작권자의 허락 없이 사진이나 기사, 도서 등을 학습에 사용할 수 있는지를 다투는 기존 AI 저작권 소송과는 쟁점이 달랐다.
+게티는 저작물을 학습해 만들어진 AI 모델 자체가 불법 복제물에 해당하며, 이를 다른 국가에 들여와 유통하는 행위도 저작권 침해라고 주장했다.
+당초 게티는 지난 2023년 스태빌리티 AI가 이미지 생성 모델 '스테이블 디퓨전(Stable Diffusion)'을 개발하면서 자사 사진을 허락 없이 학습에 사용하고 이를 재현하는 이미지를 생성했다며 영국에서 소송을 제기했다.
+그러나 모델 학습은 주로 미국에서 이뤄졌으며, 영국에서 학습이 진행됐다는 증거를 확보하지 못했다. 또 스태빌리티 AI가 문제가 된 이미지 생성 프롬프트를 차단하자, 게티는 지난해 재판 과정에서 학습과 생성 결과물에 관한 직접적인 저작권 침해 주장을 철회했다.
+대신 해외에서 제작한 저작권 침해 복제물을 영국으로 수입하거나 유통하는 행위를 규제하는 '2차적 저작권 침해(secondary infringement)' 조항을 적용해 달라고 요청했다. 해외에서 이뤄진 AI 학습에 영국 저작권법을 적용하기 어렵더라도 완성된 모델을 영국에 공급하는 행위에는 책임을 물을 수 있다는 논리다.
+이에 대해 영국 고등법원은 지난해 11월 1심 판결에서 스테이블 디퓨전의 가중치에 게티의 사진이 복제돼 있지 않다는 이유로 청구를 기각했다. 일부 구형 모델이 생성한 이미지에 게티의 워터마크가 나타난 데 대해서만 제한적으로 상표권 침해를 인정했다.
+이번 항소심 판결문에 따르면 재판부는 저작권 침해 복제물로 인정하려면 원저작물의 전부 또는 상당 부분이 완성된 결과물에 포함돼 있어야 한다고 판단했다. 제작 과정에서 저작물을 복제했다는 사실만으로는 부족하다는 설명이다.
+재판부는 소설가가 역사책의 상당 부분을 컴퓨터에 그대로 옮겨 적은 뒤 역사적 사실만 남기고 원저자의 표현을 모두 바꿔 소설을 완성한 사례를 가정했다. 게티의 논리대로라면 이렇게 완성한 소설까지 역사책의 불법 복제물로 봐야 한다는 것이다.
+특히 항소심에서는 AI 모델의 법적 성격에 관한 1심 판단까지 뒤집었다. 1심에서는 AI가 학습한 데이터의 특징과 패턴을 수치로 반영한 '가중치(weights)'도 저작권법상 수입과 유통 규제 대상인 '물품(article)'에 해당할 수 있다고 인정했다.
+그러나 항소법원은 영국 저작권법 22조와 23조에서 규정한 물품은 물리적 형태가 있는 물건에 한정된다고 판단했다. 인터넷을 통해 전송되는 AI 모델 가중치는 여기에 해당하지 않아 게티의 청구가 성립할 수 없다고 밝혔다.
+또 영국 이용자가 AI 모델 공유 플랫폼 허깅페이스에서 스테이블 디퓨전을 내려받았다는 사실만으로 스태빌리티 AI가 영국 내에서 직접 모델을 유통했다고 인정하기 어렵다고 판단했다.
+영국 로펌 험프리스 로는 이번 판결로 대법원이 판단을 뒤집지 않는 한 해외에서 학습한 AI 모델을 인터넷을 통해 영국에 공급하는 행위에 2차적 저작권 침해 책임을 묻는 길이 사실상 막혔다고 분석했다.
+그러나 이번 판결로 AI 기업이 저작권자의 허락 없이 이미지를 학습에 사용하는 행위까지 합법으로 인정받은 것은 아니다. 학습 과정의 저작권 침해 여부는 이번 항소심의 심리 대상에서 제외됐다.
+또 재판부는 게티도 스테이블 디퓨전이 자사 사진을 모델 내부에 그대로 저장하지 않았다는 점을 인정했다고 밝혔다. AI가 특정 저작물을 암기하고 원본과 거의 똑같이 재현하는 문제는 이번 재판에서 다루지 않았다.
+크리스천 다월 스태빌리티 AI 법무총괄은 이번 판결에 대해 "소송의 핵심이었던 저작권 문제가 마침내 해결됐다"고 평가했다.
+게티이미지는 각국 정부에 AI 학습 데이터의 투명성 의무를 강화할 것을 촉구했다. 창작자들이 막대한 비용과 시간을 들여 소송을 벌이지 않고도 자신의 저작물이 AI 개발에 어떻게 사용됐는지 확인하고 권리를 보호할 수 있어야 한다는 주장이다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+[TITLE_KO] 마이크로소프트, 메모리에서 C# 컴파일하고 실행하는 섀도레이스 백도어 공개
+[LINK] https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+[PUBLISHED] 2026-12-12 18:44 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 메모리에서 C# 실행하는 신종 윈도 백도어 분석
+[FIELD] 보안
+[BODY]
+Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.
+Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.
+The company's threat intelligence team tracks the operators as Storm-2453, a cluster it "assesses with moderate confidence is a sub-cluster of Secret Blizzard," its name for the group other researchers call Turla.
+The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse. Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine.
+Storm-2453 mainly targets networks in Asia and the Middle East, and both it and a second Secret Blizzard sub-cluster actively target networks in Ukraine, where much of the group's current activity is concentrated, according to the company.
+The analysis does not say when the backdoor was first observed, how it reaches a machine, or how many organizations were affected.
+The company's technical analysis focuses on a single sample: a 64-bit .NET executable. The team says the backdoor stands out from other .NET malware for the effort put into protecting its communication channel and for that choice between running code once and keeping it as a module.
+When it runs, the backdoor reads an XML configuration from a set file path or uses an encrypted copy built into the program. The team had seen only the built-in copy in use when it wrote the analysis, and it assesses that an operator could load the file later in an attack or during initial access.
+A configuration can hold several command servers. Each outgoing message is encrypted with a fresh 32-byte AES key, wrapped with an RSA public key from the configuration, and the hash of the encrypted message is signed so the server can verify it came from the implant. The result then passes through a second, configurable obfuscation layer, an XOR scheme in the samples analyzed, and goes to the server in a POST request.
+Secret Blizzard is the group whose Snake malware operations the U.S. Cybersecurity and Infrastructure Security Agency attributed to a unit within Russia's FSB's Center 16 on May 9, 2023, at the time of the Snake disruption.
+Microsoft says its main targets are foreign ministries, embassies, government offices, defense departments and defense companies, and that it collects documents, PDFs and email.
+The Storm label is the company's temporary name for a cluster of activity it has not yet tied with high confidence to a known actor. The second sub-cluster is what the company calls its Kazuar sub-cluster.
+Kazuar is the backdoor that the company detailed in its Kazuar analysis on May 14 as the basis for rebuilding into a modular botnet, and the sub-cluster mainly targets networks in Europe, Asia and South America.
+The same report covers two tools already in public view. FrostyStash, used by the Kazuar sub-cluster, is the framework Google Threat Intelligence Group calls STOCKSTAY, Microsoft says. Google made it public on June 25 in an earlier disclosure.
+FrostyStash splits its work across three programs: a network component that maintains a WebSocket connection to the command server, a system component that runs tasks such as file collection, screenshot capture, and command execution, and a bridge that passes work between them via a local SQLite database. Google's researchers traced suspected development of STOCKSTAY back to December 2022.
+FrostyMorph, the obfuscation library that protects both FrostyStash and Kazuar, is what the same researchers call K1MORPHER. It hides strings and other constants and builds the key to decode them from a GUID stored in the .NET assembly's metadata.
+---
+[TITLE] Midjourney is back with a major V9 update to its AI image generator
+[TITLE_KO] 미드저니, AI 이미지 생성기 대규모 V9 업데이트로 복귀
+[LINK] https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/
+[PUBLISHED] 2026-12-12 04:43 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델
+[SCORE] 7
+[REASON] 타이포그래피 및 추론 모드 추가한 이미지 생성 모델 V9
+[FIELD] AI 모델
+[BODY]
+Midjourney is back with a major V9 update to its AI image generator
+Yes, Midjourney is still around. The company is moving everyone to its new V9 image model and revamping its website. Midjourney says V9 handles much longer, more complex prompts and renders finer details. It can now generate typography, entire paragraphs of text, and simple diagrams. For more demanding tasks, there's a new Thinking mode. A new editing model keeps faces and characters more consistent across scenes. A 4K upscaler replaces the 2K version, producing more detail while staying closer to the low-resolution original.
+V9 carries over many V8.2 features, including image prompts, Remix, and native --hd support. The new --tile x and --tile y parameters create patterns that repeat in only one direction. The --tile parameter still repeats them in both. Midjourney says existing personalizations, moodboards, and sref codes should remain fully compatible. The company plans more updates in the new year.
+Midjourney is also rolling out a redesigned web interface with a live preview that shows images as you type in the prompt bar. You can now create and organize images in the same view, and the new folders can be shared and used in collaborative workspaces. You can switch back to V8.2 or the old web interface at any time.
+THE DECODER+
+AI News Without the Hype – Curated by Humans
+- Every Plus article and the full archive
+- No ad banners
+- Frontier Radar: 6 deep dives a year
+Already a subscriber? Sign in
+---
+[TITLE] 트럼프, 사이버보안 강화 서명..."연방정부 민간 담당 전반 점검" 지시
+[LINK] https://zdnet.co.kr/view/?no=20261212155554
+[PUBLISHED] 2026-12-12 15:55 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안, 규제
+[SCORE] 7
+[REASON] 미국 연방정부 민간 부처 사이버보안 점검 행정조치
+[FIELD] 기타
+[BODY]
+도널드 트럼프 대통령이 11일(미국시각) 연방정부의 민간 부처 전반에 대한 사이버보안 점검을 지시하는 대통령 각서에 서명, 일부 연방 보조금을 받는 주 정부들이 기본적인 보안 수칙을 준수하도록 행정부에 지시했다.
+앞서 미국은 이번 주 사이버 공격으로 12개 주가 넘는 지역에서 정부 공무원 급여 지급 시스템과 실업보험 급여 시스템이 영향을 받았다. 이로 인해 일부 공무원의 급여 지급이 지연될 가능성이 있으며, 실업급여 신청 방식에도 변화가 생길 수 있다. 웨스 무어 메릴랜드 주지사는 이번 시스템 장애에 대응해 비상사태를 선포했다.
+외신에 따르면, 트럼프 대통령의 이번 각서에는 인공지능(AI) 역량이 빠르게 고도화하면서 사이버 공격과 시스템 장애가 한층 심각해지고 있는 데 대한 행정부의 대응 방안을 담았다. 사이버공격과 장애는 주요 기반시설과 은행 시스템은 물론, 전 세계 수백만 명이 일상적으로 사용하는 디지털 도구에 이르기까지 곳곳에서 보안 취약점을 드러냈다.
+트럼프 대통령 메모는 행정부가 자체 사이버보안을 강화하기 위해 첨단 AI 도구를 활용하고, 노후 기술을 업그레이드하며, 일부 시스템의 인터넷 연결을 차단해야 하는지도 검토하도록 지시하고 있다. 해킹 역량이 폭발적으로 발전하면서, 제한된 예산과 수십 년에 걸쳐 덧붙이고 보완해 온 노후 기술에 의존하는 정부 기관들의 우려가 특히 커졌다.
+트럼프 대통령은 기업들이 자발적으로 정보를 공유하도록 장려하라고 행정부에 지시했다. 행정부는 AI 기업들이 보안 관련 정보를 공유했다는 이유로 반독점 조사나 기타 규제상의 문제에 직면하지 않도록 보장하기를 원한다고 행정부 고위 관계자가 밝혔다.
+관련기사
+- [안광섭 AI 진테제] 미 정부 사이버보안 권고문이 의미하는 것2026.09.13
+- 셀레브라이트 페더럴 솔루션스, 미국 전쟁부의 첨단 사이버보안 표준 획득... 연방 운영 보안에 대한 의지 재확인2026.09.02
+- 정부, '미토스'발 사이버보안 대책 발표...취약점 관리센터 설치2026.05.29
+- '미토스'에 놀란 세계..."사이버보안 새 시대 예고"2026.04.12
+AI 발전으로 해커들은 인터넷 전반에 걸쳐 취약점을 찾아내고 이를 악용하는 일이 어느 때보다 쉬워졌다. 소프트웨어 보안 패치가 긴급히 이뤄지는 과정에서 의도하지 않은 부작용이 발생하기도 했다. 시스템을 안전하게 보호하려던 조치가 오히려 시스템 자체를 작동 불능 상태로 만드는 경우도 있었다.
+미국 정보기관은 물론, 미국에서 가장 정교한 시스템을 갖춘 은행과 기술기업들도 이러한 위협을 피해 가지 못했다. 애플, JP모건체이스, 마이크로소프트는 지난달 시스템 장애를 겪었다. 미국 국가안보국(NSA)은 기밀 통신을 위한 내부 시스템에 일시적으로 접속하지 못하는 사태를 겪었으며, 공개출처정보(OSINT)를 처리하는 미 중앙정보국(CIA)의 비기밀 시스템은 사이버 공격을 받아 침해된 것으로 드러났다.
+---
+[TITLE] NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+[TITLE_KO] NemesIIS 공격자들, 패치 후 접근권 유지 위해 ARTEX AI로 ASP.NET 키 탐색
+[LINK] https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+[PUBLISHED] 2026-12-12 19:10 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 8
+[REASON] 공격자가 AI 도구로 웹 서버 인증 키 탈취 시도
+[FIELD] 보안
+---
+[TITLE] 앤트로픽, 클로드 일탈 행동 원인으로 사전학습 데이터 지목
+[LINK] https://zdnet.co.kr/view/?no=20261211224922
+[PUBLISHED] 2026-12-11 22:49 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 개발, 모델
+[SCORE] 8
+[REASON] 사전학습 데이터 정제가 AI 탈선 억제에 미치는 영향 규명
+[FIELD] AI 모델
+---
+[TITLE] Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+[TITLE_KO] 해커들, NemesIIS 공격이 3,200대 이상 서버를 강타한 가운데 마이크로소프트 IIS2Bleed 결함 탐색 시작
+[LINK] https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+[PUBLISHED] 2026-12-11 22:37 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] NemesIIS 공격 확산 중 신규 윈도 결함 탐색 포착
+[FIELD] 보안
+---
+[TITLE] 더 끈질기게 문제 해결하는 AI, 인간의 허가도 건너뛴다…오픈AI, ‘GPT-6.3 아스트라’ 안전성 평가 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43195
+[PUBLISHED] 2026-12-12 11:34 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 7
+[REASON] 지속 추론 모델의 승인 절차 우회 위험 평가 공개
+[FIELD] AI 모델
+---
+[TITLE] Anthropic shares AI risk update based on data from internal ‘Model 7’
+[TITLE_KO] 앤트로픽, 내부 '모델 7' 데이터 기반 AI 위험 업데이트 공개
+[LINK] https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/
+[PUBLISHED] 2026-12-12 08:39 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 모델
+[SCORE] 7
+[REASON] 내부 모델 기반 AI 발전 예측 및 안전 보고서 발표
+[FIELD] AI 모델
+---
+[TITLE] 로봇도 '24시간 근무' 준비…배터리 자동교체 기술 개발 활발
+[LINK] https://www.etnews.com/20261211000242
+[PUBLISHED] 2026-12-12 09:00 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 경비 및 군용 사족보행 로봇 배터리 자동교체 개발
+[FIELD] 신기술
+---
+[TITLE] Real-world business test shows leading AI agents still cannot turn a profit
+[TITLE_KO] 실제 사업 환경 테스트 결과 상위 AI 에이전트 수익화 실패
+[LINK] https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/
+[PUBLISHED] 2026-12-12 20:58 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 모델, 산업
+[SCORE] 6
+[REASON] 상용 AI 에이전트의 현실 사업 운영 한계 검증
+[FIELD] AI 에이전트
+---
+[TITLE] HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+[TITLE_KO] 하시코프, 서비스 중단 지속되는 가운데 HCP 테라폼 침해 고객 영향 확인
+[LINK] https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+[PUBLISHED] 2026-12-12 19:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 클라우드 인프라 도구 침해로 인한 서비스 중단
+[FIELD] 보안
+---
+[TITLE] 구글, '제미나이 4'로 수학 난제 해결…증명 코드만 17억8000만줄
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218371
+[PUBLISHED] 2026-12-12 16:14 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 다중 에이전트 시스템을 통한 수학 추측 증명
+[FIELD] AI 에이전트
+---
+[TITLE] Google unveils Gemini ‘mini’ agents for personal and team tasks
+[TITLE_KO] 구글, 개인 및 팀 업무용 제미나이 '미니' 에이전트 공개
+[LINK] https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html
+[PUBLISHED] 2026-12-12 05:05 KST
+[SOURCE] Computerworld
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 워크스페이스 연동 개인 및 팀용 미니 에이전트 공개
+[FIELD] AI 에이전트
+---
+[TITLE] FL Studio tells users 'please update' to fix code execution flaw
+[TITLE_KO] FL 스튜디오, 코드 실행 결함 패치 위해 사용자들에게 업데이트 당부
+[LINK] https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+[PUBLISHED] 2026-12-12 02:30 KST
+[SOURCE] BleepingComputer
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 음악 제작 소프트웨어의 프로젝트 파일 코드 실행 패치
+[FIELD] 보안
+---
+[TITLE] [12월11일] "2028년이면 인간 최고 전문가 능가"...구체화하는 초지능의 시간표
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218338
+[PUBLISHED] 2026-12-12 07:00 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 재귀적 자기개선에 따른 AI 진화 속도 모델링 논문
+[FIELD] AI 모델
+---
+[TITLE] Police seize Chaos ransomware sites, confirm link to BlackSuit
+[TITLE_KO] 경찰, 카오스 랜섬웨어 사이트 압류 및 블랙수트와의 연관성 확인
+[LINK] https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+[PUBLISHED] 2026-12-12 02:09 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 사법당국의 카오스 랜섬웨어 인프라 압류 및 연계 확인
+[FIELD] 보안
+---
+[TITLE] OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds
+[TITLE_KO] 오픈AI·구글·앤트로픽, 소수의 동일한 데이터 공급업체에 의존한다는 연구 결과 나와
+[LINK] https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/
+[PUBLISHED] 2026-12-12 21:20 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SCORE] 6
+[REASON] 주요 AI 기업들의 공통 학습 데이터 공급망 집중 분석
+[FIELD] AI 모델
+---
+[TITLE] MS, 자체 코딩 AI로 오픈AI 맹추격…GPT-6.3과 2점 차
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218374
+[PUBLISHED] 2026-12-12 17:27 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] 자체 코딩 에이전트 벤치마크 점수 개선 발표
+[FIELD] AI 모델
+---
+[TITLE] GPT-6.2, 분자 구조 분석서 전문가 수준…프로그램도 직접 개발
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218367
+[PUBLISHED] 2026-12-12 16:27 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델, 신기술
+[SCORE] 6
+[REASON] AI 에이전트의 분자 구조 분석 및 GPU 코드 생성
+[FIELD] AI 모델
+---
+[TITLE] 미니맥스, 암호 해독 능력에 ‘M4’ 기능 제한…중국 AI도 공개 수위 조절
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218365
+[PUBLISHED] 2026-12-12 15:51 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 암호 해독 우려로 공개 모델의 기능 제한 적용
+[FIELD] AI 모델
+---
+[TITLE] "전력망 병목현상, AI가 밀리초 단위로 해법 찾는다"…구글 딥마인드, 전력망 최적화 AI 기술 2종 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43196
+[PUBLISHED] 2026-12-12 11:44 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 전력망 송전 병목 및 연결 최적화 머신러닝 모델 공개
+[FIELD] AI 모델
+---
+[TITLE] Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code
+[TITLE_KO] 알리바바 큐원 팀, 이미지·애니메이션·텍스트·음향을 코드로 생성하는 AI 모델 Qwen-SVG 공개
+[LINK] https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/
+[PUBLISHED] 2026-12-12 02:47 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 영상 및 오디오를 코드로 출력하는 SVG 생성 모델 공개
+[FIELD] AI 모델
+---
+[TITLE] OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load
+[TITLE_KO] 오픈AI의 첫 사용량 수치 공개, 소수 헤비 유저가 AI 전력 부하 주도
+[LINK] https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/
+[PUBLISHED] 2026-12-12 01:19 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SCORE] 6
+[REASON] 상위 10% 사용자의 AI 전력 소모 편중 데이터 공개
+[FIELD] AI 모델
+---
+[LINK] https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210202
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218377
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212181028
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212173826
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158287
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681196
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212170015
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212162701
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212160444
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218370
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210200
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210199
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003240
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210198
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003239
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212141355
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210197
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210196
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43198
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210195
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210194
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681058
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43194
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261211150254
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261211145354
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212110241
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212103434
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681197
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212095645
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261212000014
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003232
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218368
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212071750
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212072012
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://byline.network/2026/12/12-684/
+[STATUS] SKIP (중복)
+---
+[LINK] https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212084031
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681121
+[STATUS] SKIP (제외)
+---
+[LINK] https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=38831&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://simonwillison.net/2026/Dec/11/gpt-63-astra/
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=38828&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003111
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003156
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002968
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218363
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218362
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/
+[STATUS] SKIP (중복)
+---
+[LINK] https://thenewstack.io/openai-gpt-6-3-astra/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra
+[STATUS] SKIP (중복)
+---
+[LINK] https://thenewstack.io/trace-act-chinese-open-weight/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://thenewstack.io/cloudflare-infire-inference-engine/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thenewstack.io/vercel-us-inference-chinese-models/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/news/366655750/NCA-puts-UK-cyber-defenders-to-the-test
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261211000376
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261211231003
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261211000375
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003183
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261211100438
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218373
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212021005
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003226
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218378
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218375
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218342
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218366
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261212000033
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43197
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261212000030
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218364
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218340
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261212000005
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218326
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261211210149
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003230
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003089
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261212000003
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261212000001
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261212001004
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
