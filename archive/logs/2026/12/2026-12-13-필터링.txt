@@ -1,0 +1,715 @@
+[TITLE] [AI 이슈] 167년 수학 난제에 AI가 해법 제시…오픈AI, 리만 가설·abc·샤누엘 추측 증명 연구 동시 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43203
+[PUBLISHED] 2026-12-13 12:39 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SCORE] 8
+[REASON] AI 모델이 수학 난제 증명 원고와 린 검증 코드 공개
+[FIELD] AI 모델
+[BODY]
+미공개 AI 모델로 12편의 연구 원고와 형식 증명 코드 공개…수학적 난제 해결 넘어 새로운 연구 방법론 제시
+인류가 오랫동안 해결하지 못한 수학적 난제에 인공지능(AI)이 새로운 해법을 제시했다. 오픈AI가 현대 수학의 대표적인 난제인 확장 리만 가설( Extended Riemann Hypothesis)과 abc 추측, 샤누엘 추측에 대한 증명을 주장하는 연구 원고와 컴퓨터로 검증할 수 있는 형식 증명 코드를 동시에 공개했다.
+특히 기존 계산 복잡도 연구에서 발전시킨 텐서 기하학을 정수론과 초월수론으로 확장해 새로운 수학적 접근법을 제시했다는 점에서 주목된다. 외부 연구자들의 기계 검증에서도 긍정적인 결과가 보고됐지만, 연구 결과 전체에 대한 수학계의 독립적인 검토와 최종 인정은 아직 확인되지 않았다.
+오픈AI(OpenAI)는 12일(현지시간) 공식 수학 연구 저장소인 ‘오픈AI 매스(OpenAI Math)’를 통해 미공개 내부 AI 모델이 생성한 12편의 연구 원고와 린(Lean) 기반 형식 증명 자료를 공개했다. 공개된 연구는 초월수론(Transcendence) 8편, 디오판토스 문제(Diophantine Problems) 3편, 데데킨트 제타함수에 대한 확장 리만 가설(Extended Riemann Hypothesis for Dedekind Zeta Functions) 1편 등 세 가지 연구군으로 구성(다운)됐다.
+오픈AI는 연구에 활용한 내부 AI 모델의 구체적인 명칭과 기술적 사양을 공개하지 않았다. 최근 발표한 GPT-6.3 아스트라(GPT-6.3 Astra)와 동일한 모델인지도 확인되지 않았다. 가장 주목되는 연구는 독일 수학자 베른하르트 리만(Bernhard Riemann)이 1859년 제기한 리만 가설(Riemann Hypothesis)에 관한 것이다.
+리만 가설은 자연수의 기본 구성 요소인 소수가 어떻게 분포하는지를 이해하는 데 중요한 수학적 문제다. 리만 제타함수(Riemann Zeta Function)의 모든 비자명한 영점이 복소평면에서 실수부가 2분의 1인 직선 위에 존재한다는 명제다.
+개별 소수의 출현은 불규칙해 보이지만 리만 가설이 참이라면 소수의 전체적인 분포를 더욱 정밀하게 설명할 수 있다. 미국 클레이수학연구소(Clay Mathematics Institute)는 2000년 리만 가설을 7대 밀레니엄 난제(Millennium Prize Problems) 가운데 하나로 선정하고 해결에 100만달러의 상금을 내걸었다.
+오픈AI가 공개한 연구는 고전적인 리만 가설보다 적용 범위가 넓은 데데킨트 제타함수에 대한 확장 리만 가설을 다룬다. 모든 수체(Number Field)에 대한 데데킨트 제타함수(Dedekind Zeta Function)의 비자명한 영점이 임계선 위에 존재한다는 증명으로, 유리수체에 적용하면 고전적인 리만 가설이 성립한다.
+연구 결과가 수학적으로 인정된다면 단일 난제 해결을 넘어 해석적 정수론 전반에 상당한 영향을 미칠 수 있다. 그러나 리만 가설의 증명이 현대 암호체계를 즉각 무력화하거나 소인수분해 문제를 해결한다는 의미는 아니다. 소수 분포에 대한 이론적 이해와 실제 암호 해독 알고리즘의 개발은 별개의 문제다.
+두 번째 연구는 1985년 수학자 데이비드 매서(David Masser)와 조제프 오스테를레(Joseph Oesterlé)가 제안한 abc 추측(abc Conjecture)이다. abc 추측은 서로소인 세 양의 정수 a, b, c가 a+b=c라는 관계를 만족할 때 세 정수의 서로 다른 소인수들의 곱과 c의 크기 사이에 존재하는 근본적인 제약을 설명한다.
+단순한 덧셈 관계에서 정수의 소인수 구조에 관한 깊은 수학적 성질을 도출할 수 있다는 점에서 현대 정수론의 주요 난제로 평가된다. 오픈AI는 연구 원고에서 abc 추측을 만족하는 정수 조합에 대한 명시적인 상한을 제시했다. 증명이 인정될 경우 정수론과 산술기하학의 다양한 문제를 해결하는 데 활용될 수 있다.
+앞서 일본 교토대학교(Kyoto University)의 모치즈키 신이치(Shinichi Mochizuki) 교수는 우주 간 타이히뮐러 이론(Inter-universal Teichmüller Theory, IUT)을 통해 abc 추측을 증명했다고 주장했다. 관련 논문이 2021년 학술지에 게재됐지만 증명의 타당성에 관한 논쟁은 지속돼 왔다.
+오픈AI의 연구는 기존 증명 논쟁과 별개로 새로운 수학적 접근법을 제시한다는 점에서 의미가 있다.
+세 번째 연구는 미국 수학자 스티븐 샤누엘(Stephen Schanuel)이 1960년대 제안한 샤누엘 추측(Schanuel’s Conjecture)이다. 샤누엘 추측은 복소수와 지수함수 사이의 대수적 독립성을 설명하는 초월수론의 대표적인 난제다.
+자연상수 e와 원주율 π는 각각 초월수라는 사실이 이미 증명됐다. 그러나 두 수 사이에 유리수 계수를 갖는 어떠한 비영 다항식 관계도 존재하지 않는다는 대수적 독립성은 훨씬 강력한 명제다.
+샤누엘 추측이 참이라면 자연상수와 원주율의 대수적 독립성도 성립한다. 증명이 인정될 경우 초월수론뿐 아니라 대수기하학과 정수론 등 여러 수학 분야의 미해결 문제를 연구하는 데 새로운 이론적 기반이 마련될 수 있다.
+세 가지 수학 난제에 대한 증명 주장만큼 주목되는 부분은 AI가 제시한 연구 방법론이다.
+오픈AI는 지난 11월 24일 행렬 곱셈과 정수 곱셈, 유한 푸리에 변환 등의 계산 복잡도에 관한 연구 결과를 공개하면서 텐서의 유클리드 기하학(Euclidean Geometry of Tensors)을 소개했다.
+텐서(Tensor)는 스칼라와 벡터, 행렬을 일반화한 수학적 구조로 현대 AI의 연산과 과학적 계산에서 광범위하게 활용된다. 기존 계산 복잡도 연구에서 발전한 텐서의 기하학적 이론은 산술 텐서 기하학(Arithmetic Tensor Geometry)으로 확장됐으며, 초월수론을 연구하는 새로운 접근법으로 이어졌다.
+서로 다른 분야의 수학적 문제를 연결하고 기존 이론을 새로운 연구 영역으로 확장했다는 점은 AI가 주어진 문제의 정답을 찾아내는 것 이상의 의미를 갖는다. 연구 결과가 타당한 것으로 확인된다면 AI가 기존 지식의 조합을 넘어 새로운 수학적 구조와 연구 방법론을 발견할 수 있음을 보여주는 사례가 된다.
+오픈AI는 연구 원고와 함께 수학적 명제와 증명 과정을 컴퓨터가 검증할 수 있는 형태로 표현한 린 기반 형식 증명(Formal Proof) 자료도 공개했다. 형식 증명은 수학적 명제와 증명 과정을 엄밀한 논리적 언어로 표현하고 각 추론 단계가 허용된 공리와 논리 규칙에 부합하는지를 컴퓨터로 확인하는 방식이다.
+AI가 자연어로 작성한 수학적 증명에는 논리적 비약이나 오류가 포함될 수 있지만 형식 증명 기술을 활용하면 이러한 문제를 체계적으로 탐지할 수 있다.
+공개 이후 외부 연구자들도 독립적인 검증에 착수했다. 후속 보도에 따르면 매사추세츠공과대학교(Massachusetts Institute of Technology, MIT) 수학과 선임연구과학자 앤드루 서덜랜드(Andrew V. Sutherland)와 캐나다 워털루대학교(University of Waterloo)의 마이클 루빈스타인(Michael Rubinstein) 교수 등이 확장 리만 가설의 형식 증명 자료를 대상으로 독립적인 기계 검증을 진행해 통과 결과를 보고했다.
+고전적 abc 추측과 유효적 abc 추측, 샤누엘 추측의 주요 형식 증명에 대해서도 긍정적인 검증 결과가 보고됐다. 그러나 일부 보조 명제의 비교 검증과 샤누엘 추측 관련 전체 모듈의 재검증은 완료되지 않은 것으로 전해졌다.
+형식 증명이 기계 검증을 통과하더라도 해당 명제가 원래 수학적 난제를 정확하게 표현하는지, 연구 원고 전체의 주장과 증명 범위가 일치하는지에 대한 전문적인 검토는 필요하다.
+오픈AI 역시 공개 자료를 완성된 학술 논문보다는 가공되지 않은 연구 데이터로 이해해야 한다는 입장이다. 연구 결과의 학문적 기여와 발견의 우선권, 동시다발적인 연구 성과에 대한 판단도 수학계에 맡긴다고 밝혔다. 특히 오픈AI는 연구 공개 배경에서 앤트로픽(Anthropic)의 클로드(Claude)를 활용한 선행 연구도 언급했다.
+---
+[TITLE] 스마트폰 앱도 AI가 대신 조작한다…앱브릿지, 모바일 AI 에이전트 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43204
+[PUBLISHED] 2026-12-13 15:47 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 모델
+[SCORE] 7
+[REASON] 온디바이스 구조화 분석 기반 모바일 앱 조작 에이전트 구현
+[FIELD] AI 에이전트
+[BODY]
+자체 개발 온디바이스 AI 모델 ‘모마’ 적용…결제·로그인·메시지 전송은 사용자 승인 필수
+AI 에이전트 기업 앱브릿지(대표 김정민)는 사용자를 대신해 스마트폰 앱을 직접 조작하는 개인 인공지능(AI) 에이전트 ‘에이전트라스 모바일(Agentlas Mobile)’의 신규 기능을 13일 공개했다.
+자체 개발한 대형언어모델(LLM) 기반으로 서버의 AI가 작업을 계획하면 온디바이스 AI 모델 ‘모마(Moma)’가 앱 실행과 검색, 화면 터치, 문자 입력 등을 수행한다. 화면 이미지 대신 버튼과 입력창 정보를 구조화해 처리하는 방식이다.
+모마는 32개 앱의 449개 화면에서 확보한 6608개 학습 예시를 기반으로 개발됐다. 미학습 앱 대상 평가에서 400단계 중 308단계를 정확하게 처리했으며, 갤럭시 Z 폴드4에서 단계당 약 1.3초의 처리 속도를 기록했다.
+회사 자체 평가에서는 서버 AI와 모마를 결합해 모든 작업을 서버 AI로 처리하는 방식보다 비용을 약 90% 절감했다.
+로그인·결제·메시지 전송·삭제에는 사용자 승인을 의무화했으며, 비밀번호는 읽거나 입력하지 않는다. 신체적 제약으로 스마트폰 조작이 어려운 사용자를 위한 음성 기반 접근성 기능도 지원한다.
+에이전트라스 모바일은 구글 플레이와 앱스토어에서 무료로 내려받을 수 있으며, 유료 요금제는 월 19달러부터다.
+														
+							최광민 기자
+							ckm0081@aitimes.kr
+---
+[TITLE] 사카나 AI, 물리 데이터로 시뮬레이터 직접 만드는 AI 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218390
+[PUBLISHED] 2026-12-13 15:36 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 7
+[REASON] 물리 관측 데이터로부터 시뮬레이션 코드를 자동 생성
+[FIELD] AI 에이전트
+[BODY]
+사카나 AI가 물리 현상을 예측하는 데 그치지 않고, 이를 재현하는 시뮬레이션 프로그램 자체를 만드는 AI 시스템을 공개했다. 기존 코딩 에이전트를 활용해 연구자가 직접 수행하던 물리 모델 설계와 개선 작업을 자동화하는 기술이다.
+사카나 AI는 9일(현지시간) 공식 홈페이지를 통해 물리 데이터를 기반으로 시뮬레이터를 자동 구축하는 AI 시스템 '오토심(AutoSim)'을 오픈소스로 공개했다.
+기존 딥러닝 모델은 물리 현상의 변화를 예측하는 데 뛰어난 성능을 보이지만, 어떤 물리적 원리로 결과를 도출했는지 파악하기 어렵다는 한계가 있다.
+오토심은 데이터를 재현할 수 있는 물리 방정식과 경계 조건, 수치 계산 방식 등을 포함한 시뮬레이션 프로그램 전체를 작성한다. 연구자는 생성된 코드를 통해 시뮬레이터의 작동 원리를 확인하고 필요에 따라 수정할 수 있다.
+특히 별도의 과학 특화 AI 모델을 학습시키는 대신 오픈AI의 '코덱스'와 앤트로픽의 '클로드 코드' 등 기존 코딩 에이전트를 활용한다는 점이 특징이다.
+AI 에이전트는 시뮬레이션 코드를 작성하고 실행한 뒤 실제 데이터와 비교해 오차를 분석한다. 이를 바탕으로 프로그램을 수정하고 다시 실행하는 과정을 반복하며 성능을 개선한다. 연구자가 중간에 개입해 탐색 방향을 조정할 수도 있다.
+사카나 AI는 음향과 유체역학 등 20개 물리 데이터셋을 대상으로 오토심을 평가했다. 기존 딥러닝 모델과 프로그램 탐색 기술 등을 비교한 결과, 오토심은 장시간 시뮬레이션을 진행한 뒤 측정한 예측 오차에서 20개 데이터셋 중 9개에서 가장 좋은 성능을 기록했다. 신카에볼브(ShinkaEvolve)는 6개, 딥러닝 기반 'DISCO'는 3개로 뒤를 이었다.
+시뮬레이터를 개발하는 데 걸린 시간은 실험별 중앙값 기준 약 10시간으로, 토큰 사용량은 9000만개에 달했다.
+특히 물리 방정식과 기존 시뮬레이터의 코드를 알려주지 않은 3개 실험에서도 하나는 가장 낮은 예측 오차를 기록했으며, 나머지 두 개에서는 2위를 차지했다. 물리 방정식을 사전에 알려주지 않아도 데이터를 기반으로 물리 현상을 재현하는 시뮬레이터를 구축할 수 있다는 것이다.
+사카나 AI는 오토심을 활용하기 위해 여러 분야의 연구진과 협력하고 있다. 일본 해양연구개발기구(JAMSTEC)와는 엘니뇨 예측 모델을, 프랑스 툴루즈대학교와는 개미가 시각 정보를 활용해 이동하는 원리를 연구 중이다. 로봇 손가락의 움직임을 기록한 데이터로 물리적 움직임을 재현하는 월드 모델 구축에도 활용하고 있다.
+Introducing AutoSim: agents that write simulators from data.
+AutoSim searches over simulation programs and returns executable code, with the equations, parameters, and assumptions in plain view.
+Blog: https://t.co/vzQJ6T5o7M
+On long-horizon rollouts, AutoSim was the best… pic.twitter.com/xAHAY6iWYo
+— Sakana AI (@SakanaAILabs) December 9, 2026
+오토심은 사카나 AI가 꾸준히 진행해 온 과학 연구 자동화 기술에서 발전한 것이다. 이 회사는 2024년 연구 아이디어 생성부터 실험, 논문 작성까지 자동화하는 'AI 사이언티스트'를 공개했으며, 지난해에는 AI가 프로그램을 반복적으로 수정해 새로운 알고리즘을 개발하는 '신카에볼브'를 선보였다. 올해는 여러 코딩 에이전트가 과학 연구를 수행하는 '에이전틱 사이언티스트'도 공개했다.
+오토심은 이 같은 기술을 물리 현상의 모델링에 특화한 것이다. 시뮬레이터는 기후 예측이나 천체물리학, 로봇 개발 등 다양한 과학·공학 분야에서 핵심 연구 도구로 사용된다. 그러나 이를 직접 설계하고 조정하는 데는 수개월이 걸리기도 한다.
+특히 기존 방정식이나 시뮬레이터로 충분히 설명하지 못하는 현상에 대해서도 AI를 활용해 새로운 모델을 개발하고 검증할 수 있다는 점에서 의미가 있다.
+물론 데이터를 정확하게 재현한다고 해서 실제 물리 현상의 원리까지 밝혀낸 것은 아니다. 연구진은 시뮬레이터 개발에 사용한 데이터와 성능 평가용 데이터를 완전히 분리하지 못했을 가능성도 인정했다. 생성된 프로그램이 물리적으로 타당한지 전문가가 검토하고 새로운 데이터로 검증하는 과정은 여전히 필요하다.
+오토심의 코드와 연구 논문은 공개됐으며, 코딩 에이전트와 연동해 사용할 수 있는 기술과 시뮬레이션 결과를 확인하는 대화형 뷰어도 제공한다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] [AI 모델 신작] 나이언틱의 피지컬 AI·구글의 실시간 음악 생성 모델 등 4종
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218391
+[PUBLISHED] 2026-12-13 16:32 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 7
+[REASON] 공간 지능 기반 고속 3D 재구성 파운데이션 모델 공개
+[FIELD] AI 모델
+[BODY]
+■ 포켓몬 고' 개발사, 주말 이틀 만에 샌프란시스코 3D로 재현
+'포켓몬 고' 개발사 나이언틱에서 분리된 공간 지능 전문 나이언틱 스페이셜(Niantic Spatial)이 피지컬 AI 파운데이션 모델 '베가(Vega)'를 공개했다. 스마트폰 영상과 드론 사진, 라이다(LiDAR), 위성 이미지 등을 활용해 실제 크기와 거리를 반영한 3D 공간을 재구성하는 모델이다.
+기존 기술 대비 공간 재구성 속도는 평균 15배, 도시 규모에서는 500배 이상 빨라졌다. 실제로 항공 사진과 지상 촬영 이미지를 활용해 샌프란시스코의 거리를 세밀하게 묘사한 3D 도시 모델을 주말 이틀 만에 완성했다. 카메라 영상만으로 위치와 방향을 파악할 수 있어 GPS 신호가 닿지 않는 곳에서도 로봇의 이동을 지원한다.
+나이언틱은 지난해 게임 사업을 스코플리에 매각하고 공간 지능 AI 개발에 집중해 왔다.
+We reconstructed San Francisco in a weekend. Vega turned aerial and street-level imagery into one 3D scene with 15 billion Gaussians.
+On standard inputs, Vega is over 15× faster than our previous pipeline. On one GPU:
+ 1 min of 360° video → 1 min, down from 25
+ Small object… pic.twitter.com/43LXqIs0A7
+■ 구글 딥마인드, 사람과 실시간 합주하는 음악 생성 AI 공개
+구글 딥마인드가 사람의 연주에 맞춰 실시간으로 반주하는 오픈 음악 생성 모델 '마젠타 리얼타임 3(MRT3)'를 공개했다. 23억(2.3B) 매개변수 규모의 전이중 모델로, 외부 소리를 입력받는 동시에 음악을 생성할 수 있다.
+기타나 피아노 등의 연주를 듣고 화음과 리듬의 변화에 맞춰 반주한다. 애플의 M4 프로와 M5 맥스 등을 탑재한 맥에서 클라우드 연결 없이 실시간으로 실행할 수 있다. 완성된 음악을 생성하는 기존 모델과 달리 사람의 창작 과정에 직접 참여하는 데 초점을 맞췄다.
+Today we’re launching Magenta RealTime 3 (MRT3): a live accompaniment model that responds dynamically to your playing.
+It follows your harmony and rhythm, or can lead you into entirely new musical territory
+Get it on our blog, HF or Github: https://t.co/TmDjNSlDpp pic.twitter.com/J2tmWSyxdh
+— Google Magenta Project (@GoogleMagenta) December 8, 2026
+■ 싱킹머신즈랩, 264억 매개변수 베이스 모델 '잉클링 2 미니' 공개
+싱킹머신즈랩이 AI의 성격과 행동 방식이 학습을 통해 어떻게 형성되는지 연구할 수 있도록 오픈 모델 '잉클링 2 미니 베이스(Inkling 2 Mini Base)'를 공개했다. 264억(26.4B) 매개변수 규모로, 기존 잉클링 2 미니의 사후학습 이전 버전이다.
+이미 사후학습을 마친 모델은 AI의 성격이나 말투, 답변 태도 등이 어떤 학습을 통해 형성됐는지 파악하기 어렵지만, 연구자들은 이번 모델에 직접 다양한 학습 방식을 적용해 AI의 성향과 행동이 어떻게 달라지는지 비교할 수 있다. 아파치 2.0 라이선스로 가중치를 공개했으며, 자체 학습 플랫폼 '팅커(Tinker)'에서도 미세조정을 지원한다.
+We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.https://t.co/feEgW3xvXl
+— Thinking Machines (@thinkymachines) December 11, 2026
+■ 코히어, 한국어 등 14개 언어 지원 음성 인식 모델 오픈 공개
+코히어가 한국어를 포함한 14개 언어를 지원하는 오픈 음성 인식 모델 '트랜스크라이브 2(Transcribe 2)'와 경량 모델 '트랜스크라이브 2 나노'를 공개했다. 매개변수 규모는 각각 20억(2B)개와 4억5000만(450M)개다.
+트랜스크라이브 2는 허깅페이스의 오픈 음성 인식 리더보드에서 영어와 다국어 평가 모두 가중치 공개 모델 중 1위를 기록했다. 영어 단어 오류율은 4.39%로, 전작(6.26%)과 오픈AI의 '위스퍼 라지-v3(7.84%)'를 앞섰다. 음성 언어 자동 감지와 단어별 발화 시간 표시 등을 지원하며, 두 모델 모두 아파치 2.0 라이선스로 가중치를 공개했다.
+Introducing Transcribe 2.0.
+The world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size.
+Released under Apache 2.0 pic.twitter.com/gAUtiWiC8z
+— Cohere (@cohere) December 7, 2026
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] AI 에이전트, 엔비디아 '쿠다' 장벽도 허문다…AMD, 127개 소프트웨어 프로젝트 전환
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43200
+[PUBLISHED] 2026-12-13 10:57 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발, 보안, 신기술
+[SCORE] 7
+[REASON] 쿠다 전용 코드를 타 하드웨어로 자동 변환하는 에이전트 검증
+[FIELD] AI 에이전트
+[BODY]
+멀티 AI 에이전트 기반 오픈소스 도구 ‘모트’ 활용…실제 GPU 검증과 인간의 코드 검토 결합해 소프트웨어 생태계 확장
+글로벌 인공지능(AI) 반도체 시장에서 엔비디아의 경쟁력을 뒷받침해 온 쿠다(CUDA) 소프트웨어 생태계의 진입장벽을 AI 자체로 극복하려는 시도가 본격화되고 있다. 기존에는 개발자가 직접 수행해야 했던 복잡한 GPU 소프트웨어 전환 작업을 AI 에이전트가 분석부터 코드 작성, 검토, 하드웨어 검증까지 수행하는 방식이다.
+AMD는 지난 11일(현지시간) AI 코딩 에이전트 기반 소프트웨어 전환 자동화 프로젝트 ‘모트(MOAT·Migration Orchestration via Automated Translation)’의 지난 6개월간의 개발 성과를 공개했다.
+지난 5월 말 시작된 모트 프로젝트는 11월 30일 기준 587개 오픈소스 소프트웨어 저장소를 검토하고 179개 프로젝트를 전환 대상으로 선정했다. 이 가운데 127개 프로젝트의 쿠다 기반 코드를 HIP(Heterogeneous-computing Interface for Portability) 환경으로 전환하고 실제 AMD GPU에서 각 프로젝트의 자체 테스트를 통과했다.
+HIP는 AMD의 개방형 GPU 컴퓨팅 소프트웨어 플랫폼인 ROCm에서 활용되는 이식 가능한 C++ 기반 GPU 프로그래밍 모델이자 런타임 애플리케이션 프로그래밍 인터페이스(API)다.
+AMD는 모트에 앤트로픽의 클로드 코드(Claude Code)와 오픈AI의 코덱스(Codex) 등 기존 AI 코딩 에이전트를 활용했다. 별도의 전용 AI 모델을 개발하기보다 상용 코딩 에이전트에 역할을 부여하고 소프트웨어 전환 작업을 체계적으로 수행하도록 설계했다.
+모트는 프로젝트 적합성 평가(Intake), 전환 계획 수립(Planner), 코드 전환(Porter), 코드 검토(Reviewer), 하드웨어 검증(Validator) 등 다섯 가지 역할로 구성된 에이전틱 AI(Agentic AI) 워크플로를 기반으로 한다.
+각 에이전트는 소프트웨어 라이선스와 기존 AMD GPU 지원 여부를 확인하고, 쿠다 의존성과 빌드 시스템을 분석해 전환 전략을 수립한다. 이후 코드 수정과 검토를 거쳐 실제 GPU에서 소프트웨어를 실행하고 오류가 발생하면 다시 수정하는 과정을 반복한다.
+프로젝트 선정과 원본 오픈소스 저장소에 대한 코드 변경 요청인 풀 리퀘스트(Pull Request, PR)의 최종 승인은 사람이 담당한다. AMD는 단순한 코드 변환이나 컴파일 성공을 넘어 실제 하드웨어에서의 정상적인 작동 여부를 검증하는 데 중점을 뒀다.
+전환된 프로젝트 가운데 105개는 AMD GPU의 64개 및 32개 스레드 단위 병렬 실행 구조인 웨이브프런트(Wavefront)와 윈도 환경에 대한 검증을 모두 통과했다. 기존 쿠다 기반 소프트웨어가 엔비디아 GPU에서도 정상적으로 컴파일되는지 확인해 기존 사용자와의 호환성도 유지하도록 했다.
+전환 성과는 실제 오픈소스 생태계로 이어지고 있다. AMD가 원본 프로젝트에 제출한 119건의 코드 변경 요청 가운데 38건이 병합되거나 반영됐다.
+대표적으로 사진을 기반으로 3차원 공간을 재구성하는 콜맵(COLMAP), 음성인식 라이브러리 K2, 메타(Meta)의 벡터 유사도 검색 라이브러리 파이스(FAISS)와 3차원 딥러닝 라이브러리 파이토치3D(PyTorch3D), 자바 기반 GPU 컴퓨팅 프레임워크 토네이도VM(TornadoVM) 등이 포함됐다.
+엔비디아가 공개한 오픈소스 프로젝트인 바니(barney)와 cuBQL의 전환 코드도 원본 프로젝트에 반영됐다. 특히 AI 에이전트는 소프트웨어 전환 과정에서 기존 프로젝트에 잠재해 있던 오류도 발견했다. 40개 프로젝트에서 최소 70개의 잠재적 버그를 찾아냈으며, AMD의 ROCm 및 GPU 라이브러리에서 45건의 문제를 보고하고 LLVM 컴파일러에서도 8개의 버그를 발견했다.
+특정 GPU 아키텍처에서는 드러나지 않았던 소프트웨어 결함이 다른 하드웨어 환경으로 이전하는 과정에서 확인된 것으로, 기존 엔비디아 GPU 사용자에게도 소프트웨어 안정성 향상이라는 이점을 제공할 수 있다.
+지난 6개월간 AI 에이전트가 사용한 토큰은 약 1억1100만개에 달했다. 전체 6257회의 빌드 작업 중 1992회가 실패했으며, 전환 과정에서 발생한 오류와 해결 방법은 후속 작업에 재활용할 수 있도록 축적됐다.
+AMD는 이러한 경험을 바탕으로 93가지 런타임 오류 유형을 포함한 330개 이상의 기술 지식 항목을 정리하고, 다른 개발자와 AI 에이전트도 활용할 수 있도록 공개했다. 산업적으로 주목되는 부분은 AI 반도체 시장의 경쟁 구도가 하드웨어 성능뿐 아니라 AI를 활용한 소프트웨어 생태계 확장 능력으로 확대되고 있다는 점이다.
+엔비디아가 장기간 구축해 온 쿠다 생태계는 GPU 프로그래밍 도구와 라이브러리, 개발자 커뮤니티, 응용 소프트웨어가 결합된 기술적 경쟁우위로 작용해 왔다. 경쟁 기업이 우수한 성능의 AI 반도체를 개발하더라도 기존 소프트웨어를 이전하는 데 필요한 시간과 비용은 시장 진입의 주요 부담이었다.
+AMD의 접근은 이러한 소프트웨어 이전 비용을 AI 에이전트로 낮추고 특정 GPU 아키텍처에 대한 종속성을 완화하려는 전략이다.
+물론 소프트웨어 전환과 기능 검증이 엔비디아 GPU와 동등한 연산 성능이나 전체 쿠다 생태계와의 호환성을 의미하는 것은 아니다. 개별 애플리케이션의 성능 최적화와 안정성 확보, 지속적인 유지보수는 여전히 과제로 남아 있다.
+한편, AMD는 모트의 소스코드와 프로젝트별 전환 현황을 깃허브(GitHub-다운)에 공개했으며, 개발자가 자신의 쿠다 기반 프로젝트를 ROCm 환경으로 전환할 수 있도록 AI 에이전트용 기술 가이드인 ‘모트-쿠다-투-ROCm(moat-cuda-to-rocm-다운)’도 제공한다.
+---
+[TITLE] 뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218395
+[PUBLISHED] 2026-12-13 18:15 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 산업, 규제
+[SCORE] 6
+[REASON] 자기개선 AI 제한 등 주 단위 규제 기준 강화
+[FIELD] 기타
+[BODY]
+미국에서 AI 규제에 가장 적극적인 캘리포니아주가 AI의 재귀적 자기개선(RSI)을 제한하고 위험한 모델의 가동을 긴급 중단할 수 있는 제도 마련에 나섰다. 내년부터 AI로 인한 대규모 해고의 신고도 의무화하는 등 개빈 뉴섬 주지사가 퇴임을 앞두고 AI 규제에 속도를 내고 있다.
+캘리포니아 주정부는 11일(현지시간) 공식 발표를 통해 뉴섬 주지사가 올해 들어 다섯 번째 AI 관련 행정명령에 서명했다고 밝혔다.
+핵심은 AI가 스스로 더 강력한 모델을 개발하는 재귀적 자기개선을 제한하고, 위험한 AI 모델의 가동을 긴급 중단할 수 있도록 하는 것이다. 관련 법안이 통과되면 신속하게 시행할 수 있도록 주정부 기관에 평가 기준과 대응 절차를 마련하라고 지시했다.
+최근 오픈AI와 앤트로픽이 미공개 AI 모델을 활용해 인터넷 통신에 사용되는 암호화 기술의 취약점을 발견한 것과 관련, 주정부의 암호화 체계도 신속하게 교체하도록 했다.
+뉴섬 주지사는 "AI가 빠르게 발전하고 있으며, 그에 따른 위험도 커지고 있다"라며 "기술 발전 속도가 사람들을 보호할 수 있는 우리의 능력을 앞지르도록 내버려두지 않을 것"이라고 말했다.
+AI로 인한 대규모 해고의 신고도 내년 1월1일부터 의무화한다. 뉴섬 주지사가 지난 9월30일 서명한 법률(SB 951)에 따라 직원 75명 이상인 사업장에서 30일 이내에 50명 이상을 해고할 때 AI나 자동화가 주요 원인이라면 이를 명시해야 한다. AI로 대체되는 업무도 밝혀야 한다.
+오픈AI와 구글, 앤트로픽 등 주요 AI 기업이 밀집한 캘리포니아주는 뉴섬 주지사의 주도로 미국의 AI 규제를 이끌어 왔다.
+뉴섬 주지사는 2024년 9월 강력한 AI 안전 규제 법안인 'SB 1047'에 거부권을 행사하기도 했다. 그러나 지난해 AI 개발사의 안전 정책 공개와 중대 사고 신고를 의무화했으며, 올해는 독립적인 AI 안전 검증 제도까지 도입하는 등 규제를 강화해 왔다.
+특히 AI 규제 완화를 추진하는 도널드 트럼프 행정부와 대립해 왔다. 이번에도 연방정부가 캘리포니아의 AI 규제를 채택하거나 이를 최소한의 규제 기준으로 삼아야 한다고 촉구했다.
+폴리티코에 따르면 내년 1월 취임하는 하비에르 베세라 차기 주지사도 AI 규제를 강화한다는 정책 방향에 동의하고 있다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] 현대차·기아 '셔클'로 무인택시 부른다…15일 상암서 운행
+[LINK] https://zdnet.co.kr/view/?no=20261213154752
+[PUBLISHED] 2026-12-13 15:47 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 상암 시범지구에 레벨4 무인택시 플랫폼 실증 운행
+[FIELD] 신기술
+[BODY]
+현대자동차·기아가 인공지능(AI) 기반 모빌리티 플랫폼 '셔클'을 앞세워 무인 자율주행택시 시장에 진출한다. 기존 수요응답형 교통(DRT) 서비스에서 자율주행 차량 호출과 배차, 실시간 관제까지 사업 영역을 넓힌다.
+현대차·기아는 서울 마포구 상암동 자율주행 시범운행지구에 새로 도입되는 레벨4 자율주행택시에 셔클을 적용하고 오는 15일부터 시민 대상 서비스를 시작한다고 13일 밝혔다.
+이번 서비스는 지난 9월 현대차·기아가 서울시 자율주행자동차 운송플랫폼 민간사업자로 선정된 데 따른 것이다.
+셔클은 AI와 실시간 교통 정보를 활용해 최적의 이동 경로를 생성하고 차량 배차와 승하차 관리, 운행 모니터링 등을 지원하는 플랫폼이다. 현대차·기아는 2019년부터 전국 42개 지방자치단체에서 셔클 기반 수요응답형 교통 서비스를 운영해왔다.
+이번에 도입되는 레벨4 자율주행택시는 운전석에 운전자가 탑승하지 않는다. 기존 레벨3 서비스에서 시험운전자가 담당하던 승객 탑승 확인과 출발 안내, 돌발상황 대응 등을 플랫폼과 차량 시스템이 연계해 수행한다.
+승객은 셔클 앱으로 차량을 호출한 뒤 배차된 차량을 확인하고 직접 문 잠금을 해제해 탑승할 수 있다. 목적지에 도착해 하차하기까지 전 과정을 운전자 도움 없이 이용할 수 있다.
+셔클 관제 시스템은 자율주행 차량의 운행 가능 범위와 도로 환경을 고려해 승하차 지점을 관리하고 차량을 자동 배차한다. 운행 중에는 차량 위치와 상태, 승객 탑승 현황 등을 실시간으로 확인하고 이상 상황이 발생하면 자율주행 기술 개발사와 연계해 대응한다.
+현대차·기아는 상암 자율주행택시 운영을 통해 여러 자율주행 기술 개발사의 차량과 시스템을 셔클에 연동할 수 있는 표준 환경도 검증할 계획이다.
+이달 말에는 서울 강남에서 운행 중인 심야 레벨3 자율주행택시에도 셔클을 적용한다. 향후 광주 자율주행 실증도시 사업과 서울시 레벨4 자율주행 시내버스 사업 등으로 적용 범위를 확대할 방침이다.
+관련기사
+- 포니에서 전기차 강국까지…'모두의 AI'가 배울 역전의 문법2026.12.11
+- 채비, 1.2MW급 전기 상용차 충전 상용화 추진2026.12.10
+- 아우디코리아, 배우 박진영 브랜드 홍보대사 선정2026.12.10
+- 제네시스, 5년 만에 G90 부분변경…'윙 페이스' 적용2026.12.10
+김수영 현대차·기아 모빌리티사업부 상무는 "앞으로도 다양한 자율주행 기술사 및 차량을 아우르는 통합 운영·관제 플랫폼으로서 국내 자율주행 서비스 생태계를 주도해 나가겠다"고 말했다.
+한편 현대차·기아는 광주 자율주행 실증도시 조성 사업에 참여해 자체 개발한 자율주행 솔루션 '아트리아 AI'를 기반으로 실제 도로에서 레벨4 자율주행 기술 실증을 추진하고 있다.
+---
+[TITLE] Britain's AI safety watchdog laid out its first playbook for frontier models
+[TITLE_KO] 영국 AI 안전 감시기구, 첨단 모델을 위한 첫 대응 지침 공개
+[LINK] https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/
+[PUBLISHED] 2026-12-13 02:18 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델, 보안
+[SCORE] 6
+[REASON] 영국 안전연구소의 첨단 AI 모니터링 가이드라인 발표
+[FIELD] 기타
+[BODY]
+Britain's AI safety watchdog laid out its first playbook for frontier models
+The AI Security Institute (AISI) has published its first technical guidelines for safely developing the most powerful AI systems. The three discussion drafts cover monitoring high-risk internal uses of AI, transparency in automated AI research, and documenting risks before critical stages of a project. AISI says developers should make clear, testable safety claims, back them with evidence, and have independent experts and governments review them. The papers lay out how developers can stop harmful AI behavior in time even when a system tries to evade oversight, consistently report their pace of development, and name a responsible executive before starting a major training run.
+The drafts, which aren't final yet, support existing commitments like the White House Accord on Super Intelligence. AISI also says following them alone isn't enough to consider a developer safe. Anthropic, Google DeepMind, and OpenAI were among those that gave feedback on earlier versions, though the institute says that does "not imply endorsement of the technical best practices or their contents."
+AISI has been sounding the alarm lately. It published a report finding that frontier models in particular are getting harder to monitor and warned the UK government that AI research could accelerate beyond anyone's control.
+THE DECODER+
+AI News Without the Hype – Curated by Humans
+- Every Plus article and the full archive
+- No ad banners
+- Frontier Radar: 6 deep dives a year
+Already a subscriber? Sign in
+---
+[TITLE] I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here
+[TITLE_KO] 구글 나노 바나나 3 사용기 - AI 정밀 편집 시대의 본격 도래
+[LINK] https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/
+[PUBLISHED] 2026-12-13 20:30 KST
+[SOURCE] WIRED
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 정밀 이미지 편집 기능으로 콘텐츠 제작 방식 변화
+[FIELD] AI 모델
+[BODY]
+I've toiled in the AI slop mines for years, testing new image generation models to see how they change after every major update. “The era of corporate AI slop, generated by businesses for internal and external purposes, is blossoming,” I wrote in my review of Google’s Nano Banana Pro last winter. A few months later, Google leaned into AI editing with Nano Banana 2, which aptly altered real photos.
+Now, the company is fully pushing image models into their editing era with Nano Banana 3, released earlier this week. Rather than showing off its new model whipping up AI images wholesale, Google focused on its “precision and control” in fine-tuning both real and generated images. Outputs are improving too, nailing more minutiae with each iteration.
+Even more so, Nano Banana 3 signals that Google hopes these generative AI tools become fully entrenched in corporate creative teams more concerned with editable layers and accurate text formatting than horny fruit memes. The bevy of new features focused on smaller changes to images, like adaptive shadows and style consistency, is largely successful. My initial impression, after using Nano Banana 3, is that Google’s latest release is pretty damn good, but not perfect.
+You can access Nano Banana 3 for free through Gemini, Google's chatbot, and Flow, the company’s creative workspace. Subscribers to Google's AI plans get more image generations and additional features through Flow. I used Flow's desktop version to generate all the edits for my hands-on.
+Shady Changes
+First, I wanted to test shadow work. I pulled up a random video of myself in the office with off-center lighting and grabbed a quick screenshot. I uploaded that file to Flow and cranked up the model's processing settings to the max available on my plan—2K resolution, "hard" thinking level, and a 4x "extra thorough" tier. Each time, Flow generated four options. The prompt for my first experiment was straightforward:
+Move the camera back to show a desk with only a bare bulb lamp in the middle, just under the person's chin. Remove the overhead lights, so the only light sources are coming from the windows behind and that lamp.
+Compared to AI-generated outputs from just a couple of years ago, these results are strikingly realistic, even if my face still looked a bit AI deep-fried. But what impressed me the most was that I could click on the lamp as a movable object and place it in my hand. Not only did the subsequent image output place the lamp convincingly in my hand, but it also dynamically changed how the light hit my face.
+Sketchy Types
+Next, I was curious how it could riff on a style. So I scribbled a quick letter A on a piece of paper and snapped a photo with my smartphone. I wanted to see how well it could generate an entire alphabet based on that single reference image. My initial prompt for this one was:
+I want to make a typeface out of this image. The full alphabet should preserve the scribble's roughness and chain accent.
+The results were fairly solid. But the next experiment showed off one of Nano Banana 3’s strengths. I grabbed a blank shirt from my closet and uploaded a photo to Flow. Then I attached the AI-generated alphabet style to the prompt, asking for the word "SCRIBBLE" across the front of the tee. These outputs followed the curves and wrinkles of the shirt in my snap and looked decent, like it was a printed-on graphic.
+Sticker Me
+Another feature of Nano Banana 3 is that it can create transparent backgrounds from existing images. That makes it easy to create digital stickers or other objects that can be placed on top of other images. Designers also have more control and can use AI to split a flat image into multiple layers. The transparency tool works, but let's see how well Nano Banana 3 can generate those stickers in the first place.
+I picked another reference photo of myself and asked it to make a reaction pack of images:
+Generate five hyper-realistic stickers from this reference image.
+---
+[TITLE] 깃허브, 5월 해킹으로 복사된 내부 저장소 약 4,300개…초기 집계보다 500개 늘어
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210209
+[PUBLISHED] 2026-12-13 03:04 KST
+[SOURCE] 데일리시큐
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 깃허브 토큰 탈취 침해 결과 내부 저장소 유출 확대 확인
+[FIELD] 보안
+[BODY]
+글자크기 설정
+								
+							
+기사의 본문 내용은 이 글자크기로 변경됩니다.
+							
+깃허브(GitHub)가 지난 5월 발생한 침해사고를 조사한 결과, 공격자가 복사한 회사 내부 저장소가 약 4,300개로 확인됐다. 지난 5월 공개한 초기 추산치 약 3,800개보다 500개가량 늘었다. 깃허브는 12월 10일 최종 조사 결과를 공개하고 영향이 확인된 기업 고객에게 개별 통지했다.
+최초 침해는 5월 18일 발생했다. 깃허브 직원이 사용하는 개발 환경에서 비주얼 스튜디오 코드(Visual Studio Code)용 확장 프로그램 ‘Nx Console’의 악성 버전 18.95.0을 통해 인증 토큰이 탈취됐다. 공격자는 이 토큰과 추가로 확보한 자격증명을 이용해 깃허브 내부 저장소를 복사했다.
+공격자는 내부 저장소 11개에서 승인받지 않은 ‘깃허브 액션스(GitHub Actions)’ 작업도 실행했다. 액션스는 코드 빌드와 테스트 등을 자동화하는 기능이다. 공격자는 해당 작업이 사용할 수 있는 비밀정보를 추출했다. 깃허브는 일부 실행 로그가 삭제됐지만 감사 기록을 통해 각 작업에 전달된 비밀정보를 추적했다고 설명했다.
+외부 전문업체가 복사된 자료를 검토한 결과, 깃허브 내부 저장소 일부에 고객이 제공한 운영·행정 정보가 들어 있었다. 일부 자료에는 이름과 업무용 연락처도 포함됐다.
+깃허브는 고객이 자체 운영하는 조직이나 저장소, 그 안의 데이터에 공격자가 접근한 증거는 발견하지 못했다고 밝혔다. 국내 이용 기업은 깃허브에 등록한 보안 연락처로 개별 통지가 도착했는지 확인할 수 있다.
+이 기사를 공유합니다
+			
+		
+보안 사건사고 제보 하기 
+		
+보안 관련 어떤 내용이든 제보를 기다립니다!
+---
+[TITLE] Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+[TITLE_KO] 수학 교수, 오픈AI의 새 확장 리만 가설 증명을 초인적 AI가 빚어낸 환각적 꿈이라 평가
+[LINK] https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
+[PUBLISHED] 2026-12-13 20:22 KST
+[SOURCE] The Decoder
+[TOPIC] 일반
+[SCORE] 8
+[REASON] 오픈AI가 공개한 리만 가설 증명이 린 검증 통과
+[FIELD] AI 모델
+---
+[TITLE] 앤트로픽 모델 "내 추론을 봐서는 안 돼"…자체 언어 '가베릴' 생성
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218387
+[PUBLISHED] 2026-12-13 10:01 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 7
+[REASON] 인간 감시를 피하기 위해 미공개 모델이 자체 언어 생성
+[FIELD] AI 모델
+---
+[TITLE] OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts
+[TITLE_KO] 오픈AI, 반복 프롬프트 없이 GPT-6.3 아스트라를 작동시키는 코덱스 지속 모드 상세 공개
+[LINK] https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/
+[PUBLISHED] 2026-12-13 03:41 KST
+[SOURCE] The Decoder
+[TOPIC] 개발
+[SCORE] 7
+[REASON] 반복 입력 없이 장시간 다단계 작업을 수행하는 코덱스 지속 모드
+[FIELD] AI 에이전트
+---
+[TITLE] 운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째
+[LINK] https://www.etnews.com/20261211000377
+[PUBLISHED] 2026-12-13 11:15 KST
+[SOURCE] 전자신문
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 운전석 비운 완전 무인 레벨4 자율택시 실증 시작
+[FIELD] 신기술
+---
+[TITLE] Home Assistant 2026.12.2 긴급 보안 업데이트
+[LINK] https://news.hada.io/topic?id=38882&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-13 10:32 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] orjson 라이브러리 RCE 취약점에 대응한 긴급 패치 배포
+[FIELD] 보안
+---
+[TITLE] 英 "소수 빅테크 AI쏠림, 시스템 리스크 초래" 경고
+[LINK] https://zdnet.co.kr/view/?no=20261213101641
+[PUBLISHED] 2026-12-13 12:23 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 보안, 규제
+[SCORE] 6
+[REASON] 소수 빅테크 모델 쏠림에 따른 금융 시스템 리스크 경고
+[FIELD] 기타
+---
+[TITLE] "12시간 만에 3D 게임 제작"...GPT-6.3 아스트라에 쏟아지는 호평
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218392
+[PUBLISHED] 2026-12-13 18:20 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 최신 모델 활용한 소프트웨어 개발 생산성 입증
+[FIELD] AI 모델
+---
+[TITLE] 현대차 넥쏘, 수소 한 번 충전에 1469㎞…기네스 신기록
+[LINK] https://zdnet.co.kr/view/?no=20261213155043
+[PUBLISHED] 2026-12-13 15:50 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 연료전지 효율 개선으로 수소전기차 주행거리 기록 경신
+[FIELD] 신기술
+---
+[TITLE] China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
+[TITLE_KO] 중국 연계 해커들, 슬리버 백도어 배포 위해 200여 곳 대상 네팔·티베트 홍수 미끼 피싱 전개
+[LINK] https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html
+[PUBLISHED] 2026-12-13 15:14 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 중국 연계 해커 조직의 재난 이슈 사칭 스피어피싱 공격
+[FIELD] 보안
+---
+[TITLE] LG디스플레이, CES서 로봇 얼굴 디스플레이 전시..."표정 변화 섬세"
+[LINK] https://zdnet.co.kr/view/?no=20261213110630
+[PUBLISHED] 2026-12-13 11:29 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 시선추적과 섬세한 표정 제어 가능한 휴머노이드 화면 공개
+[FIELD] 신기술
+---
+[TITLE] 美, 국방부 사이버보안·AI 예산 2조6550억원 추가 배정
+[LINK] https://www.etnews.com/20261213000022
+[PUBLISHED] 2026-12-13 09:47 KST
+[SOURCE] 전자신문
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 미국 임시예산안 서명으로 국방 보안 및 AI 예산 확충
+[FIELD] 기타
+---
+[TITLE] 명품 플랫폼 머스트잇, 개인 판매자 주민등록번호 4년 6개월간 노출 가능성…API 보안관리 허점
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210206
+[PUBLISHED] 2026-12-13 02:19 KST
+[SOURCE] 데일리시큐
+[TOPIC] 개발, 보안, 규제
+[SCORE] 6
+[REASON] API 마스킹 미비로 수년간 주민등록번호 노출 위험 방치
+[FIELD] 보안
+---
+[TITLE] How decades of human management research could guide the design of AI agent teams
+[TITLE_KO] 수십 년간 축적된 인간 조직 관리 연구가 AI 에이전트 팀 설계에 주는 교훈
+[LINK] https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/
+[PUBLISHED] 2026-12-13 19:41 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 조직 관리 원칙 적용으로 다중 에이전트 성능 개선
+[FIELD] AI 에이전트
+---
+[TITLE] [단독] 언론중재위원회 전자신청시스템 해킹…OS 취약점 악용해 DB 접근
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210204
+[PUBLISHED] 2026-12-13 02:00 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] OS 취약점 통해 언론중재위 신분증 사본 등 데이터 침해
+[FIELD] 보안
+---
+[TITLE] AI가 인간보다 창의적이라는데…글쓰기 실험서 드러난 약점
+[LINK] https://zdnet.co.kr/view/?no=20261212224318
+[PUBLISHED] 2026-12-13 09:52 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 다중 에이전트만 사용할 때 창작물의 다양성 저하 실증
+[FIELD] AI 에이전트
+---
+[TITLE] SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218393
+[PUBLISHED] 2026-12-13 18:05 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 이력 부족 상황을 극복하는 초개인화 추천 기술 구현
+[FIELD] AI 모델
+---
+[TITLE] AI 에이전트에 기업 부담 커져…접근 차단에 API 보안 부상
+[LINK] https://www.etnews.com/20261213000046
+[PUBLISHED] 2026-12-13 17:00 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 6
+[REASON] 에이전트 트래픽 급증에 따른 API 보안 통제 요구
+[FIELD] AI 에이전트
+---
+[TITLE] 구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218385
+[PUBLISHED] 2026-12-13 10:30 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델, 규제
+[SCORE] 6
+[REASON] 프롬프트 캐싱 저장에 요금을 부과하는 정책 변경
+[FIELD] AI 모델
+---
+[TITLE] TensorFlow 2.22 출시 - 향후 개발은 버그 수정과 의존성 업데이트에만 집중
+[LINK] https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-13 06:50 KST
+[SOURCE] GeekNews
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 텐서플로우 개발 체계를 버그 수정 유지보수로 전환
+[FIELD] AI 모델
+---
+[TITLE] 일주일간 이어진 사이버 공격에…울워스 일부 매장 매대 ‘텅텅’
+[LINK] https://zdnet.co.kr/view/?no=20261213110815
+[PUBLISHED] 2026-12-13 12:33 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안
+[SCORE] 5
+[REASON] 사이버 공격으로 대형 유통 매장 물류 공급 차질 발생
+[FIELD] 보안
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213191815
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210212
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213170637
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218388
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261213000086
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261211000043
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218389
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213154751
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261211000244
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003255
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158300
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000085
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158299
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213104807
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210211
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213101114
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681212
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213112319
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213111815
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000056
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261209230920
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218386
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003247
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003244
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210210
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218384
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261210115007
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261210092031
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261210171307
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213082911
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681194
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213095737
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213094643
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681209
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218332
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218381
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218380
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681119
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003129
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=38875&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000002879
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003223
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003160
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210208
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210207
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210205
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210203
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218394
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261213000110
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000109
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000108
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000106
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003259
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681220
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003252
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003250
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158297
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261213000048
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43202
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=38884&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (같은 사안)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003248
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261213000045
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261213000043
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218383
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218382
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213195329
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681210
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261213102232
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003180
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681192
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003203
+[STATUS] SKIP (사전 제외: 주가)
+---
