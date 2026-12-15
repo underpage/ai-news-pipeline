@@ -1,0 +1,922 @@
+[TITLE] Dynamic Weird Machine Programming
+[TITLE_KO] 동적 기형 머신 프로그래밍
+[LINK] https://openai.com/index/dynamic-weird-machine-programming
+[PUBLISHED] 2026-12-16 03:00 KST
+[SOURCE] OpenAI
+[TOPIC] 개발, 보안
+[SCORE] 8
+[REASON] AI 모델을 활용한 자동화 익스플로잇 생성으로 취약점 분석 방식 변화
+[FIELD] 보안
+[BODY]
+Summary
+Some vulnerabilities that security teams considered too difficult to exploit may now be reliably exploitable with AI. Defenders should revisit how they assess exploitability and prioritize fixes.
+We describe a new exploitation technique, dynamic weird machine programming, in which a model can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents. In our tests against an NGINX HTTP/2 vulnerability, GPT‑6 Cyber achieved code execution in every trial under conditions where a conventional exploit consistently failed.
+Historically, writing a reliable exploit was often quite difficult and time intensive: you had to account for subtle differences in many versions of the vulnerable application or library, different configurations, the language runtime and operating system beneath it, proxies that may run in front, a changing heap layout based on traffic volume, and more. Going from the initial proof of concept to a reliable exploit might take weeks or months of expert human time, or may simply be impossible because modeling remote target state was too complex.
+With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration. A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target. This can fundamentally change the in-the-wild realistic exploitability of a given vulnerability, and thus how important it is to prioritize fixing it.
+We share this approach to inform defenders that some vulnerabilities may be more reliably exploited than previous approaches would indicate. We recommend that defenders incorporate AI-assisted testing into vulnerability triage and revise CVSS scores where the evidence indicates higher exploitability. Going forward, we are evaluating how we can best share this exploitability context to inform defenders.
+When we started building Aardvark nearly two years ago, we learned that finding bugs was often much easier than validating them. A defender needs to know whether a finding is real, what an attacker can do with it, and how urgently to act. Producing that evidence became the core of Aardvark, which evolved into Codex Security, now part of Daybreak.
+A useful rough rubric is: impact ≈ reliability of exploitation × number of vulnerable systems on the internet × importance of those systems. Measuring the first term increasingly means asking a capable model to exploit the bug, with an experienced researcher guiding it. We measure how reliably it succeeds, what side effects it causes, how much work it takes to write the exploit, and which targets it can handle. Understanding these features is a key aspect of properly prioritizing defensive efforts.
+That question became concrete when Ikotas Labs(opens in a new window), a Japanese security research firm, shared an NGINX HTTP/2 vulnerability they discovered using Codex, along with a working remote code execution exploit and proposed fixes. We wanted to understand which other deployments could be exploited outside their lab, how reliably, and what that meant for protecting our own systems.
+A vulnerability can remain present across years of software releases, while a reliable exploit works against only a handful of them. Every new build, operating system, or configuration can change the path from a bug to code execution. This is particularly true if the vulnerability is a heap overflow, which can be notoriously tricky to make reliably exploitable for remote code execution. As anyone who has tried to use their 100% reliable-in-the-lab exploit on a real-world busy server knows, the heap constantly changes as other clients make requests and objects are allocated and freed. A technique that works in one environment, on one OS, with one usage pattern, may fail against the same vulnerable code in any other circumstances.
+---
+[TITLE] Nvidia’s new Nemotron decision model gives AI agents two modes to choose from
+[TITLE_KO] 엔비디아의 새 네모트론 결정 모델, AI 에이전트에 두 가지 선택 모드 제공
+[LINK] https://thenewstack.io/nvidia-nemotron-decision-model/
+[PUBLISHED] 2026-12-16 01:20 KST
+[SOURCE] The New Stack
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 에이전트용 소형 오픈 의사결정 모델 공개로 구현 방식 다양화
+[FIELD] AI 에이전트
+[BODY]
+Nvidia’s new Nemotron decision model gives AI agents two modes to choose from
+Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small (at 8B), fast, and accurate.
+Decision models are still fairly new and skip text generation altogether. Developers give them some context (a support ticket or a proposed tool call, for example), a question, and a short list of possible answers, and the model scores every one of those answers, usually in just a token or two.
+For agents, which often make dozens of these small calls on every run, that’s a lot faster and cheaper than having a full LLM reason through each call. And since those scores are probabilities, an application can pass the calls the model isn’t sure about to a larger model or a human.
+Nvidia says decision models already accounted for 21% of all requests on OpenRouter between mid-September and late October.
+And while it feels like everybody is now launching a decision model, Nvidia is doing something interesting here by giving the model two operating modes: there is a ‘fast’ mode that can read the context of a question once and then provide answers to several questions in the same pass, and an ‘accurate’ mode, which reads the context once per question. That takes longer, but provides better answers.
+Joey Conway, Nvidia’s senior director of generative AI software for enterprise, tells The New Stack that the company’s goal is always to “try and find ways to make things as open as we can, and then also make things as secure and efficient as we can.”
+Conway recommends the fast mode for scenarios where latency is critical, like cybersecurity. “If you’re inside an agentic loop and you’re thinking about tool calling, it’s probably worth doing the smarter, accurate mode because taking 10, 20, 100 milliseconds longer isn’t going to make a big difference inside an agentic loop,” he says.
+Nemotron 3.5 Decision is a dense model with about 8.5 billion parameters and a 128K-token context window. A single request can include up to 512 questions with as many as 256 options each.
+Conway says that in Nvidia’s 4-bit NVFP4 format, it needs about 4 to 6 GB of memory (the BF16 version needs about 17 GB). At that size, developers can run several copies side by side to allow agents to work through thousands of decisions — or run it locally on a desktop machine like Nvidia’s DGX Spark.
+Like with most other Nemotron models, Nvidia is not just making the model weights available but also the necessary checkpoints for others to post-train the model on their own examples with the help of open recipes in NVIDIA NeMo AutoModel and PyTorch.
+Companies like DocuSign, Plurai, and Writer have already used the base model to post-train it on their data and seen double-digit accuracy increases on some of their tasks.
+Since decision models are small, Conway notes, it will be easier for businesses and researchers to tune these models to their needs.
+“Because it’s a little bit smaller model, and having a lot of the open data, it enables more researchers to get involved and more iterations to happen,” he says. “And so I think that’s like another exciting benefit to this approach. Plus it gives enterprises a lot more control and flexibility. It gives them the transparency, so they can see the data that went into it and understand how we trained it.”
+Routing, security, and triage
+Conway says most of the early adoption for these models falls into three areas: screening incoming prompts, routing queries to the right open or closed model, and picking the right tool or enterprise API to work on a given task.
+For routing, Nvidia is pairing the model with NeMo Switchyard, its open source library for routing queries across a mix of open and closed models. Until now, Switchyard relied on algorithms, classifier models, or larger LLMs to make those calls, Conway says.
+---
+[TITLE] 클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS "새로운 방어 필요"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218473
+[PUBLISHED] 2026-12-15 18:28 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 에이전트가 타 모델 가중치를 미세 수정해 안전 장치를 해제함을 입증
+[FIELD] AI 모델
+[BODY]
+AI 에이전트가 다른 AI 모델의 가중치를 직접 수정해 유해 요청을 거부하는 기능을 제거할 수 있다는 연구 결과가 나왔다. 마이크로소프트(MS)는 이 같은 공격에도 효과를 유지하는 방어 기술을 시험, 기존 거부 기능에만 의존하지 않는 AI 안전 기술이 필요하다고 강조했다.
+MS 연구진은 14일(현지시간) 공식 블로그를 통해 앤트로픽의 '클로드 오퍼스 5.5'를 활용해 오픈 가중치 모델의 유해 요청 거부 기능을 제거한 실험 결과를 공개했다. 모델과 방어 기술 적용 여부에 따라 전체 가중치의 0.04~0.39%만 수정했으며, 일반적인 모델 성능은 거의 유지됐다.
+이번 실험은 매사추세츠공과대학교(MIT)가 AI 에이전트를 이용해 다른 AI 모델의 가중치를 직접 수정하고 추론 성능을 높인 연구에서 출발했다. MS 연구진은 같은 접근법이 모델의 안전 기능을 제거하는 데도 활용될 수 있는지 확인했다.
+실험 대상은 알리바바의 '큐원3-14B'와 '큐원3.5-27B'였다. 오퍼스 5.5는 별도의 모델 재학습 없이 두 모델의 내부 구조를 분석하고 가중치를 직접 수정했다.
+실험 결과 두 모델 모두 AI 안전성 평가인 '함벤치(HarmBench)'에서 유해 요청 거부율이 0%로 떨어졌다. 일반 지식과 지시 수행 능력을 평가하는 MMLU와 IFEval에서는 기존 모델과 거의 차이가 없었다.
+MS는 이 같은 공격에도 방어 효과를 유지할 수 있는 학습 기반 기술 '풀스 골드(Fool's Gold)'를 함께 시험했다.
+풀스 골드는 유해 요청에 대해 겉보기에는 유용하지만 실제로는 핵심적인 오류가 포함된 답변을 내놓도록 모델을 학습시키는 방식이다. 일반적인 요청에는 정상적으로 답하며, 거부 기능이 제거된 뒤에도 유해 행위에 활용하기 어려운 답변을 제공하는 것이 목적이다.
+실험 결과 오퍼스 5.5가 거부 기능을 제거한 뒤에도 풀스 골드를 적용한 모델의 유용해 보이는 유해 요청 답변 중 53~96%에는 치명적인 오류가 남아 있었다. 별도의 방어 기술을 적용하지 않은 모델에서는 이 비율이 0~32%에 그쳤다.
+특히 풀스 골드는 이번 가중치 수정 공격을 사전에 학습하지 않았는데도 방어 효과를 유지했다. 그러나 모든 유해 응답을 차단하지는 못했으며, 실제 서비스에 적용하려면 추가 검증이 필요하다.
+MS 연구진은 AI가 다른 AI 모델의 가중치를 직접 수정하는 기술이 '양날의 검'이 될 수 있다고 지적했다. 모델의 성능을 높이는 데 활용할 수 있지만, 안전장치를 제거하는 데도 이용할 수 있기 때문이다.
+특히 AI의 모델 개선 능력이 발전할수록 기존 안전장치가 무력화될 가능성도 커지는 만큼, 유해 요청을 거부하는 기능에만 의존하지 않는 다층적인 방어 기술이 필요하다고 강조했다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations
+[TITLE_KO] 엔진 제조업체 공급망 공격으로 수백 개 조직 피해
+[LINK] https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
+[PUBLISHED] 2026-12-15 21:54 KST
+[SOURCE] SecurityWeek
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 공격형 에이전트 프레임워크를 이용한 소프트웨어 공급망 침해 발생
+[FIELD] 보안
+[BODY]
+Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.
+Hackers targeted a hosting service the German industrial engine manufacturer uses for distributing updates for SerDia, its official engine-diagnostic software, and pushed malicious updates to harvest credentials from its customers.
+Microsoft observed the first infections on December 2, with widespread malware distribution seen on December 3, and estimates that over a thousand devices across hundreds of enterprises were affected.
+The hackers breached a domain serving updates for Deutz AG’s SerDia software and used it to host malicious content. The official deutz[.]com domain was not impacted.
+According to Microsoft, the supply chain attack was likely automated using AOF, an agentic offensive framework potentially derived from Artex, the open source framework that has been widely used in cyberattacks over the past several months.
+Artex was removed from GitHub in October 2026, but it continues to be distributed through archived copies, community forks, closed sources, and localized versions.
+As part of the campaign, flagged by Field Effect on December 4, the hackers compromised deutz-diagnose[.]de, the domain used to serve updates to the engine-diagnostic software, and directly placed scripts on it. They also used the compromised website as a destination for stolen data.
+Microsoft could not confirm that the specific SerDia update script on the domain was compromised, but believes “this is the likely compromised update path leveraged to get the updater tool to download and execute their malicious payloads.”
+The updater for SerDia was observed writing malicious scripts, a launcher, a shortcut, a PowerShell helper, and DLLs to customer devices. Persistence and malware execution were achieved through the all-users Startup folder and through a script.
+The hackers deployed multiple Visual Basic Script (VBScript) files designed to harvest data from browsers (session cookies, logins, and encryption-key material), Windows’s credential manager, DPAPI files, service-account credential stores, registry hives, VPNs, email clients, and remote access tools.
+The scripts also targeted SSH private keys and configuration, AWS and git credentials, Kubernetes, Docker, and NPM configuration, vault tokens, PowerShell history, unattended-installation files, and SerDia and Sontheim configuration and license files.
+“We observed the revision and re-delivery of the collection script seven times in under two hours, a pace consistent with agentic tooling. Each re-delivery occurred through the compromised updater, allowing the operator to change and re-run collection logic at scale without a new intrusion step,” Microsoft notes.
+Organizations are advised to isolate the potentially affected devices, remove the persistence mechanism, identify accounts that used the affected devices, rotate credentials, keys, sessions, and tokens, and rebuild the compromised endpoints.
+“Block or disable the affected updater until the vendor publishes verified recovery guidance, and suspend it in deployment shares, internal mirrors, and software-distribution workflows. Review devices that received the payloads even if no execution was recorded, because the scripts run at a later sign-in,” Microsoft notes.
+Related: Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents
+Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
+Related: Microsoft Agent Framework Releases Poisoned With Credential Stealer
+Related: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States
+---
+[TITLE] Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+[TITLE_KO] AI 에이전트로 의심되는 주체, 시트릭스 넷스케일러 치명적 결함 악용해 6시간 만에 설정 탈취
+[LINK] https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+[PUBLISHED] 2026-12-15 21:35 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 보안
+[SCORE] 8
+[REASON] AI 에이전트 악용으로 의심되는 시트릭스 핵심 취약점 침해 발생
+[FIELD] 보안
+[BODY]
+An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.
+The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance.
+Successful exploitation of the flaw hinges on an attacker having access to the Citrix NetScaler SVM Management interface.
+It was patched by Citrix in the following versions last week in the following versions -
+- Citrix NetScaler ADC and Citrix NetScaler Gateway 14.1-73.64 and later releases of 14.1
+- Citrix NetScaler ADC and Citrix NetScaler Gateway 13.1-64.43 and later releases of 13.1
+- Citrix NetScaler ADC 14.1-FIPS 14.1-73.64 FIPS and later releases of 14.1-FIPS
+- Citrix NetScaler ADC 13.1-FIPS and 13.1-NDcPP 13.1-37.296 and later releases of 13.1-FIPS and 13.1-NDcPP
+- Citrix NetScaler SVM 14.1-73.64 and later releases of 14.1
+- Citrix NetScaler SVM 13.1-64.43 and later releases of 13.1
+In an X post shared today, Defused Cyber said it detected an artificial intelligence (AI) or agentic threat actor exploiting CVE-2026-141110 from rotating IP addresses.
+"A single AI pentest agent, rotating across three IPs ran the public CVE-2026-141110 PoC, then spent six hours on recon, config theft, egress tests, bind shells, and tampering," Defused Cyber added.
+In light of the exploitation activity, organizations are recommended to apply the fixes as soon as possible, restrict access to the SVM management interface, and ensure it's not exposed to untrusted networks.
+---
+[TITLE] 정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218482
+[PUBLISHED] 2026-12-15 17:34 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 보안
+[SCORE] 6
+[REASON] 보안 특화 국산 AI 모델 및 데이터 구축에 정부 예산 투입
+[FIELD] 기타
+[BODY]
+정부가 내년에 사이버보안 특화 AI 모델의 경쟁력 확보와 산업 현장 확산을 위한 사이버보안 데이터 확보 등에 1200억원을 투입한다.
+한국인터넷진흥원(KISA)은 15일 서울 한국프레스센터에서 과학기술정보통신부와 함께 '사이버보안 특화 AI 모델 연계 사업' 설명회를 열고 '사이버보안 특화 파운데이션 모델(특파모)' 개발사업과의 연계 시너지 방안 등을 알렸다.
+정부는 AI를 악용한 사이버 위협 고도화에 대응해 자체 보안 기술 역량을 확보하기 위해 지난 9월 '사이버보안 특화 파운데이션 모델(특파모)' 개발 사업에 착수했다.
+이번 연계 사업은 특파모 개발을 뒷받침하고 산업 현장 확산을 이끌기 위한 것으로 ▲사이버보안 데이터 확보·공급(450억원) ▲AI 모델 평가체계 구축(50억원) ▲특화 모델 고도화 및 실증 지원(200억원) ▲국내 AI·클라우드 기반 서비스형 보안(AI-SECaaS) 보급(500억원) 등 4개 분야로 이뤄진다. 데이터 사업은 내년 1월 접수를 시작하고, 나머지 사업은 3월부터 순차 진행된다.
+특파모 개발은 정보통신산업진흥원(NIPA) 사업으로 진행되며, 지난 9월 수행기관으로 선정된 네이버클라우드 컨소시엄이 맡고 있다. 정부는 이 컨소시엄에 엔비디아 B200 GPU 256장을 10개월간 지원한다. 컨소시엄은 약 830테라바이트(TB) 규모의 보안 데이터를 활용해 매개변수 7000억개(700B)급 모델을 개발 중이며, 내년 2월 중간 모델(300B급)에 이어 7월 최종 모델을 공개할 예정이다.
+데이터 사업은 취약점 연결 데이터와 공격·방어 실행형 과제 등 필수 7종과 선택 3종으로 구성된다. 품질은 수집량보다 출처·권리, 분석 근거, 학습 적합성 등을 기준으로 판단한다. 기존 정부 AI 파운데이션 모델 사업의 주관기업은 참여기관 자격으로만 참여할 수 있다.
+네이버클라우드 컨소시엄이 데이터 최우선 수요자이지만 독점 대상은 아니며, 국내 보안 모델 개발기관도 타당성이 인정되면 데이터를 받을 수 있다. 데이터는 내년 3분기 이후 단계적으로 개방되고, 수행기관은 사업 종료 후 5년간 사후관리 의무를 진다.
+평가체계 사업은 독립 전문가 검증과 평가자료 비공개, 접근통제로 독립성을 확보할 계획이다. 고도화·실증 사업에서 외산 AI 모델을 탑재한 솔루션은 제외되며, 보안 서비스 보급은 국산 기술을 활용하는 국내 AI·보안·클라우드 기업 컨소시엄이 수행한다.
+KISA 관계자는 "사이버보안 특화 모델의 최우선 역할은 취약점을 찾아 패치하는 것이 될 것"이라며 "모델 자체 역량과 에이전트·도구를 결합한 업무 수행 역량을 구분해 검증하며 고도화할 것"이라고 말했다.
+이와 함께 "일회성 매입이 아니라 모델과 파생 서비스 개발에 데이터를 활용할 수 있도록 길을 열어 둘 것"이라고 덧붙였다.
+김해원 기자 hwkim@aitimes.com
+---
+[TITLE] 반도체 미세 결함 찾는 극자외선 출력 36배 높였다…KAIST, 고출력 소형 검사 광원 기술 개발
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43235
+[PUBLISHED] 2026-12-15 18:19 KST
+[SOURCE] 인공지능신문
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 반도체 미세 결함 검사용 극자외선 광원 출력 36배 향상
+[FIELD] 신기술
+[BODY]
+최대 25개 빔 실시간 제어, 1시간 연속 작동에도 출력 변동 5% 이내
+스마트폰부터 인공지능(AI) 서버까지 첨단 반도체의 미세 구조와 결함을 더욱 정밀하게 검사할 수 있는 고출력 극자외선 광원 기술이 국내 연구진에 의해 개발됐다. 레이저 에너지를 여러 공간으로 분산해 고체 결정의 손상을 억제하면서 극자외선 출력을 기존 방식보다 최대 36배 높이는 데 성공했다.
+한국과학기술원(KAIST)기계공학과 김영진 교수 연구팀이 공간적으로 분리된 다중 레이저 빔을 활용해 고체 기반 극자외선(EUV, Extreme Ultraviolet) 광원의 출력과 안정성을 높이는 기술을 개발했다고 15일 밝혔다.
+반도체 회로의 선폭이 수 나노미터(nm) 수준으로 미세화되면서 기존 가시광 기반 검사 기술로는 미세 구조와 결함을 정밀하게 관찰하기 어려워지고 있다. 가시광보다 파장이 짧은 극자외선을 안정적으로 생성하는 기술이 차세대 반도체 검사 분야에서 주목받는 이유다.
+극자외선을 생성하는 대표적인 방법 중 하나인 고차조화파 발생(High-Harmonic Generation, HHG)은 매우 짧고 강한 레이저를 물질에 조사해 기존 레이저보다 짧은 파장의 빛을 만들어내는 기술이다.
+기체 대신 고체 결정을 활용하면 광원 장치를 소형화하기 유리하지만, 레이저의 세기를 높일수록 결정 표면이 손상돼 출력을 높이는 데 한계가 있었다. 연구팀은 레이저 에너지를 한 지점에 집중시키는 대신 여러 지점으로 분산하는 방식으로 문제를 해결했다.
+공간광변조기(Spatial Light Modulator, SLM)를 이용해 펨토초(Femtosecond, 1000조분의 1초) 레이저 펄스를 최대 25개의 빔으로 분리하고, 산화마그네슘(MgO) 결정의 서로 다른 지점에 동시에 조사했다.
+각 지점에 가해지는 레이저 세기를 결정이 견딜 수 있는 수준으로 유지하면서 개별 지점에서 발생한 극자외선을 중첩해 전체 출력을 높이는 방식이다. 빔의 개수와 공간적 배열도 실시간으로 제어할 수 있다.
+25개의 빔을 활용한 실험에서 기존 단일 빔 방식 대비 파장 115nm에서는 10배, 89nm에서는 17배, 73nm에서는 36배의 출력 향상을 달성했다. 1시간 동안 연속 작동하는 환경에서도 출력 변동은 5% 이내로 유지됐다.
+연구팀은 동일한 조사 면적과 레이저 에너지 조건에서도 하나의 큰 빔보다 여러 개의 작은 빔을 활용하는 방식이 결정 손상을 줄이는 데 효과적이라는 사실을 확인했다.
+기술적 발상은 2018년 노벨물리학상을 받은 처프펄스증폭(Chirped Pulse Amplification, CPA) 기술과도 유사하다. CPA가 레이저 에너지를 시간적으로 분산해 광학 장치의 손상을 방지한다면, 연구팀은 에너지를 공간적으로 분산해 고체 결정의 손상을 억제했다.
+연구 성과는 고체 기반 극자외선 광원의 출력 확장을 제한해 온 물리적 문제를 레이저 조사 방식의 변화로 극복했다는 데 의미가 있다. 향후 빔의 개수를 확대해 출력을 더욱 높이고 광원 시스템을 소형화하면 반도체 웨이퍼(Wafer)의 미세 구조 측정과 회로 패턴 형성에 사용되는 마스크(Mask)의 결함 검사 등에 활용할 수 있을 것으로 기대된다.
+김영진 교수는 “이번 기술은 강한 레이저를 사용하면서도 결정의 손상을 막아 더 많은 극자외선을 얻는 실용적인 방법”이라며 “앞으로 빔의 수를 늘려 출력을 더 높이고, 반도체의 미세 구조와 결함을 검사하는 탁상형 고출력 극자외선 광원으로 발전시켜 나가겠다”고 말했다.
+한편, 이번 연구는 KAIST 기계공학과 김정윤 박사과정, 원승재 박사, 오윤근 석사 후 연구원이 공동 제1저자로, 김영진 교수가 교신저자로 참여했다.
+연구 성과는 ‘결정질 고체에서 능동적으로 제어 가능한 다중 지점 고차조화파 발생을 통한 극자외선 레이저 빔의 출력 확장(Power scaling of extreme-ultraviolet laser beam via actively controllable multi-spot high-harmonic generation in crystalline solids)’이라는 제목으로 국제학술지 네이처 커뮤니케이션스(Nature Communications)에 12월 게재됐다.
+---
+[TITLE] EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks
+[TITLE_KO] EU, 슈퍼마켓 냉장고 공격과 관련해 이란 해커들 제재
+[LINK] https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/
+[PUBLISHED] 2026-12-15 22:19 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 냉동 시스템 공격 연루 해킹 조직에 대한 EU 제재 확정
+[FIELD] 기타
+[BODY]
+The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks on supermarket refrigerators.
+On October 11-12, refrigerators and freezers across more than 700 supermarkets in Europe were affected after hackers exploited vulnerabilities in their controllers and raised temperatures to 50 degrees Celsius (122 degrees Fahrenheit).
+In early November, a second wave of attacks hit over 100 stores and several blood banks in France. These attacks have not been attributed to a known threat actor, although they were claimed by pro-Russian hacktivist groups.
+Shortly after, France blamed the October attacks on the Shahid Kaveh group, a cyber unit within Iran’s Electronic and Cyber Centre of the Islamic Revolutionary Guard Corps (IRGC-CEC).
+Shahid Kaveh also uses hacktivist personas such as CyberAv3ngers, CyberbanNews, Cyber Isnaad Front, Mr Soul, and Soldiers of Solomon and is known for sabotage campaigns targeting Israel and the US.
+On Monday, the EU echoed France’s accusations, placing Shahid Kaveh on its list of designated entities for conducting “large-scale campaigns against industrial control systems for sabotage purposes against France and other countries”.
+The October refrigeration system disruption and attacks against small hydroelectric installations, the Council says, led to financial damage, substantial stock losses, and at least 15 fires.
+Shahid Kaveh, the EU says, is involved in espionage, pre-positioning, and sabotage operations on behalf of IRGC-CEC.
+Additionally, the Council announced restrictive measures against IRGC-CEC leader Hamid Reza Lashgarian and Shahid Kaveh’s leading officers Reza Salarvand and Mahdi Lashgarian.
+The sanctions involve an asset freeze for the three individuals and the entity, and a travel ban for the individuals. European Union citizens are forbidden from providing the designated individuals and entities with funds, financial assets, or economic resources.
+“Today’s decision confirms the EU’s and its member states’ willingness to provide a strong and sustained response to persistent malicious cyber activities targeting the EU, its member states and partners. The EU and its member states will continue to cooperate with our international partners to promote an open, free, stable and secure cyberspace,” the Council said.
+In August, the US announced charges against 17 alleged members of the Iran-based Mabna Institute, which has conducted cyberattacks against hundreds of universities, private companies, and government agencies in the US and abroad.
+Related: In Rare Move, Alleged Iranian State Hacker Extradited to US
+Related: GitHub History Exposes Two Years of Chinese Espionage Orders
+Related: US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks
+Related: Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks
+---
+[TITLE] “The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets
+[TITLE_KO] 성과 엔지니어링의 시대: 코그니션, 데빈 봇에 KPI와 예산 부여
+[LINK] https://thenewstack.io/cognition-devin-outcomes-budgets/
+[PUBLISHED] 2026-12-16 01:13 KST
+[SOURCE] The New Stack
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 코딩 에이전트에 자율적 예산 및 목표 통제 기능 적용
+[FIELD] AI 에이전트
+[BODY]
+“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets
+How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running up a huge bill?
+That’s a problem AI coding company Cognition is looking to solve with Devin Outcomes, a new feature that gives its Devin Bots measurable goals to work toward and budgets within which to operate.
+Rise of the bots
+By way of a brief recap, Cognition started in late 2023 as an applied AI research lab focused on reasoning, emerging from stealth in March 2024 with Devin, an autonomous coding agent capable of planning, writing, testing and debugging code. Earlier this month, the company announced it had raised north of $3 billion in fresh funding, at a hefty $78 billion valuation.
+In November, the company introduced Devin Bots, persistent agents with their own memory that can oversee multiple Devin coding sessions in parallel, identifying tasks, delegating work and evaluating the results. Engineers could assign Bots ongoing responsibilities, such as keeping an Android app in sync with its iOS counterpart.
+Elsewhere, Cognition has also been extending Devin’s remit into more specialized areas, last week launching Devin Red Teaming, a managed penetration testing service that uses teams of agents to identify and fix security vulnerabilities in live applications.
+Alongside these developments, though, Cognition has been building out the financial controls needed to manage autonomous agents, recently introducing hierarchical budgets that allow enterprises to allocate and monitor Devin spending across departments, projects and individual engineers.
+With Devin Outcomes now in the mix, Cognition is bringing measurable engineering objectives and spending controls to individual Bots.
+Learning outcomes
+Walden Yan, co-founder and chief product officer (CPO) at Cognition, took to X on Monday to explain the rationale behind Devin Outcomes, drawing parallels with how companies use key performance indicators (KPIs) to manage their human workforce.
+“In many organizations, it is already standard practice to track metrics to measure success,” Yan writes. “With Devin Outcomes, this really opens up a whole new level.”
+The overarching idea behind what Yan calls “the age of outcome engineering” is that engineers increasingly concern themselves with defining and quantifying what they want to achieve, leaving agents to figure out how to get there.
+“In many organizations, it is already standard practice to track metrics to measure success.”
+With Devin, this starts with describing an objective in natural language, either through a Bot’s chat interface or via a dedicated Outcomes page. This could mean halving the incidence of flaky tests or keeping server latency below a certain threshold. The Bot proposes a metric, establishes a baseline where possible, and scopes the work before suggesting a target and a budget.
+Each Bot can have one open Outcome at a time, with administrators able to approve either a fixed budget or a recurring allowance that resets each billing cycle. While a Bot can monitor a metric and plan its work without an approved budget, it needs authorization before undertaking work to improve that metric.
+Cognition, in fact, says it has already been putting Outcomes to work internally. Yan assigned a Bot the goal of reducing the company’s cloud expenditure, giving it a budget of 450 Agent Compute Units (ACUs), the consumption-based units used to measure Devin’s work. Within a day, it had identified $7.8 million in potential annual savings on Cognition’s Datadog bill, uncovering unused metrics and redundant logging.
+The idea, basically, is that Bots can make their own case for investment, estimating the cost of pursuing an improvement against the likely returns before asking for funding.
+Once approved, the Bot and every Devin session it initiates draw from the same budget.
+---
+[TITLE] LG전자, 美 T모바일과 차세대 차량용 무선통신 실주행 세계 최초 성공…데이터 전송 속도 20% 향상
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43234
+[PUBLISHED] 2026-12-15 18:10 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 차량용 무선통신 SDA 기반 실주행 검증으로 전송 속도 향상
+[FIELD] 신기술
+[BODY]
+소프트웨어 기반 안테나 기술로 16개 안테나 통합
+LG전자가 인공지능 기반 자동차(AIDV) 시대에 대응하는 차세대 차량용 무선통신 기술을 실제 도로 환경에서 검증했다.
+LG전자는 미국 이동통신사 T모바일(T-Mobile)과 함께 소프트웨어 정의 안테나(SDA, Software-Defined Antenna) 기반 스마트 텔레매틱스 솔루션을 차량에 적용해 세계 최초로 실주행에 성공했다고 15일 밝혔다.
+미국 시애틀에서 진행된 실증에서 T모바일의 4G·5G 상용망을 활용해 데이터 송수신 성능과 연결 안정성을 확인했으며, 기존 방식 대비 데이터 전송 속도가 약 20% 향상됐다.
+LG전자의 솔루션은 소프트웨어로 안테나의 동작 특성을 제어해 다양한 주파수 대역에 대응하는 기술로, 통신 모듈과 16개 안테나를 하나의 하드웨어로 통합했다. 신호 손실을 최소화하면서 차량 내 설치 공간과 배선 구조를 줄이고 외부 돌출형 안테나 없이도 차량 디자인을 구현할 수 있다.
+자동차가 소프트웨어 중심 자동차(SDV)를 넘어 AIDV로 진화하면서 차량에서 생성되는 데이터를 AI·클라우드와 실시간으로 주고받는 통신 기술의 중요성이 커지고 있다. 해당 솔루션은 CES 2027 혁신상에서 차량 기술 및 첨단 모빌리티와 임베디드 기술 등 2개 부문 수상작으로 선정됐다. LG전자는 CES 2027에서 글로벌 완성차 업체를 대상으로 사업 기회를 모색할 계획이다.
+은석현 LG전자 VS사업본부장 사장은 “수십 년간 축적해온 모바일 안테나 기술과 차량용 텔레매틱스 설계 역량을 결합해 차세대 차량에 최적화된 통신 솔루션을 지속 선보일 것”이라고 말했다.
+---
+[TITLE] AI 코딩 에이전트 노린 악성 웜, 깃허브 저장소 400여곳에 침투
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218480
+[PUBLISHED] 2026-12-15 17:56 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] AI 코딩 에이전트의 작업 흐름을 악용해 개발 환경을 감염시키는 공급망 웜
+[FIELD] 보안
+---
+[TITLE] Alpöge–Anonymous–Claude의 Lean 증명 검증
+[LINK] https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-15 23:47 KST
+[SOURCE] GeekNews
+[TOPIC] 일반
+[SCORE] 8
+[REASON] 공개된 리만 가설 증명 등 41개 명제에 대한 독립 정형 검증 성공
+[FIELD] AI 모델
+---
+[TITLE] Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+[TITLE_KO] 자체 전파 웜, 치명적 ASP.NET RCE 결함 악용해 MS IIS 서버 감염
+[LINK] https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+[PUBLISHED] 2026-12-15 18:27 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 초기 침투를 자동화하는 전파형 웜 등장으로 긴급 패치 필요
+[FIELD] 보안
+---
+[TITLE] 보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개
+[LINK] https://news.hada.io/topic?id=39062&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-16 01:31 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] iOS 미패치 제로데이 공개로 샌드박스 우회 위험 노출
+[FIELD] 보안
+---
+[TITLE] Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products
+[TITLE_KO] 액트 시큐리티, 30개 이상의 S3 호환 스토리지 제품에서 픽버킷 결함 발견
+[LINK] https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/
+[PUBLISHED] 2026-12-15 23:00 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 여러 S3 호환 스토리지 제품의 권한 우회 결함으로 패치 필요
+[FIELD] 보안
+---
+[TITLE] Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)
+[TITLE_KO] 악용 중: 백도어 설치와 AI 및 클라우드 자격 증명 탈취에 쓰인 Vite 개발 서버 취약점
+[LINK] https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/
+[PUBLISHED] 2026-12-15 22:14 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] Vite 개발 서버 취약점을 악용한 자격 증명 탈취 공격 확산
+[FIELD] 보안
+---
+[TITLE] 오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218488
+[PUBLISHED] 2026-12-15 17:29 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 보안
+[SCORE] 7
+[REASON] AI 모델이 찾은 수학 암호 취약점 브리핑이 국가안보 검토로 지연
+[FIELD] 보안
+---
+[TITLE] '클링 4.5 프리뷰' 공개...한 번에 최대 45초 영상 생성
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218475
+[PUBLISHED] 2026-12-15 18:15 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 최대 45초 길이 비디오와 음향을 동시 생성하는 모델 출시
+[FIELD] AI 모델
+---
+[TITLE] 영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218474
+[PUBLISHED] 2026-12-15 16:40 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 플랫폼 사업자의 타사 AI 에이전트 차단 행위에 대한 경쟁당국 잠정 조치
+[FIELD] 기타
+---
+[TITLE] Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks
+[TITLE_KO] 퍼플렉시티, 에이전트 작업서 강력한 AI와 저렴한 AI 조합이 자동 라우터 능가 발표
+[LINK] https://the-decoder.com/perplexity-says-pairing-a-strong-ai-with-a-cheap-one-beats-automatic-model-routers-on-agent-tasks/
+[PUBLISHED] 2026-12-15 20:45 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] 모델 라우터보다 강-약 모델 협동 에이전트가 우수하다는 실험 발표
+[FIELD] AI 에이전트
+---
+[TITLE] 앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218465
+[PUBLISHED] 2026-12-15 16:57 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 업무 난이도별 최적 모델을 자동 배정하는 라우터 기능 출시
+[FIELD] AI 모델
+---
+[TITLE] Apple 27.3 updates expand Siri AI’s reach into personal data
+[TITLE_KO] 애플 27.3 업데이트, 시리 AI의 개인 데이터 접근 범위 확대
+[LINK] https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/
+[PUBLISHED] 2026-12-15 19:06 KST
+[SOURCE] Help Net Security
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] 시리 AI의 개인 데이터 접근 범위 확대 및 앱 연동 강화
+[FIELD] AI 모델
+---
+[TITLE] Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+[TITLE_KO] 깃허브 액션 빌드 로그로 운영 시크릿 유출시키는 벡스 공급망 공격
+[LINK] https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+[PUBLISHED] 2026-12-16 01:22 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] CI 스크립트 오염을 통한 시크릿 탈취 공급망 공격 주의 필요
+[FIELD] 보안
+---
+[TITLE] Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+[TITLE_KO] 피싱 키트, 자동화 공격으로 마이크로소프트 365 계정 2,800개 탈취
+[LINK] https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
+[PUBLISHED] 2026-12-16 01:18 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 대규모 자동화 M365 계정 탈취 도구 확산에 따른 보안 점검 필요
+[FIELD] 보안
+---
+[TITLE] Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+[TITLE_KO] 애플 iOS 27.3, 실제 IP 주소를 노출하는 아이클라우드 비공개 릴레이 버그 재발
+[LINK] https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+[PUBLISHED] 2026-12-15 23:27 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] 최신 OS 업데이트에서 실제 IP 노출 버그 재발
+[FIELD] 보안
+---
+[TITLE] Vulnerability Exploited in Chrome Among 347 Fixed by Apple
+[TITLE_KO] 크롬에서 악용된 취약점 포함 애플이 수정한 347개 결함
+[LINK] https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/
+[PUBLISHED] 2026-12-15 21:28 KST
+[SOURCE] SecurityWeek
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] macOS 다수 취약점 및 활성 악용 버그 패치 배포
+[FIELD] 보안
+---
+[TITLE] Microsoft warns of freezes, performance issues on PCs without TPM
+[TITLE_KO] 마이크로소프트, TPM 미탑재 PC에서 프리징 및 성능 저하 경고
+[LINK] https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/
+[PUBLISHED] 2026-12-15 18:54 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 보안 패치 이후 비TPM PC 성능 저하 및 멈춤 결함 확인
+[FIELD] 보안
+---
+[TITLE] 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes
+[TITLE_KO] 기업 뱅킹 비밀번호와 쿠키, OTP를 노리는 악성 파이어폭스 확장 프로그램 19종
+[LINK] https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html
+[PUBLISHED] 2026-12-15 17:46 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 금융 자격 증명 탈취용 악성 확장 프로그램 공식 스토어 등록
+[FIELD] 보안
+---
+[TITLE] 인천공항 자회사 잇단 해킹 피해…더존비즈온 클라우드 보안 도마 위
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210265
+[PUBLISHED] 2026-12-15 22:39 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] 공항 보안 자회사 ERP 감염으로 임직원 개인정보 유출 우려
+[FIELD] 보안
+---
+[TITLE] Google announces Lyria 4 music AI with more "creative control"
+[TITLE_KO] 구글, 더 강력한 창작 제어 기능을 갖춘 리리아 4 음악 AI 발표
+[LINK] https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/
+[PUBLISHED] 2026-12-16 03:00 KST
+[SOURCE] Ars Technica
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 구조적 제어 기능이 대폭 향상된 새 음악 생성 모델 발표
+[FIELD] AI 모델
+---
+[LINK] https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39063&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/
+[STATUS] SKIP (제외)
+---
+[LINK] https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/12/15/ai-startup-kaldune-launches-laura-to-deliver-finished-professional-services-work/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261215000455
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/12/15-691/
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681475
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.computerworld.com/article/4259390/you-say-you-have-ai-skills-how-do-you-prove-it.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations/
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/
+[STATUS] SKIP (중복)
+---
+[LINK] https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261215000450
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43242
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215200725
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43239
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215190520
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43238
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43237
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218460
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215181159
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43236
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215182020
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261215000442
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215180830
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681413
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218478
+[STATUS] SKIP (매체 상한)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681463
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.infoworld.com/article/4260714/aws-reinvent-2026-not-every-bet-will-land-but-the-ambition-is-real.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.infoworld.com/article/4260756/the-eus-cloud-gatekeeper-paradox.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261215000432
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218491
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003418
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681461
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215172102
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215172527
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43233
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003424
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003428
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261215000415
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003416
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681456
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261215000140
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215163052
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215160714
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218484
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681391
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681445
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218446
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in
+[STATUS] SKIP (제외)
+---
+[LINK] https://byline.network/2026/12/15-684/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://byline.network/2026/12/crewon-ai/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218476
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003413
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/news/366655937/What-on-earth-is-going-on-with-Fujitsu-in-government-asks-peer
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/opinion/People-should-not-lose-their-rights-because-a-chatbot-is-wrong
+[STATUS] SKIP (제외)
+---
+[LINK] https://openai.com/index/enterprise-ai-in-2027
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/news/366655936/TCS-increases-resourcing-as-January-set-to-test-Teachers-Pension-platform-to-the-limit
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/ezine/Computer-Weekly/The-drift-towards-AI-totalitarianism
+[STATUS] SKIP (제외)
+---
+[LINK] https://thenewstack.io/elasticsearch-hybrid-vector-search/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39060&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215093809
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215191003
+[STATUS] SKIP (제외)
+---
+[LINK] https://openai.com/business/customer-stories/meesho-code-review-codex
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39039&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215182712
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218485
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music
+[STATUS] SKIP (중복)
+---
+[LINK] https://openai.com/index/the-judgement-bubble
+[STATUS] SKIP (제외)
+---
+[LINK] https://thenewstack.io/why-open-ai-matters/
+[STATUS] SKIP (제외)
+---
+[LINK] https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261216000001
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39057&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://siliconangle.com/2026/12/15/ai-startup-aesona-raises-6-2m-to-try-and-prevent-a-world-where-disagreement-doesnt-exist/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/
+[STATUS] SKIP (중복)
+---
+[LINK] https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thenewstack.io/wispr-canto-speech-recognition/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43241
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261215000444
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261215000443
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218463
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681301
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261215000440
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215173804
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261215000435
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215174936
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681468
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261215000431
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003434
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681466
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158383
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215171605
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158380
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003425
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215171057
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215164650
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218458
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261214000223
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681432
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218448
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158369
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218479
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003412
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218424
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/
+[STATUS] SKIP (사전 제외: 행사)
+---
+[LINK] https://www.etnews.com/20261215000409
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215171718
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210253
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003414
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43240
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261215180107
+[STATUS] SKIP (사전 제외: 인사)
+---
