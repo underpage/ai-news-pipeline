@@ -6,6 +6,7 @@ on:
     # 매일 자동 커밋(archive/)에는 돌지 않고, 코드·설정이 바뀔 때만 실행
     paths:
       - 'src/**'
+      - 'scripts/**'
       - 'config/**'
       - 'tests/**'
       - 'pyproject.toml'

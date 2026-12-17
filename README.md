@@ -60,12 +60,14 @@
 |-- .github/workflows/
 |   |-- ai-news-pipeline.yml  # 일일 실행 (매일 09:00)
 |   |-- weekly-summary.yml    # 주간 요약 (매주 월요일 10:00)
+|   |-- monthly-stats.yml     # 대시보드용 월간 통계 (매달 2일 10:00)
 |   |-- check-run.yml         # 실행 확인, 실패한 날 자동 재실행 (매일 12:00, 14:00, 17:00, 19:00)
 |   `-- test.yml              # 자동 테스트 (코드 변경 시)
 |-- config/
 |   |-- feeds.yml         # 뉴스 소스(RSS 피드) 목록. 매체 추가, 삭제는 이 파일만 수정
 |   |-- keywords.yml      # AI 용어, 주제별 키워드 (주제 순서가 우선순위)
 |   |-- selection.yml     # 선정 설정: 사전 제외 단어, 주제 가중치, 합계 가중치, 감점, 분야 상한, 같은 사안 상한
+|   |-- news_stats.yml    # 월간 통계 설정: 시작일, 회사 사전, 여러 날 사안 기준
 |   |-- report.md.j2      # 일일 리포트 형식 템플릿
 |   `-- weekly.md.j2      # 주간 리포트 형식 템플릿
 |-- src/
@@ -81,9 +83,12 @@
 |       |-- filter_prompt.txt    # 항목별 점수 기준, 제외 기준, 같은 사건, 같은 사안, 대표 분야 기준
 |       |-- summary_prompt.txt   # 요약, 번역, 감성 태그 프롬프트
 |       `-- weekly_prompt.txt    # 주간 흐름 정리 프롬프트
+|-- scripts/
+|   `-- news_stats.py     # 점수표로 대시보드용 월간 통계 JSON 생성 (매달 실행)
 |-- tests/                # 자동 테스트 (Gemini와 매체 사이트에 요청하지 않음)
 |-- archive/              # 실행 결과 (매일 누적, 자동 커밋)
 |   |-- stats/YYYY.csv    # 연도별 실행 통계 (하루 한 줄)
+|   |-- dashboard/        # 대시보드용 월간 통계 JSON (index.json, months.json, YYYY/YYYY-MM.json)
 |   |-- logs/YYYY/MM/     # 연월별 단계 로그 (파일명이 날짜)
 |   |-- news/YYYY/MM/     # 연월별 리포트 (파일명이 날짜)
 |   `-- weekly/YYYY/YYYY-Www.md # 주간 리포트 (연도별 목록 index.md)

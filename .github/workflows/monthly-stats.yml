@@ -1,0 +1,42 @@
+name: Monthly Stats
+
+on:
+  schedule:
+    # 매달 2일 10:00 KST (UTC 01:00). 지난달 마지막 날 실행이 늦게 끝나거나 다음 날 로컬로 복구하는 경우를 위해 하루 둠
+    - cron: '0 1 2 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 일일 파이프라인과 같은 그룹이라 커밋이 겹치지 않게 차례로 실행된다
+concurrency:
+  group: ai-news-pipeline
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Seoul
+
+jobs:
+  monthly:
+    name: 월간 통계 (Monthly Stats)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - name: Install Dependencies
+        run: uv sync --locked
+      # 끝난 달 전체를 점수표에서 다시 만든다 (Gemini 호출 없음). 결과는 대시보드(underpage.github.io/dashboard)가 읽음
+      - name: Run Monthly Stats
+        run: uv run --locked scripts/news_stats.py
+      - name: Commit and Push
+        run: |
+          git config --local user.email "yoojj.dev@gmail.com"
+          git config --local user.name "yjj"
+          git add archive/dashboard/ || true
+          git diff --staged --quiet || (git commit -m "docs: 월간 뉴스 통계" && git pull --rebase && git push)

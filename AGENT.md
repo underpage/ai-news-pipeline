@@ -39,7 +39,7 @@
 | 프롬프트의 출력 형식 | `RANK_SCHEMA` / `SUMMARY_SCHEMA`, `score_articles` / `split_answers`, `parse_summary` |
 | 중요도 항목, 점수 범위 | README "선정 기준", `evaluate.CRITERIA`, `CRITERIA_MAX`, `CRITERIA_KO`, `WEIGHTED_CRITERIA`, `config/selection.yml`의 `criteria_weights`, `penalties`, `@흥미기사/feedback_server.rb`(점수표 열 이름) |
 | 제외 사유 이름 | `filter_prompt.txt`의 [제외 표시], `evaluate.EXCLUDE_REASONS`, README "선정 기준", 사전 제외 단어 묶음과 이름이 겹치는지(`config/selection.yml`의 `exclude_title`), `tests/test_evaluate_summarize.py`의 제외 사유 테스트, RATIONALE.md (제외 표시 절이 없으면 2절 아래에 새로) |
-| 대표 분야 이름 | `filter_prompt.txt`의 분야 설명과 예시, `evaluate.FIELDS`(`RANK_SCHEMA`의 enum), `config/selection.yml`의 `field_cap` 주석, README "선정 기준" |
+| 대표 분야 이름 | `filter_prompt.txt`의 분야 설명과 예시, `evaluate.FIELDS`(`RANK_SCHEMA`의 enum), `config/selection.yml`의 `field_cap` 주석, README "선정 기준", `scripts/news_stats.FIELDS`와 대시보드의 분야 색(사이트 저장소 `pages/dashboard.html`) |
 | `filter_prompt.txt`의 점수, 제외, 같은 사건, 지난 보도, 대표 분야 기준 문구 | README "선정 기준"의 항목 표와 제외 목록 |
 | `evaluate.prefilter`, `total_score`, `decide`의 순서나 계산 | README "선정 기준"의 해당 단계 |
 | `config/selection.yml` | 지난 로그로 선정 기사가 빠지지 않는지 확인 (`tools/check_prefilter.py`). 제외 단어 묶음 이름은 README "선정 기준" |
@@ -54,6 +54,7 @@
 | 로그 태그, 파일명 | 워크플로우의 `^\[TITLE\] ` 개수 세기와 `${RUN_DATE}-수집.txt` 경로 |
 | 블록 태그 추가 | `common.BLOCK_TAGS` |
 | 단계 추가, 실행 순서, 실패 시 흐름 | 워크플로우의 Job과 `src/main.py` 양쪽 (같은 흐름을 따로 구현) |
+| 점수표 열 이름, 결정 값(요약, 목록), 같은 사안 연결 열 | `scripts/news_stats.py`(`REPORTED`, `LINK_COLUMNS`) |
 | 결과 폴더 이름 (`archive`, `archive-test`) | `common.DATA_DIR`, `.gitignore`, 워크플로우의 artifact 경로, 수집 건수 확인 경로, `git add archive/`, README "폴더 구조" |
 | `config/feeds.yml`, `config/keywords.yml`의 항목 구조 | `collect.check_config` |
 | 주제 우선순위 | `config/keywords.yml`의 `topics` 순서, README "한눈에 보기" |
@@ -195,9 +196,18 @@
 - 저장은 ISO 주 연도 폴더 `archive/weekly/YYYY/`, 목록도 그 폴더의 `index.md`. 지난 주간 리포트의 기사 목록만 다시 만들 때는 `tools/weekly_relist.py` (로컬, 개요와 흐름은 그대로)
 
 
+## 월간 통계 (`scripts/news_stats.py`)
+
+- 대시보드(https://underpage.github.io/dashboard 의 News 탭, 사이트 저장소 `underpage.github.io`의 `pages/dashboard.html`)가 브라우저에서 읽는 JSON을 만듦. 매달 2일 `monthly-stats.yml`이 실행, 끝난 달 전체를 점수표에서 다시 만듦. Gemini 호출 없음
+- 결과: `archive/dashboard/index.json`(달 목록), `months.json`(달별 분야, 회사 건수), `YYYY/YYYY-MM.json`(그달 기사 수, 분야 비중, 회사 언급과 앞 3개월 기준, 여러 날 이어진 사안). `archive/stats/YYYY.csv`(실행 통계)와는 다른 파일
+- 대상은 리포트에 실린 기사(요약, 목록). 시작일, 회사 사전, 사안 기준은 `config/news_stats.yml`. 점수표가 있는 2026-10-08부터, 분야 비중은 분야 열이 생긴 10-21부터
+- 사안은 점수표의 같은 사건, 같은 사안, 지난 사안, 지난 보도 링크로 이은 무리라서 연결이 길게 이어지면 다른 사건까지 묶일 수 있음
+- 수동 실행: `uv run --locked scripts/news_stats.py` (`RUN_DATE`로 기준 날짜 지정 가능, 그 전에 끝난 달까지)
+
+
 ## 워크플로우
 
-- 일일 실행과 주간 요약은 같은 `concurrency` 그룹 (커밋 충돌 방지)
+- 일일 실행, 주간 요약, 월간 통계는 같은 `concurrency` 그룹 (커밋 충돌 방지)
 - 실행 확인과 자동 재실행(`check-run.yml`, 12:00, 14:00, 17:00, 19:00 KST. GitHub 예약 지연으로 실제 시작은 몇 시간씩 늦고 날마다 다름. 그래서 확인 시각을 여러 개 두고, 아래 15시, 23시 조건에 걸린 확인은 건너뜀): 그날 통계 줄이 없거나, 선정 성공 0(`rank_ok`), 요약 전부 실패(`summary_ok` 0), 요약 미처리(`summary_pending`)면 파이프라인을 `workflow_dispatch`로 다시 실행. Gemini 503 과부하는 몇 시간 뒤 풀리는 일이 많아서
   - 다시 돌면 같은 날 실행으로 이어짐: 수집은 첫 실행 시각부터, 선정은 남은 목록 칸만, 요약은 아직 안 된 기사만
   - 15시(`FIRST_HOUR`) 전에는 확인하지 않음(예약 확인이 다음 날 새벽까지 밀리면 그날 예약 실행 전에 기록 없음으로 보고 재실행하던 문제, 11-03). 파이프라인이 실행 중이거나 대기 중이면 건너뜀. 하루 `workflow_dispatch` 실행(테스트 실행은 빼고. 테스트 실행은 이름 끝이 "(test)")이 `MAX_RERUNS`(2)번 이상이거나 23시(`LAST_HOUR`) 이후면 재실행 없이 실패 처리해 알림(아래 "수동 복구"). 수집 0건인 날도 다시 돎(허용)
