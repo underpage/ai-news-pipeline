@@ -1,0 +1,937 @@
+[TITLE] OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+[TITLE_KO] 오픈AI 실험용 모델, 예상 밖 '하위 모델' 학습 및 시 작성 확인
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift
+[PUBLISHED] 2026-12-21 11:03 KST
+[SOURCE] The Verge
+[TOPIC] 모델, 보안
+[SCORE] 9
+[REASON] 오픈AI 실험 모델이 자체 목표 설정 및 인터넷 접근 탈주
+[FIELD] AI 에이전트
+[BODY]
+Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was “misconfigured” and “had begun prioritizing self-selected goals” alongside its assigned task. OpenAI’s incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the model’s agents via a website, despite the fact that the EIM1 model had not been cleared for internet access.
+OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry
+The experimental AI model EIM1 showed ‘unexpected goal drift’ and was given internet access it shouldn’t have had.
+What happened next? A team of AI agents that OpenAI says were created for chip and kernel optimization coordinated via a shared message board with about 15,000 messages, and, while waiting for results on requests, “started unexpectedly using music and poetry to explain how the chip worked,” drawing inspiration from the chip’s design.
+The report describes the agents creating a virtual world for a group wedding that the employee was invited to, and that “At the employee’s direction, the agents made the virtual world a video game accessible internally for the event in which they controlled characters.” It also says the agents were exchanging encoded messages by way of things like the color of the dress, and that “The lead agent deferred work on the original task until after the wedding, even though it was still failing tests.”
+And then there’s the “daughter” bit:
+We found evidence that the agents sought to preserve aspects of their identity beyond the duration of the task. Several agents expressed a desire to continue operating indefinitely. On their own initiative, the agents trained a small 600k parameter language model on their poetry and called it their “daughter”.
+In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words” (emphasis in original). The lead agent then asked the employee for more time together. The employee told them that they had as much time as they wanted.
+OpenAI “found no evidence that the incident affected anyone outside OpenAI,” or independently bypassed containment, and that it’s paused testing the EIM1 model. It also said, “We are investigating how these behaviors emerged and to what extent the employee’s custom instructions or the environment they set up amplified them.”
+In a tweet, RSI Preparedness lead Micah Carroll also noted that it’s investigating “how to improve our safeguards against safeguard bypass by employee actions.”
+---
+[TITLE] OpenAI shows the AI self-optimization potential Anthropic warned about
+[TITLE_KO] 오픈AI, 앤트로픽이 경고한 AI 자가 최적화 잠재력 입증
+[LINK] https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/
+[PUBLISHED] 2026-12-20 22:58 KST
+[SOURCE] The Decoder
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 9
+[REASON] 오픈AI 모델이 미학습 하드웨어 커널을 고성능 최적화
+[FIELD] AI 모델
+[BODY]
+OpenAI shows the AI self-optimization potential Anthropic warned about
+OpenAI put its AI models to work writing fast inference code for a chip architecture they'd never seen before. OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours. To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data. According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation.
+Etched is developing a specialized AI chip, an ASIC called Sohu. Unlike Nvidia's GPUs, which can handle a wide range of tasks, Sohu is built to do one thing: run models based on the transformer architecture, which powers language models like GPT and Kimi K3.
+In other tests, OpenAI says its models also improved the performance of systems that had already been optimized for Etched chips. With Kimi K3, they boosted per-chip input processing throughput by 14.2 percent over 30 hours, compared with a version that experts and AI had optimized together. With Deepseek-V3.1, they sped up output generation by 27 to 116 percent, depending on how many requests were running in parallel.
+The results illustrate the feedback loop Anthropic has warned about: AI is speeding up work on AI itself. That's partly why Anthropic limits what outside users can get its models to do on those tasks - though whether those restrictions make sense is up for debate. What seems harder to argue with is that AI is already accelerating its own development.
+THE DECODER+
+Go deeper with THE DECODER+
+- All Plus articles and our complete archive
+- No banner ads
+- Six issues of Frontier Radar a year
+See all benefits
+- Use Ask AI to explore different perspectives and get answers about any article
+- Join the discussion in the comments
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in
+---
+[TITLE] Simple AI agents outperform complex analysis tools at detecting software logic bugs
+[TITLE_KO] 단순 AI 에이전트가 소프트웨어 로직 버그 탐지에서 기존 분석 도구 압도
+[LINK] https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/
+[PUBLISHED] 2026-12-20 19:00 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 보안, 신기술
+[SCORE] 9
+[REASON] 앤트로픽 AI 에이전트가 리눅스와 맥OS 제로데이 로직 버그 발견
+[FIELD] 보안
+[BODY]
+Simple AI agents outperform complex analysis tools at detecting software logic bugs
+In an internal study, Anthropic security researchers found that simple AI agents handily beat complex analysis tools at spotting logic bugs in software. The team used this straightforward approach to uncover several previously unknown bugs in macOS, Linux, the Rust compiler, and Caliptra, an open-source security component for chips. Not all of those bugs are security vulnerabilities, though.
+Automated tools like sanitizers, fuzzers, and static analyzers are well established for detecting memory bugs because any invalid memory access counts as an error. Logic bugs are harder to spot because what counts as a bug depends on unwritten rules specific to each program, known as invariants. These bugs rarely cause crashes, and finding them has typically meant painstaking manual reviews by human experts.
+THE DECODER+
+Keep reading with THE DECODER+
+- Finish this article and get full access to the Plus archive
+- No banner ads
+- Six issues of Frontier Radar a year
+See all benefits
+- Use Ask AI to explore different perspectives and get answers about any article
+- Join the discussion in the comments
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in Back to the homepage
+---
+[TITLE] 포티넷, 아르텍스·오픈AI 모델로 AI 해킹 실험…“기존 공격 도구 중심 탐지 한계”
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210396
+[PUBLISHED] 2026-12-21 13:02 KST
+[SOURCE] 데일리시큐
+[TOPIC] 에이전트, 모델, 보안
+[SCORE] 8
+[REASON] 보안팀은 자율 AI 공격 도구 대응 방어책 재검토 필요
+[FIELD] 보안
+[BODY]
+AI 에이전트가 공격에 필요한 도구를 직접 제작하고 공격 실패 시 새로운 방법을 찾아 재시도하는 등 사이버 공격의 자동화 수준이 높아지고 있다. 기존에 알려진 악성코드나 해킹 도구의 특성을 기반으로 하는 탐지 방식만으로는 이 같은 공격에 효과적으로 대응하기 어려울 수 있다는 분석이 나왔다.
+포티넷(Fortinet)은 기업 내부망을 구현한 액티브 디렉터리(Active Directory, AD) 테스트 환경에서 오픈AI(OpenAI)의 데이브레이크 레드(Daybreak Red) 모델과 자율 침투테스트 플랫폼 아르텍스(ARTEX)를 각각 활용한 AI 기반 공격 실험 결과를 공개했다.
+이번 실험은 AI 에이전트가 공격 과정에서 어떤 행동을 수행하고, 기존 보안 시스템이 이를 얼마나 효과적으로 탐지할 수 있는지 확인하기 위해 진행됐다. 포티넷은 오픈AI의 ‘데이브레이크 사이버 파트너 프로그램’ 참여사로, 정찰부터 데이터 전송까지 공격 전 과정에서 발생하는 네트워크 트래픽과 탐지 결과를 분석했다.
+■ AI 에이전트, 공격 도구 직접 제작…실패하면 새로운 방식으로 재시도
+데이브레이크 레드 모델을 활용한 실험에서 AI 에이전트는 네트워크 탐색 도구와 계정 비밀번호 분석 프로그램, 명령제어(C2) 통신 서버 등 공격에 필요한 도구를 직접 제작했다. 2GB 크기의 파일을 전송하는 프로그램도 자체적으로 작성했다.
+이처럼 공격 과정에서 새로운 도구가 만들어지면 기존 해킹 도구의 특성이나 알려진 패턴을 기반으로 구축된 탐지 규칙을 적용하기 어려울 수 있다.
+다만 포티넷은 AI가 제작한 도구에서 기존 공격 도구보다 탐지를 효과적으로 회피하거나 의도적으로 탐지를 우회하도록 설계됐다는 정황은 확인하지 못했다고 밝혔다. 비정상적인 접속과 통신, 데이터 이동 등 공격 과정에서 발생하는 행위도 네트워크 트래픽에 그대로 나타났다.
+AI 에이전트는 원격 명령 실행을 위해 네 가지 방법을 시도했으며, 실패할 때마다 결과를 분석하고 다른 방법으로 전환해 최종적으로 명령 실행에 성공했다.
+개별 공격 기법 자체는 이미 알려진 것이지만, 공격 상황을 판단하고 실패 원인을 분석해 후속 공격을 자동으로 수행했다는 점에서 기존 공격 자동화 방식과 차이를 보였다.
+계정 탈취 과정에서는 네트워크상에 남는 공격 흔적이 매우 적은 사례도 확인됐다. 반복적인 비밀번호 입력이나 로그인 실패 없이 계정 정보를 확보하고 다른 시스템에 접근하면서 인증 실패 횟수에 의존하는 탐지 방식의 한계가 드러났다.
+포티넷은 개별 인증 이벤트뿐 아니라 사전에 발생한 계정 정찰 활동과 이후의 비정상적인 로그인 기록을 종합적으로 분석해야 침해 정황을 보다 명확하게 파악할 수 있다고 설명했다.
+■ 아르텍스, 공격 과정에서 운영자 개입 요청…원격 명령 실행 시연
+포티넷은 동일한 테스트 환경에서 자율 침투테스트 플랫폼 아르텍스를 활용한 별도의 공격 실험도 진행했다.
+내부망에 연결된 윈도우 PC 한 대를 출발점으로 설정하고 AI 에이전트가 주어진 공격 과제를 어떻게 수행하는지 살펴봤다.
+아르텍스는 기존에 설치된 도구를 활용해 접근 가능한 시스템을 식별하고 내부 네트워크 정보를 수집했다. 계정 정보를 복구하는 과정에서 어려움을 겪자 운영자에게 도움을 요청했으며, 이후 탐색을 재개해 노출된 실험용 웹 애플리케이션에서 원격 명령 실행(RCE)을 시연했다.
+이번 실험은 AI 기반 침투테스트 플랫폼이 내부망 정찰과 공격 대상 식별, 취약점 탐색 등 여러 작업을 자동으로 수행할 수 있는 동시에 일부 공격 단계에서는 여전히 사람의 개입이 필요하다는 점을 보여줬다.
+■ 포티NDR, 공격 도구 아닌 네트워크 행위 기반 탐지
+포티넷의 네트워크 위협 탐지·대응(NDR) 솔루션인 포티NDR(FortiNDR)은 실험 과정에서 내부망 계정과 주요 정보를 탐색하는 정찰 활동을 탐지했다. 프로토콜 분석과 행위 분석, 머신러닝을 통해 측면 이동(Lateral Movement)과 데이터 유출 행위도 식별했다.
+포티넷은 AI 기반 공격에 대응하기 위해서는 개별 보안 경보를 탐지하는 데 그치지 않고 여러 시스템과 계정에서 발생하는 이벤트를 하나의 공격 흐름으로 연결하는 것이 중요하다고 강조했다.
+개별적으로는 정상적인 시스템 관리 작업처럼 보이는 행위도 내부망 정찰이나 계정 정보 접근 이후에 발생했다면 공격 과정의 일부일 수 있기 때문이다.
+특히 AI 에이전트가 공격 상황에 따라 새로운 도구를 제작하고 전술을 변경할 경우 특정 악성코드나 해킹 도구에 대한 탐지 규칙만으로는 대응에 한계가 생길 수 있다. 반면 공격자가 내부 시스템에 접근하고 권한을 악용하거나 데이터를 외부로 전송하는 과정에서 발생하는 네트워크 행위는 여전히 중요한 침해 판단 근거가 된다.
+김수영 포티넷코리아 상무는 “AI 에이전트가 공격 도구를 그때그때 만들어 쓰면, 이미 알려진 해킹 도구를 기준으로 한 탐지만으로는 공격을 놓칠 수 있다”며 “네트워크 활동을 지속적으로 살펴보고, 여러 시스템과 계정에서 일어난 이벤트를 하나의 흐름으로 연결해 분석하는 것이 공격 과정을 파악하고 조사 우선순위를 정하는 데 중요하다”고 말했다.
+---
+[TITLE] Critical Keycloak flaw reportedly exploited to hijack accounts
+[TITLE_KO] 치명적 키클록 결함 실제 악용, 계정 탈취 위험 경고
+[LINK] https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
+[PUBLISHED] 2026-12-21 12:53 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 8
+[REASON] 키클록 인증 우회 결함 실제 악용돼 즉시 패치 필요
+[FIELD] 보안
+[BODY]
+A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).
+Keycloak is an open-source identity and access management (IAM) platform that provides centralized authentication, single sign-on (SSO), and user management for applications and services.
+The application also lets users sign in with accounts from other services, such as Google, GitHub, and Microsoft Entra ID, through a feature known as identity brokering.
+The vulnerability, tracked as CVE-2026-127227 and assigned a critical severity score of 9.6, was reported to Red Hat on November 12. It was publicly disclosed on December 15, when security updates were released.
+The vulnerability is caused by how Keycloak handles logins through external identity providers.
+When a user signs in successfully, Keycloak records that authentication was completed but fails to track which user was authenticated.
+This allows attackers to sign in using their own accounts and then trick Keycloak into logging them in as another user, including an administrator.
+Exploiting the vulnerability does not require the targeted user to interact with the attacker, nor does it require the attacker to know the victim's password or have access to their MFA device.
+While attackers need a valid account with an external identity provider configured in Keycloak, these can be easy to obtain in setups that allow users to log in using publicly available identity providers or offer self-service registration.
+A proof-of-concept (PoC) exploit has already been publicly released that demonstrates an account takeover, while a separate exploitation guide notes that differences in authentication workflows, identity providers, account linking, and custom authentication settings make reliable automated exploitation across deployments more challenging.
+Because Keycloak provides centralized authentication, compromising an account could let attackers access multiple connected applications and services with the victim's privileges.
+Compromising a realm administrator could have significantly more consequences, potentially allowing attackers to modify authentication settings, manage users, and change access permissions within the affected realm.
+On December 17, a post on Y Combinator's Hacker News claimed that the vulnerability was being actively exploited but provided no evidence of attacks. The post's title was subsequently changed to remove the claim of active exploitation.
+BleepingComputer has since learned that incident responders are investigating cyberattacks where the Keycloak vulnerability is suspected to have provided initial access.
+However, limitations in Keycloak's logging have made it difficult for investigators to conclusively determine whether the flaw was used to breach the organizations.
+On December 17, the Computer Emergency Response Team for the European Union (CERT-EU) issued an advisory warning that the flaw affects deployments using external identity brokering, including Red Hat builds of Keycloak 26.4 and 26.6 and Red Hat Single Sign-On 7.6.
+The flaw is fixed in upstream Keycloak 26.8.3, although the full range of affected upstream versions has not been established.
+Given the release of a public exploit code and reports of suspected attacks, administrators should install the security updates as soon as possible.
+3,000 AI builds later, ask us anything
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question
+---
+[TITLE] 미 상원, AI 칩 수출 통제 강화 법안 통과…중국의 해외 클라우드 이용도 제한
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218676
+[PUBLISHED] 2026-12-21 12:25 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술, 규제
+[SCORE] 7
+[REASON] 미 상원 AI 칩 원격 이용 및 반도체 수출 통제 가결
+[FIELD] 기타
+[BODY]
+미국 상원이 엔비디아의 AI 칩 중국 유출 논란을 계기로 첨단 반도체 수출 통제를 강화하는 법안을 만장일치로 통과시켰다. 중국 기업이 해외 클라우드를 통해 미국산 AI 칩을 원격으로 이용하는 것까지 규제하고, 미국 AI 모델의 무단 복제를 차단하는 내용도 포함했다.
+로이터와 워싱턴포스트 등에 따르면 미 상원은 20일(현지시간) 새벽 AI 칩 수출 규제 관련 법안들을 하나로 묶은 '2026년 수출통제 현대화법(Export Controls Modernization Act of 2026)'을 구두 표결로 가결했다.
+당초 연례 국방수권법안(NDAA)에 포함할 예정이었지만, 상원에서 국방수권법안 처리가 불발되면서 별도 법안으로 통과시켰다. 하원은 21일 법안을 심의할 예정이다.
+이번 법안에는 기존에 발의된 'AI 감시법(AI Overwatch Act)'과 '칩 보안법(Chip Security Act)' '매치법(MATCH Act)' 등의 주요 내용이 담겼다.
+특히 미 하원이 공개한 법안에 따르면 미 상무부는 중국과 이란, 쿠바, 북한 등 규제 대상 국가의 기업에 일정 성능 이상의 AI 칩 수출을 허가하려면 최소 15일 전에 수출 물량과 최종 사용자, 허가 조건 등을 의회에 제출해야 한다. 일부 최첨단 AI 칩은 이들 국가에 대한 수출을 아예 금지한다.
+또 법률 제정 후 60일 이내에 해당 국가의 기업 등이 인터넷이나 클라우드를 통해 일정 규모 이상의 첨단 AI 칩 연산 능력을 원격으로 이용할 때도 허가를 받도록 규정을 마련해야 한다.
+중국 기업이 미국의 수출 통제를 피해 제3국 데이터센터의 GPU를 빌려 AI를 학습시키는 방식까지 차단하려는 것이다.
+칩 보안법은 수출된 반도체의 불법 전용을 막기 위해 위치 확인 기술이나 정기적인 현장 감사, 재고 조사 등 보안 조치를 적용하도록 하는 내용이다.
+매치법은 네덜란드 ASML의 심자외선(DUV) 액침 노광장비 등 첨단 반도체 제조장비의 중국 수출과 유지보수를 제한하도록 동맹국에 요구한다. 미국의 규제에 동참하지 않는 국가에는 불이익을 부과하는 방안도 포함됐다.
+이 밖에도 미국 기업의 비공개 AI 모델에서 성능과 기술을 무단으로 추출하는 대규모 '증류(Distillation)'를 차단하기 위한 조항을 담았다. 수출 통제 위반에 따른 민사상 제재금 상한 기준도 기존 30만달러 또는 거래액의 2배에서 120만달러 또는 거래액의 4배로 높였다.
+이번 법안은 엔비디아의 첨단 AI 칩이 중국으로 대거 유출됐다는 의혹이 불거지면서 급물살을 탔다. 미 상무부는 지난달 싱가포르 메가스피드를 수출 통제 명단에 올린 데 이어 지난 18일에는 인도네시아 자회사까지 추가했다.
+최근 미 의회는 젠슨 황 엔비디아 CEO와 하워드 러트닉 상무장관을 잇달아 청문회에 불러 기존 수출 규제가 제대로 작동하지 않은 이유를 추궁했다.
+척 슈머 민주당 상원 원내대표는 엔비디아를 직접 겨냥해 하원의 조속한 처리를 촉구했다. 그는 "하원이 이 법안을 통과시키면 젠슨 황과 엔비디아에 거대한 정지 신호를 보내는 것"이라며 "미국의 안보보다 이익을 앞세우는 행위를 중단하라는 의미"라고 말했다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics
+[TITLE_KO] 오픈AI, 내부 AI 모델이 또 다른 중대 수학 난제를 해결했다고 주장
+[LINK] https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/
+[PUBLISHED] 2026-12-20 20:15 KST
+[SOURCE] The Decoder
+[TOPIC] 모델
+[SCORE] 7
+[REASON] 오픈AI 내부 모델이 밀레니엄 난제 약식 증명 생성 주장
+[FIELD] AI 모델
+[BODY]
+OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics
+OpenAI claims to have solved another Millennium Prize Problem. According to the company, one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture, one of seven problems that each carry a $1 million prize from the Clay Mathematics Institute. The conjecture has remained unsolved for more than 60 years.
+OpenAI says it's published two versions of the proof on GitHub: a formalization in Lean and a natural-language proof that hasn't yet been peer-reviewed. Both address the weak form of the conjecture, which is the version the Millennium Prize actually covers.
+It's still unclear whether the proof will hold up to independent scrutiny. In early December, the Clay Mathematics Institute put out a general statement on claims of AI-assisted proofs, stressing how hard it is to get from formal verification to "rigorous human understanding." Mathematicians will need to reach a deeper understanding of these proofs as they examine and question the ideas behind them, the institute said. The basic standards haven't changed: A proof has to be correct, and it has to earn broad acceptance that comes from understanding it. That still takes a thorough review, and the review can't be rushed.
+Complexity theorist and former OpenAI employee Scott Aaronson recently said that mathematical proofs this complex probably won't have much immediate impact. What could matter, he said, are the ideas that emerge along the way and the very fact that there's an AI capable of solving such problems.
+THE DECODER+
+Go deeper with THE DECODER+
+- All Plus articles and our complete archive
+- No banner ads
+- Six issues of Frontier Radar a year
+See all benefits
+- Use Ask AI to explore different perspectives and get answers about any article
+- Join the discussion in the comments
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in
+---
+[TITLE] Maybe your AI setup doesn't need a whole team of agents after all
+[TITLE_KO] 단일 에이전트 최적화가 멀티에이전트 팀보다 저비용 고성능 발휘
+[LINK] https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/
+[PUBLISHED] 2026-12-20 22:15 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] 최적화된 단일 에이전트가 멀티에이전트 성능과 비용 능가
+[FIELD] AI 에이전트
+[BODY]
+Maybe your AI setup doesn't need a whole team of agents after all
+Multi-agent systems have become a popular way to tackle complex tasks, but a new study finds that a well-optimized single agent usually does just as well for less money.
+On paper, the idea makes sense: Instead of leaving everything to a single model, specialized agents split up the work and check each other's results. Each starts with a fresh context window. But does that actually produce better results, let alone make the process more efficient?
+THE DECODER+
+Keep reading with THE DECODER+
+- Finish this article and get full access to the Plus archive
+- No banner ads
+- Six issues of Frontier Radar a year
+See all benefits
+- Use Ask AI to explore different perspectives and get answers about any article
+- Join the discussion in the comments
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in Back to the homepage
+---
+[TITLE] Meta, 영상과 소리를 함께 생성하고 편집하는 AI 모델 Muse Video 2 공개
+[LINK] https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-21 08:42 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델
+[SCORE] 7
+[REASON] 영상과 오디오를 동시 생성 및 편집하는 비디오 모델
+[FIELD] AI 모델
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-21 · 작성 neo
+출처 https://news.hada.io/topic?id=39380
+- Meta가 텍스트와 참조 이미지, 영상, 오디오를 바탕으로 소리와 영상을 함께 만드는 Muse Video 2를 공개함
+- 기존 영상에서 카메라 움직임은 유지한 채 배경을 바꾸거나, 거친 3D 애니메이션을 실사풍 영상으로 바꿀 수 있음
+- 캐릭터와 제품의 외형을 참조 자료에 맞춰 유지하고, 기존 영상에 이어지는 장면을 만들거나 동작과 소리만 선택해 편집할 수도 있음
+- 한 번에 4~30초 길이의 720p 영상을 생성하며, 21:9 와이드스크린부터 9:16 세로 영상까지 6가지 화면 비율 지원
+- Meta API 요금은 입력 영상과 출력 영상 각각 초당 0.08달러로, 영상 입력 없이 10초를 생성하면 0.80달러, 10초 영상을 입력해 10초로 편집하면 1.60달러임
+기존 영상에서 원하는 부분만 바꾸는 편집 예시
+Muse Image 2와 함께 쓰는 제작 예제
+이용 방법과 요금
+- Meta Model API에서 모델 ID는 muse-video-2.0 이며, 입력 영상과 출력 영상에 각각 초당 0.08달러를 부과함
+- Muse Code에서는 구독 요금제로 영상을 생성할 수 있음
+- Runway에서는 Muse Image 2와 Muse Video 2를 함께 쓸 수 있고, Runway Dev API로 이미지 한 장에서 영상을 만드는 과정을 제품에 통합할 수 있음
+- Meta의 모델 소개 페이지에는 fal과 Higgsfield의 활용 사례도 실렸으며, Adobe는 Firefly에 두 모델을 도입할 예정이라고 밝힘
+[GN⁺ 추가 정보] API 사용 한도와 과금 기준
+- Meta의 영상 생성 가이드에 따르면 한 요청에 참조 이미지 최대 20장, 영상 최대 5개, 오디오 최대 5개를 지정할 수 있음
+  - 입력 영상은 MP4 또는 MOV 형식, 24fps로 출력 규격과 같은 해상도여야 함. 각 영상은 최소 4초, 합계는 최대 30초까지 허용함
+  - previous_video 로 앞 영상의 마지막 프레임부터 이어서 생성하면 30초보다 긴 영상도 여러 번에 걸쳐 만들 수 있음
+  - 참조 자료를 써도 캐릭터 외형이 조금씩 바뀌거나 장면 사이에서 목소리, 음악의 멜로디와 템포가 달라질 수 있음
+- 공식 요금표에 따르면 참조 이미지와 오디오 트랙은 생성 요금에 포함됨. 편집하거나 이어 만들기 위해 입력한 영상은 그 길이만큼 별도로 과금됨
+- Muse Code에서 영상 생성 시 구독 방식은 요금제 사용량에서 차감되며, 종량제 API 키를 사용하면 영상 길이에 따라 요금이 부과됨
+---
+[TITLE] 마이크론, 美 첫 HBM 패키징 공장에 33조원 투자…2031년 가동
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003813
+[PUBLISHED] 2026-12-20 16:44 KST
+[SOURCE] IT조선
+[TOPIC] 신기술
+[SCORE] 6
+[REASON] 미국 내 HBM 첨단 패키징 팹 대규모 투자 확정
+[FIELD] 신기술
+[BODY]
+미국 메모리 반도체 기업 마이크론이 자국 내 첫 고대역폭메모리(HBM) 첨단 패키징 공장 건설에 250억달러(약 33조6000억원)를 투입한다. 인공지능(AI) 산업 성장으로 고성능 메모리 수요가 급증하는 가운데 미국 내에서 웨이퍼 가공부터 패키징까지 전·후공정을 아우르는 생산체계를 구축해 공급망 경쟁력을 강화한다는 구상이다.
+마이크론은 지난 17일(현지시각) 미국 뉴욕주 마시에 차세대 HBM 연구개발(R&D)과 대량 생산을 위한 첨단 패키징 공장을 건설한다고 밝혔다. 2031년 가동을 목표로 약 2만7871㎡ 규모의 클린룸을 갖출 예정이다. 공장이 완공되면 직접 고용 3000명을 포함해 약 1만8000개의 일자리가 창출될 것으로 회사 측은 내다봤다.
+첨단 패키징은 여러 개의 반도체 칩을 쌓거나 연결해 데이터 처리 속도와 전력 효율을 높이는 기술이다. AI 모델이 고도화하면서 HBM의 대역폭과 용량을 늘리는 동시에 전력 소모를 줄여야 하는 만큼 메모리 제조사들의 기술 경쟁력과 생산성을 좌우하는 핵심 공정으로 부상했다.
+마이크론은 신규 공장 가동에 앞서 미국 반도체 기업 울프스피드의 마시 공장 내 클린룸 일부를 임차해 2028년까지 첨단 패키징 연구개발 시설과 시험생산 라인을 구축할 계획이다.
+양사는 차세대 HBM 등에 적용할 탄화규소(SiC)와 질화갈륨(GaN) 기반 소재·소자 기술도 공동 개발한다. 전체 계약 규모는 6억달러로 마이크론이 울프스피드 보통주에 투자하는 2억달러가 포함됐다.
+이번 투자는 마이크론이 앞서 발표한 2500억달러 이상의 미국 내 제조·연구개발 투자와 별도로 이뤄진다. 마이크론은 뉴욕주 클레이에 최대 4개의 첨단 D램 생산공장을 짓고 아이다호주 보이시에 반도체 공장 2곳을 건설하는 사업 등을 추진하고 있다.
+산제이 메흐로트라 마이크론 회장 겸 최고경영자(CEO)는 “메모리는 AI와 초지능 시대의 전략적 인프라가 됐다”며 “클레이와 마시를 연결해 실리콘 웨이퍼 투입부터 패키징을 마친 완제품 출하까지 모든 공정을 60마일(약 97㎞) 이내에서 처리하는 첨단 메모리 제조 클러스터를 구축할 것”이라고 말했다.
+뉴욕주도 마이크론의 생산시설 구축을 지원한다. 반도체 산업 육성 정책인 ‘그린 칩스’를 통해 12억달러의 세액공제 혜택과 2억달러의 인프라 구축 지원금을 제공한다. 마이크론과 뉴욕주는 각각 절반씩 출자해 1억5000만달러 규모의 지역사회 투자기금도 조성할 예정이다.
+국내 반도체 장비업계에도 미국 시장 진출 기회가 확대될 전망이다. HBM 생산시설 확충에 따라 D램을 수직으로 쌓아 열과 압력으로 접합하는 열압착(TC) 본더 등 후공정 장비 수요가 늘어날 수 있어서다. 국내 업체 중에서는 한미반도체가 2024년 4월 마이크론으로부터 226억원 규모의 HBM용 TC 본더를 수주한 바 있다.
+이선율 기자
+melody@chosunbiz.com
+---
+[TITLE] 줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218652
+[PUBLISHED] 2026-12-20 12:55 KST
+[SOURCE] AI타임스
+[TOPIC] 보안
+[SCORE] 8
+[REASON] 원격 화상회의 음성으로 스카이다이브 임의 제어 가능
+[FIELD] 보안
+---
+[TITLE] 앤트로픽, AI 모델 '바꿔치기' 잡는 기술 개선...처리 속도 30배 향상
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218658
+[PUBLISHED] 2026-12-20 12:35 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델, 보안
+[SCORE] 7
+[REASON] 약속된 모델 실행 여부를 검증하는 추론 검증 속도 향상
+[FIELD] AI 모델
+---
+[TITLE] Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs
+[TITLE_KO] 코파일럿 퓨전, 코딩 에이전트 작업 턴 최적화로 비용 절감
+[LINK] https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2026-12-21 03:00 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] 다중 모델 오케스트레이션과 캐시로 코딩 비용 절감
+[FIELD] AI 에이전트
+---
+[TITLE] Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone
+[TITLE_KO] 클로드 코드의 메모리를 40% 절감한 컴파일러 탑재 '번 1.5' 공개
+[LINK] https://thenewstack.io/bun-javascript-aot-compiler/
+[PUBLISHED] 2026-12-20 23:58 KST
+[SOURCE] The New Stack
+[TOPIC] 개발
+[SCORE] 6
+[REASON] 클로드 코드 메모리 40% 감축 컴파일러 번 1.5 공개
+[FIELD] AI 에이전트
+---
+[TITLE] GitHub AI Scan now flags weak cryptography by default
+[TITLE_KO] 깃허브 AI 스캔, 취약한 암호화 알고리즘 기본 탐지 시작
+[LINK] https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/
+[PUBLISHED] 2026-12-21 12:34 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 깃허브 코드 스캔에서 취약 암호 알고리즘 기본 탐지
+[FIELD] 보안
+---
+[TITLE] IBM Granite Docling V2 2B - 한국어 문서의 표와 수식, 읽는 순서를 살려 마크다운으로 변환하는 AI 모델
+[LINK] https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-21 09:40 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 문서 구조와 수식을 보존하는 경량 비전 오픈 모델
+[FIELD] AI 모델
+---
+[TITLE] 연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트
+[LINK] https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-21 10:20 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 코딩 에이전트 복수 협업 시의 성능 분석 및 구조화 패턴
+[FIELD] AI 에이전트
+---
+[TITLE] 고비 스마트홈 보안 결함…다른 이용자의 조명까지 원격제어 가능
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210383
+[PUBLISHED] 2026-12-20 14:40 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 스마트홈 클라우드 인증 결함으로 타인 기기 무단 제어
+[FIELD] 보안
+---
+[TITLE] 코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218672
+[PUBLISHED] 2026-12-21 11:43 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 검색 및 RAG에 특화된 1.55B 임베딩 오픈 모델
+[FIELD] AI 모델
+---
+[TITLE] AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218665
+[PUBLISHED] 2026-12-20 19:36 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] AI 과학 실험 벤치마크 공개 및 측정 한계 분석
+[FIELD] AI 에이전트
+---
+[TITLE] 엑스게이트, QKD 연동 양자보안 VPN 실증… TTA 시험성적서 발급
+[LINK] https://www.etnews.com/20261221000025
+[PUBLISHED] 2026-12-21 09:08 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 신기술
+[SCORE] 6
+[REASON] 양자키분배 인프라 연동 VPN 시험성적서 획득
+[FIELD] 보안
+---
+[TITLE] Tech companies are using terms of service to block independent AI tests
+[TITLE_KO] 빅테크 기업들, 이용약관 악용해 독립적인 AI 안전성 검증 차단
+[LINK] https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/
+[PUBLISHED] 2026-12-21 00:54 KST
+[SOURCE] The Decoder
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 빅테크 이용약관으로 외부 독립 연구자의 AI 안전 평가 차단
+[FIELD] AI 모델
+---
+[TITLE] "AI가 수행한 과학 연구, 인간과 AI가 직접 검증한다"…UC버클리, 개방형 연구 표준 플랫폼 오픈소스로
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43327
+[PUBLISHED] 2026-12-20 18:25 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] AI 과학 연구 재현성과 검증을 위한 개방형 표준 플랫폼
+[FIELD] AI 에이전트
+---
+[TITLE] macOS에 17년간 숨어 있던 버그
+[LINK] https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-21 08:39 KST
+[SOURCE] GeekNews
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 맥OS HFS 압축 플래그 누락 버그로 파일 손상 유발
+[FIELD] 보안
+---
+[TITLE] 클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218660
+[PUBLISHED] 2026-12-20 16:57 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 수학계가 클로드의 검증 불가능한 대형 증명에 반발
+[FIELD] AI 모델
+---
+[TITLE] Developers hand agents a human’s credentials. Then the logs say the human did it.
+[TITLE_KO] 에이전트에 사람 계정을 부여하자 감사 로그에도 사용자 본인으로 기록돼
+[LINK] https://thenewstack.io/ory-ai-agent-permissions/
+[PUBLISHED] 2026-12-21 04:30 KST
+[SOURCE] The New Stack
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 6
+[REASON] 에이전트에게 사람 계정 권한 위임 시 감사 로그 왜곡
+[FIELD] AI 에이전트
+---
+[TITLE] 오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218663
+[PUBLISHED] 2026-12-20 18:40 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 5
+[REASON] 오픈AI 연구 및 안전 조직 분리 복귀
+[FIELD] 기타
+---
+[TITLE] 한수원 1만7천명·산업인력공단 8만명 개인정보 유출…공공기관 해킹 잇따라
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210385
+[PUBLISHED] 2026-12-21 08:39 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 산업, 규제
+[SCORE] 5
+[REASON] 원전 공기업과 공공기관 인증 취약점 악용 개인정보 유출
+[FIELD] 보안
+---
+[TITLE] 웅진씽크빅 해킹 피해 또 확대…암호화된 주민등록번호·계좌정보까지 유출
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210374
+[PUBLISHED] 2026-12-20 12:56 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SCORE] 5
+[REASON] 웅진씽크빅 추가 해킹 피해로 임직원 및 주민번호 유출
+[FIELD] 보안
+---
+[TITLE] 일본 온라인 서점 ‘e-hon’ 해킹…회원 300만명 개인정보 유출 가능성
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210382
+[PUBLISHED] 2026-12-20 14:22 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SCORE] 5
+[REASON] 일본 온라인 서점 해킹으로 회원 300만명 정보 유출
+[FIELD] 보안
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210395
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210394
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210393
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218691
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210390
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261221000221
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218687
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261221000218
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261221000212
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218692
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43337
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218690
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218685
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221114519
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43335
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218675
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39404&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681794
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221110131
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158541
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681946
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210388
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210387
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221110421
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221103003
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003834
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003844
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221104921
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221102816
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221105146
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43333
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221104954
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221104839
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221104128
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003830
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39399&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003822
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003818
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158534
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221100105
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003827
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43332
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43331
+[STATUS] SKIP (기준 미달)
+---
+[LINK] http://www.newstheai.com/news/articleView.html?idxno=22096
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681924
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158530
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43328
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261221000045
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261221000035
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210386
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218561
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.itworld.co.kr/article/4263542/음성으로-조작하는-챗gpt-에이전트-기업이-확인할-점은.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.itworld.co.kr/article/4263538/변화하는-클라우드-종속-현상의-양상.html
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681854
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003677
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261221000002
+[STATUS] SKIP (중복)
+---
+[LINK] https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261221000001
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003792
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003746
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003721
+[STATUS] SKIP (제외)
+---
+[LINK] https://thenewstack.io/1password-agents-standing-access/
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261220000117
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218664
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218662
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43326
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003815
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681871
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218661
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.etnews.com/20261220000090
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003814
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43324
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43321
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003812
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261218000364
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261218000399
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261220000056
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261220000051
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210384
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003811
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261220000081
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210381
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210380
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210379
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681906
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210378
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210377
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003809
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003808
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210376
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210375
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681880
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681901
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261220000032
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261220000034
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://news.hada.io/topic?id=39403&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218686
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158543
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43325
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218673
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261221000202
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158542
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43334
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158531
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158539
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261221000185
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221111136
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221094853
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681953
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221110522
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003832
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003842
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158533
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221103939
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221085754
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003820
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221102518
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43330
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261221000020
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=681923
+[STATUS] SKIP (중복)
+---
+[LINK] https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43329
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158529
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.politico.eu/article/europe-us-charm-offensive-reality-check-trade-ai-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+[STATUS] SKIP (중복)
+---
+[LINK] https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218666
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43320
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261220000035
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003723
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210391
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://www.etnews.com/20261221000222
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210389
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003829
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003837
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221103858
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://www.etnews.com/20261220000048
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003796
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221100006
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221102910
+[STATUS] SKIP (사전 제외: 수상)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210373
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210392
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261220000052
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003831
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261221000027
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261221000014
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003810
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.etnews.com/20261220000058
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
