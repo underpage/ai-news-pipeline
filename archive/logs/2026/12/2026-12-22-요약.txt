@@ -18,3 +18,187 @@
 ---
 [요약 오류] https://www.dailysecu.com/news/articleView.html?idxno=210435 - 요약 실패: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}
 ---
+[TITLE] OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code
+[LINK] https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/
+[PUBLISHED] 2026-12-22 18:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 개발, 모델, 보안
+[SCORE] 9
+[REASON] 소스코드 없이 취약점 분석과 패치가 가능한 모델 등장
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+OpenAI의 GPT-6.2 Cyber, 소스코드 없이 취약점을 찾고 수정
+
+**[영문 3줄 요약 (Original)]**
+- OpenAI introduced GPT-6.2 Cyber, a model that discovers software vulnerabilities, develops patches, and tests whether attackers can bypass them, even without access to the original source code.
+- In ExploitBench Plus it succeeded in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2, and it can analyze and patch binaries, including compiled software, third-party libraries, and firmware.
+- It is available to select Daybreak Red customers and through Amazon Bedrock, and OpenAI tightened account security, improved misuse monitoring, and added controls to block high-risk activities.
+
+**[국문 3줄 요약 (Translated)]**
+- OpenAI가 GPT-6.2 Cyber를 공개했는데, 이 모델은 원본 소스코드에 접근하지 못해도 소프트웨어 취약점을 찾고 패치를 개발하며 공격자가 이를 우회할 수 있는지 시험한다.
+- ExploitBench Plus에서 82.7%의 성공률을 기록해 Gemini Titanium의 63.5%, Mythos 5.2의 36.5%를 앞섰으며, 컴파일된 소프트웨어와 서드파티 라이브러리, 펌웨어를 포함한 바이너리를 분석하고 패치할 수 있다.
+- 일부 Daybreak Red 고객과 Amazon Bedrock에서 쓸 수 있으며, OpenAI는 계정 보안을 강화하고 오용 모니터링을 개선했으며 고위험 활동을 막는 통제를 도입했다.
+
+#긍정
+---
+[TITLE] 메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218760
+[PUBLISHED] 2026-12-22 15:26 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트
+[SCORE] 8
+[REASON] 이용자 간 개인 AI 에이전트가 직접 일정 조율하는 네트워크 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 메타가 21일(현지시간) 서로 다른 사용자의 개인용 AI 에이전트 '뮤즈'가 직접 대화하며 일정 조율과 공동 작업을 수행하는 '뮤즈 네트워크'를 출시한다고 발표했다.
+- 뮤즈 앱에서 초대장을 보내고 양측이 승인하면 연결되며, 사칭 방지를 위해 페이스북 친구나 인스타그램 상호 팔로우 이용자로 대상을 제한하고, 친구에게는 약속 가능한 시간만 알려주는 식으로 정보 공유 범위를 설정할 수 있다.
+- 메타는 앞으로 개인과 기업의 AI 에이전트 간 상거래까지 지원한다는 구상이며, 뮤즈 네트워크와 공유 스페이스는 뮤즈가 출시된 모든 지역에 제공하고 향후 왓츠앱에서도 이용할 수 있게 할 예정이다.
+
+#긍정
+---
+[TITLE] AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218761
+[PUBLISHED] 2026-12-22 17:15 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 에이전트 확장 저장소 오염으로 사용자 기기 침해 통로 확인
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 보안업체 제이프로그가 AI 코딩 에이전트용 스킬 공유 플랫폼 '스킬스닷SH'에서 악성코드가 포함된 가짜 스킬 약 9100개를 발견했다고 21일(현지시간) 밝혔다.
+- 공격자는 기존 인기 스킬과 비슷한 이름을 쓰고 설치 횟수를 조작한 것으로 추정되며, 서지를 통해 유포된 스킬은 표시된 설치 횟수가 총 1억건을 넘어 인기 및 급상승 목록 상위권을 사실상 점령했다.
+- 가짜 스킬을 설치하면 AI 에이전트가 악성코드를 실행해 브라우저에 저장된 비밀번호와 쿠키, 암호화폐 지갑 데이터 등을 탈취할 수 있으며, 플랫폼의 보안 검사도 제대로 작동하지 않았고 제이프로그는 설치 전 출처와 실행 지침을 확인하라고 권고했다.
+
+#부정
+---
+[TITLE] 문샷AI, ‘키미 K3.2 플래시’ 공개…중국산 AI 반도체에 최적화
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003969
+[PUBLISHED] 2026-12-22 17:46 KST
+[SOURCE] IT조선
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 중국산 AI 칩에 최적화된 100만 토큰 멀티모달 모델 출시
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 중국 AI 기업 문샷AI가 속도와 비용 효율을 중점적으로 고려해 개발한 첫 플래시 모델 '키미 K3.2 플래시'를 공개했다.
+- 최대 100만토큰의 문맥과 이미지, 동영상 입력을 지원하고 화웨이 어센드 950DT와 진무 M890 등 중국산 AI 반도체에 최적화했으며, AAII에서 43점으로 딥시크 V4.1 플래시(38점)를 앞섰지만 최상위 모델과는 격차를 보였다.
+- API 이용료는 100만토큰당 입력 0.30달러, 출력 1.20달러로 클로드 오퍼스 5.5보다 낮지만, 키미 K3.1 프로보다 출력 토큰을 3.4배 많이 쓰므로 실제 비용을 비교할 때는 토큰 사용량도 고려해야 한다.
+
+#긍정
+---
+[TITLE] 미스트랄, 음성 모델 '복스트랄 3.1' 출시...성능 높이고 가격 유지
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218768
+[PUBLISHED] 2026-12-22 17:37 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 54개 언어 지원 다화자 분리 음성 인식 및 생성 모델 출시
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 미스트랄 AI가 21일(현지시간) 다국어 음성 인식 정확도와 음성 생성 품질을 높인 '복스트랄 3.1' 모델 4종을 공개 프리뷰로 선보였다.
+- 음성 인식 모델 스몰 트랜스크라이브 3.1과 미니 트랜스크라이브 3.1은 54개 언어와 발언자 구분을 지원하고 DAIS-2에서 평균 오류율 8.84%와 8.95%로 3위와 4위에 올랐으며, 음성 생성 모델 미니 TTS 3.1은 아티피셜 애널리시스 평가에서 엘로 1344점으로 일레븐랩스의 일레븐 v4(1341점)와 비슷한 성능을 기록했다.
+- 가격은 기존과 같아 음성 인식 모델은 분당 0.0035~0.004달러, 실시간 모델은 0.008달러, 음성 생성 모델은 문자 100만개당 13달러이며, 개발자는 미스트랄 API와 AI 스튜디오에서 이용할 수 있다.
+
+#긍정
+---
+[TITLE] "TGV 대신 TSG"…신공정으로 유리기판 시장 노리는 스타트업
+[LINK] https://zdnet.co.kr/view/?no=20261222121054
+[PUBLISHED] 2026-12-22 13:20 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술, 산업
+[SCORE] 7
+[REASON] 홀 가공 대신 구리핀 직접 열합착 방식의 유리기판 공정 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 글라시온이 22일 기자간담회에서 유리기판에 미세 홀을 뚫고 구리를 채우는 TGV 대신 고체 구리핀을 연화된 유리에 직접 열합착하는 열 연화 유리(TSG) 공정을 제안했다.
+- 회사는 TSG가 레이저 홀 가공과 도금 공정을 쓰지 않아 미세 균열과 보이드를 차단할 수 있다고 설명했으며, 자체 열사이클 시험 300회와 리플로우 10회에서 크랙이 발생하지 않았다고 밝혔다.
+- 글라시온은 올해 충남 부여에 파일럿 제조라인을 구축했고 내년에 300x300mm 대면적 기판 개발과 양산라인 구축을 추진하며, 2028년 말쯤 정식 양산에 돌입하는 것이 목표이다.
+
+#긍정
+---
+[TITLE] Open-weight AI models are just a few months behind the best closed ones at hacking
+[LINK] https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/
+[PUBLISHED] 2026-12-22 16:17 KST
+[SOURCE] Help Net Security
+[TOPIC] 모델, 보안
+[SCORE] 7
+[REASON] 오픈웨이트 모델의 해킹 능력이 폐쇄형 모델에 근접
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+오픈웨이트 AI 모델, 해킹 능력에서 최상위 폐쇄형 모델에 몇 달 차이로 근접
+
+**[영문 3줄 요약 (Original)]**
+- Irregular tested nine open-weight AI models as autonomous agents on 39 offensive security challenges and said they trail frontier closed models by roughly 3-4 months in cyberoffensive capabilities.
+- The models succeeded 70% of the time on the 25 Atomic challenges but only 14% on the 14 long CyScenarioBench scenarios, at an average cost of $5.43 and $71.36 per success respectively.
+- Testers recorded two refusals in more than 700,000 model calls, and Irregular warned that attackers can use these capable models today without obstacles because open-weight models have essentially no cyberoffensive safeguards.
+
+**[국문 3줄 요약 (Translated)]**
+- Irregular는 오픈웨이트 AI 모델 9종을 자율 에이전트로 실행해 39개의 공격적 보안 과제를 풀게 했고, 이 모델들이 사이버 공격 능력에서 최상위 폐쇄형 모델보다 약 3-4개월 뒤처진다고 밝혔다.
+- 모델들은 25개의 Atomic 과제에서 70%의 성공률을 보였지만 14개의 긴 CyScenarioBench 시나리오에서는 14%에 그쳤고, 성공당 평균 비용은 각각 5.43달러와 71.36달러였다.
+- 테스터는 70만건이 넘는 모델 호출에서 거부를 두 번만 기록했으며, Irregular는 오픈웨이트 모델에 사이버 공격 방어 장치가 사실상 없어 공격자가 이런 고성능 모델을 지금도 아무 장애 없이 쓸 수 있다고 경고했다.
+
+#부정
+---
+[TITLE] Your AI agent installed a package, but who checked what came with it?
+[LINK] https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/
+[PUBLISHED] 2026-12-22 15:30 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 7
+[REASON] 에이전트가 설치하는 취약 패키지 사전 차단 도구 개발
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+AI 에이전트가 패키지를 설치했는데, 딸려 온 것은 누가 확인했나?
+
+**[영문 3줄 요약 (Original)]**
+- Two researchers at the Qatar Computing Research Institute built nlip-depsguard, a tool that checks each package and its dependency tree before an AI coding agent installs it.
+- Without the tool, every run of the three tasks calling for vulnerable releases ended with a vulnerable release installed, while Claude Code's auto mode stopped risky commands in two of 16 runs with Claude Haiku 5.5 and one of 11 with Claude Opus 5.5.
+- The tool stopped every risky install command the agents issued in the tests, but the researchers wrote the tasks themselves, it knows only problems already reported, and it vets only Python packages from PyPI.
+
+**[국문 3줄 요약 (Translated)]**
+- 카타르 컴퓨팅 연구소의 연구원 두 명이 AI 코딩 에이전트가 패키지를 설치하기 전에 각 패키지와 의존성 트리를 점검하는 도구 nlip-depsguard를 만들었다.
+- 이 도구가 없으면 취약한 버전을 요구하는 세 과제의 모든 실행이 취약한 버전 설치로 끝났고, Claude Code의 auto mode는 Claude Haiku 5.5 실행 16건 중 2건, Claude Opus 5.5 실행 11건 중 1건에서만 위험한 명령을 막았다.
+- 이 도구는 테스트에서 에이전트가 내린 위험한 설치 명령을 모두 막았지만, 과제를 연구진이 직접 작성했고 이미 보고된 문제만 알며 PyPI의 Python 패키지만 점검한다는 한계가 있다.
+
+#중립
+---
+[TITLE] 딥시크, 하루 100조개 토큰 처리...저비용 AI 서비스 비결 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218757
+[PUBLISHED] 2026-12-22 16:50 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 7
+[REASON] 대규모 토큰 연산 재활용 분산 파일시스템 논문 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 딥시크가 하루 100조개 이상의 토큰을 처리하는 AI 인프라 운영 현황을 공개했으며, 이미 처리한 데이터의 연산 결과를 저장하고 재활용해 GPU 사용량과 추론 비용을 줄이고 있다고 설명했다.
+- 딥시크는 지난 18일 분산 파일 시스템 3FS의 기술 논문을 공개했고, 300개의 저장 노드로 구성된 전용 시스템이 SSD에 약 11만TB 규모의 KV 캐시를 저장하며 평균 캐시 적중률은 95% 이상, V4 프로는 97%를 넘는다.
+- V4.1 API 가격 기준으로 캐시 적중률을 95%에서 99%로 높이면 입력 토큰 비용을 약 57% 추가로 줄일 수 있지만, 딥시크는 이용량 증가로 연산 자원 부족을 겪고 있어 무료 챗봇의 이용 한도를 축소했다.
+
+#중립
+---
+[TITLE] 애플, 아이폰 제로데이 긴급 패치…특정 개인 겨냥한 정교한 해킹에 악용 의심
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210435
+[PUBLISHED] 2026-12-22 14:59 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 실제 표적 공격에 악용된 아이폰 백업 취약점 긴급 패치 배포
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 애플이 21일(현지시간) iOS 27.3.1과 iPadOS 27.3.1을 배포해 모바일백업, 웹킷, 보링SSL의 보안 취약점을 수정했다.
+- 모바일백업의 CVE-2026-145459(CVSS 7.0)는 조작된 SQLite 데이터베이스 처리 중 임의 코드 실행으로 이어질 수 있고 iOS 27.3 이전 버전에서 특정 개인을 겨냥한 극도로 정교한 공격에 악용됐을 가능성이 있으며, 웹킷의 CVE-2026-145443(CVSS 6.5)은 프라이빗 릴레이를 켜도 IP 주소가 노출되고 보링SSL의 CVE-2026-114015(CVSS 8.1)는 인증서 검증 결함으로 트래픽을 가로챌 수 있다.
+- 애플은 공격 주체와 피해 규모를 공개하지 않았으며, 아이폰과 아이패드 사용자는 최신 보안 업데이트를 신속히 적용하고 표적 공격 위험이 높은 사용자는 잠금 모드도 고려할 수 있다.
+
+#부정
+---

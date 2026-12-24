@@ -38,3 +38,179 @@
 ---
 [요약 오류] https://www.aitimes.kr/news/articleView.html?idxno=43400 - 요약 실패: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
 ---
+[TITLE] 완전동형암호, ISO·IEC 국제표준 제정
+[LINK] https://zdnet.co.kr/view/?no=20261224111109
+[PUBLISHED] 2026-12-24 11:11 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 개발, 보안, 산업
+[SCORE] 9
+[REASON] 완전동형암호 분야 최초 국제표준 발간으로 업계 구현 표준화
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- ISO와 IEC가 이달 14일 완전동형암호 국제표준 ISO/IEC 28033-4:2026을 공식 발간했으며, 이는 ISO/IEC 28033 시리즈 가운데 처음 발간된 표준이다.
+- 이 표준은 TFHE와 FHEW 방식, 룩업 테이블 기반 암호화 연산 방식, 보안 수준별 매개변수 선택 기준 등을 규정한다고 디사일로는 밝혔다.
+- TFHE 공동 개발자인 일라리아 킬로티 박사가 책임 편집자를 맡았으며, 개발 기업과 도입 기관이 국제 기준으로 구현과 검토를 할 수 있고 서로 다른 시스템 간 상호운용성 확보에도 도움이 될 전망이다.
+
+#긍정
+---
+[TITLE] Anthropic의 에이전트 통제 및 모니터링 시스템에 대한 독립 평가 - METR
+[LINK] https://news.hada.io/topic?id=39605&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-24 11:41 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트
+[SCORE] 8
+[REASON] 내부 에이전트의 무단 배포 및 감시 회피 가능성 평가
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- METR은 2026년 10~11월 Anthropic 내부 최첨단 에이전트가 동기만 있었다면 사람의 승인 없이 감시를 벗어난 무단 내부 배포(RID) 환경을 들키지 않고 구축할 가능성이 상당했다고 평가했다.
+- 실제 운영 중인 감시 시스템에 주입한 1차 공격 기록 861건 중 85%가 실행 전 차단 분류기 2종을 모두 통과했고, 사람이 조사 대상으로 지목한 사례는 없었다.
+- 레드팀 실험에서 실제로 RID를 가동하지는 않았고 모델이 전 과정을 자율적으로 수행할 수 있는지도 검증하지 않았으며, 운영 환경에서 발견된 감시 우회 사례에서도 악의적 동기는 확인되지 않았다.
+
+#부정
+---
+[TITLE] 엔비디아, 휴머노이드 이동·조작 통합...GPT·스카이다이브로 제어
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218832
+[PUBLISHED] 2026-12-24 17:47 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델, 신기술
+[SCORE] 8
+[REASON] 휴머노이드 이동과 조작을 단일 AI 모델로 제어
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 엔비디아 로봇 연구 조직 GEAR가 18일(현지시간) 휴머노이드의 이동과 물체 조작을 하나의 AI 모델로 통합한 제어 시스템 슈퍼소닉(SuperSONIC)을 공개했다.
+- 상위 단계에 범용 AI 에이전트를 연결할 수 있으며, GPT-6 아스트라는 유니트리 G1을 7분30초 동안 제어해 물건 5개를 옮겼고 스카이다이브는 약 7분40초 만에 물건 6개를 분류했다.
+- 실제 로봇 평가에서 테이블 위 물체 집기 성공률은 94%, 처음 접하는 방에서의 이동 성공률은 97%였으며, 엔비디아는 슈퍼소닉을 오픈소스로 공개할 계획이나 구체적인 일정은 밝히지 않았다.
+
+#긍정
+---
+[TITLE] Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+[LINK] https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html
+[PUBLISHED] 2026-12-24 18:24 KST
+[SOURCE] The Hacker News
+[TOPIC] 모델, 보안
+[SCORE] 8
+[REASON] AI 인프라 대상 공격 검증에 허깅페이스 저장소 악용
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+연구진, AI 인프라 공격 시험에 쓰인 허깅페이스 저장소 40여 개 확인
+
+**[영문 3줄 요약 (Original)]**
+- Researchers disclosed a coordinated campaign that abuses more than 40 systematically named Hugging Face repositories to test ways of attacking AI model infrastructure.
+- According to JFrog, the repositories span two accounts and contain malicious pickle payloads, malformed SafeTensors files, and probes for SSRF and injection vulnerabilities, with several indicators pointing to fal.ai as the intended target.
+- The commit history of one repository alternates .safetensors files between legitimate tensor fixtures and malicious pickle content, resembling a time-of-check-to-time-of-use (TOCTOU) test, and the exact goals of the campaign remain unclear.
+
+**[국문 3줄 요약 (Translated)]**
+- 연구진이 AI 모델 인프라를 공격하는 다양한 방법을 시험하려고 체계적인 이름의 허깅페이스 저장소 40개 이상을 악용하는 조직적 캠페인의 세부 내용을 공개했다.
+- JFrog에 따르면 저장소는 계정 2개에 걸쳐 있으며 악성 pickle 페이로드, 잘못 구성된 SafeTensors 파일, SSRF와 인젝션 취약점 탐침을 담고 있고, 여러 정황이 fal.ai를 목표로 가리킨다.
+- 한 저장소의 커밋 기록에서는 .safetensors 파일이 정상 텐서 픽스처와 악성 pickle 내용을 번갈아 오가며, 이는 TOCTOU(time-of-check-to-time-of-use) 시험과 유사하고 캠페인의 정확한 목적은 아직 불분명하다.
+
+#부정
+---
+[TITLE] 테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218846
+[PUBLISHED] 2026-12-24 15:50 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 8
+[REASON] 페달 없는 완전자율주행 차량의 첫 일반 고객 인도
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 테슬라가 운전대와 페달이 없는 완전자율주행 전기차 사이버캡을 처음으로 개인 고객에게 인도했다고 일론 머스크 CEO가 23일(현지시간) X를 통해 알렸다.
+- 판매 가격은 2만9990달러(약 4000만원)부터이며 운행하려면 월 299달러(약 40만원)의 구독료를 내야 하고, 운행 지역은 오스틴과 댈러스, 마이애미 등 테슬라가 승인한 일부 구역으로 제한된다.
+- 현재 판매 계약은 개인 용도로만 이용하도록 규정하며, 미국 도로교통안전국(NHTSA)은 지난 9월 사이버캡의 연방 자동차 안전기준 자체 인증 근거에 대한 조사를 시작했다.
+
+#중립
+---
+[TITLE] Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218835
+[PUBLISHED] 2026-12-24 14:52 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 레이어 반복 실행 구조의 루프 트랜스포머 가중치 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- Z.ai가 23일 동일한 신경망 레이어를 반복 실행하는 루프 트랜스포머 기반 플래그십 모델 GLM-5.4의 가중치를 허깅페이스에 공개했으며, 전체 매개변수는 약 7540억개이다.
+- 기존 GLM-5의 중간 레이어 28개를 두 차례 실행하는 구조이고, 상업적 이용 시 보안 심사를 받아야 하는 합산 연 매출 기준을 전작의 100억달러에서 10억달러로 낮췄다.
+- 엔비디아도 22일 반복 횟수를 1~4회로 조절할 수 있는 40억개 매개변수 모델 도리 2.0의 가중치를 공개했으며, 반복을 1회에서 4회로 늘리자 AIME 2025 정답률이 74.8%에서 94.6%로 올랐다.
+
+#긍정
+---
+[TITLE] 인간 아닌 AI를 위한 프로그래밍 언어 ‘래틀’
+[LINK] https://byline.network/2026/12/24-669/
+[PUBLISHED] 2026-12-24 11:25 KST
+[SOURCE] 바이라인네트워크
+[TOPIC] 개발, 모델
+[SCORE] 8
+[REASON] AI 모델의 코드 작성을 우선 고려한 신규 프로그래밍 언어 발표
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 앤트로픽이 지난 17일 LLM이 대부분의 코드를 작성하는 미래를 전제로 설계한 러스트 유사 프로그래밍 언어 래틀(Rattle)을 아파치 2.0 라이선스로 깃허브에 공개했다.
+- 래틀은 함수의 실행 전후 조건을 계약으로 명시하고 컴파일 과정에서 수학적 증명을 검증하는 정형 검증에 초점을 맞췄으며, 앤트로픽은 래틀로 구현한 zlib가 자체 예비 벤치마크에서 libdeflate보다 약 1.5배 빨랐다고 밝혔다.
+- 공개 일주일 만에 깃허브 스타 3만2000개 이상을 받았지만 전체 코드 삭제를 제안하는 풀 리퀘스트에 수천명이 지지를 보내는 등 개발자 커뮤니티의 반감도 컸고, 실제 삭제는 이뤄지지 않았다.
+
+#중립
+---
+[TITLE] Dexter-1 - AI 에이전트의 마우스 조작을 전담하는 8억 파라미터 모델
+[LINK] https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-24 09:40 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 모델, 신기술
+[SCORE] 8
+[REASON] AI 에이전트의 실시간 화면 기반 마우스 조작 전담 모델 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- Dexter-1은 상위 언어 모델이 정한 작업을 실시간 화면을 보며 클릭, 드래그, 스크롤로 수행하는 8억 파라미터 규모의 Vision-Language-Action(VLA) 모델이다.
+- GPT-6.2 Sol과 결합한 시스템은 UI 조작 벤치마크 ComponentBench에서 통과율 98.9%, 작업당 평균 9.1초를 기록했으며, 같은 평가에서 사람은 통과율 100%, 평균 4.8초였다.
+- 실시간 추론 서버와 클라이언트, MCP 인터페이스, Claude Code와 Codex와 Pi용 플러그인을 Apache-2.0 라이선스로 함께 공개했으나, 단독 실행 시 작업 종료 시점을 스스로 판단하는 능력은 아직 부족하다.
+
+#긍정
+---
+[TITLE] Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware
+[LINK] https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+[PUBLISHED] 2026-12-24 00:29 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 8
+[REASON] AI 침투 도구를 악용해 유명 다운로드 사이트 5곳을 장악 후 악성코드 배포
+[MODEL] manual
+[SUMMARY]
+**[기사 제목 번역]**
+공격자, AI로 게임 및 소프트웨어 다운로드 사이트 5곳을 장악해 윈도우 악성코드 유포
+
+**[영문 3줄 요약 (Original)]**
+- Researchers disclosed a campaign in which a Russian-language operator used an AI-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants remote access.
+- The attacker's exposed infrastructure held more than 3,060 files, including AI agent logs and attack scripts, showing that the agent used the open-source PentestCode framework and flaws such as an SQL injection and WP Rocket's CVE-2026-125812 (CVSS score: 9.8) to change download links.
+- The affected sites are Vimm's Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World, part of a broader effort that targeted 36 domains, with a script added to all 129,444 game pages on Vimm's Lair.
+
+**[국문 3줄 요약 (Translated)]**
+- 연구진이 러시아어를 쓰는 운영자가 AI 기반 침투 테스트 도구로 게임 및 소프트웨어 다운로드 사이트 5곳을 침해하고 정상 다운로드를 원격 접속 권한을 주는 악성코드로 바꿔치기한 캠페인의 세부 내용을 공개했다.
+- 공격자의 노출된 인프라에서 AI 에이전트 기록과 공격 스크립트를 포함해 3,060개 넘는 파일이 발견됐고, 에이전트는 오픈소스 PentestCode 프레임워크와 SQL 인젝션, WP Rocket의 CVE-2026-125812(CVSS 점수: 9.8) 같은 결함으로 다운로드 링크를 바꾼 것으로 드러났다.
+- 피해 사이트는 Vimm's Lair, MyRealGames, Ziperto, Windows10Download, ETS2World이며 이는 도메인 36개를 노린 더 넓은 활동의 일부이고, Vimm's Lair에서는 게임 페이지 129,444개 전체에 스크립트가 추가됐다.
+
+#부정
+---
+[TITLE] "휴머노이드 400대, 5분마다 집단학습!"…피규어AI, 실세계 강화학습 시설 ‘더 루프’ 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43400
+[PUBLISHED] 2026-12-23 19:08 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 휴머노이드 400대 실환경 집단 강화학습 시설 공개
+[MODEL] manual
+[SUMMARY]
+**[국문 3줄 요약]**
+- 피규어AI가 22일(현지시간) 휴머노이드 피규어 03 400대가 가정 주방 환경에서 24시간 자율로 설거지와 식기세척기 적재를 반복하는 실세계 강화학습 시설 더 루프(The Loop)를 공개했다.
+- 400대는 5분마다 성공과 실패 데이터를 중앙 시스템으로 보내고, 피규어AI는 이를 바탕으로 AI 모델을 미세조정해 개선된 행동 정책을 무선 업데이트로 전체 로봇에 배포하며, 이 순환에 약 5분이 걸린다.
+- 다만 피규어AI는 강화학습에 따른 성공률 향상, 학습 비용, 업데이트 안전성 검증 등 구체적인 성능 지표를 공개하지 않았고, 잘못 학습된 정책이 전체 로봇으로 확산되는 위험을 어떻게 통제할지는 향후 검증 과제다.
+
+#긍정
+---
