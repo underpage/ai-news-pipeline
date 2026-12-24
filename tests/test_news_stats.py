@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import news_stats  # noqa: E402
 
 COLUMNS = ["결정", "합계", "분야", "출처", "제목", "번역 제목", "링크", "같은 사건", "같은 사안", "지난 사안", "지난 보도"]
-CONFIG = {"start": "2026-10-01", "story_min_days": 3, "story_max": 20, "base_months": 3,
+CONFIG = {"start": "2026-10-01", "story_min_days": 3, "story_max": 20,
           "entities": {"Apple": ["Apple", "애플"], "Meta": ["Meta", "메타"], "OpenAI": ["OpenAI", "GPT"]}}
 
 
@@ -41,15 +41,14 @@ def test_build_counts_only_finished_months_and_reported_rows():
                              row("a3", "제외", title="Apple ad")])
     write_day("2026-11-03", [row("b1", "목록", "보안", title="메타가 공개한 모델")])
     write_day("2026-12-01", [row("c1")])
-    index, months, details = news_stats.build(news_stats.read_rows(CONFIG["start"]), CONFIG, until=__import__("datetime").date(2026, 12, 2))
+    index, details = news_stats.build(news_stats.read_rows(CONFIG["start"]), CONFIG, until=__import__("datetime").date(2026, 12, 2))
     assert [m["month"] for m in index["months"]] == ["2026-10", "2026-11"]   # 12월은 끝나지 않아 뺌
     october = details["2026-10"]
     assert october["articles"] == 1 and october["summaries"] == 1          # 중복, 제외는 세지 않음
-    assert october["companies"] == [{"name": "Apple", "count": 1, "base": None}]   # 앞 달 자료 없음
+    assert october["companies"] == [{"name": "Apple", "count": 1}]
     november = details["2026-11"]
     assert november["fields"]["report"]["보안"] == 1
-    assert {c["name"]: c["base"] for c in november["companies"]} == {"Meta": 0.0, "Apple": 1.0}  # 10월 하루 평균 x 11월 1일
-    assert months["months"][1]["companies"] == {"Meta": 1}
+    assert november["companies"] == [{"name": "Meta", "count": 1}]     # 언급 없는 회사는 넣지 않음
 
 
 def test_build_links_story_across_days():
@@ -57,7 +56,7 @@ def test_build_links_story_across_days():
     write_day("2026-10-02", [row("s2", **{"지난 사안": "s1"})])
     write_day("2026-10-03", [row("s3", **{"같은 사안": "s2"}), row("x1")])
     write_day("2026-11-01", [row("s4", **{"지난 보도": "s3"})])
-    _, _, details = news_stats.build(news_stats.read_rows(CONFIG["start"]), CONFIG, until=__import__("datetime").date(2026, 12, 1))
+    _, details = news_stats.build(news_stats.read_rows(CONFIG["start"]), CONFIG, until=__import__("datetime").date(2026, 12, 1))
     story = details["2026-10"]["stories"][0]
     assert story["days"] == ["2026-10-01", "2026-10-02", "2026-10-03", "2026-11-01"] and story["articles"] == 4
     assert details["2026-10"]["story_count"] == 1
@@ -74,7 +73,7 @@ def test_main_writes_files(monkeypatch):
     with open(os.path.join(out, "index.json"), encoding="utf-8") as f:
         assert json.load(f)["months"] == [{"month": "2026-10", "file": "2026/2026-10.json"}]
     with open(os.path.join(out, "2026", "2026-10.json"), encoding="utf-8") as f:
-        assert json.load(f)["companies"][0] == {"name": "OpenAI", "count": 1, "base": None}
+        assert json.load(f)["companies"][0] == {"name": "OpenAI", "count": 1}
 
 
 def test_main_exits_without_finished_month(monkeypatch):

@@ -88,7 +88,7 @@
 |-- tests/                # 자동 테스트 (Gemini와 매체 사이트에 요청하지 않음)
 |-- archive/              # 실행 결과 (매일 누적, 자동 커밋)
 |   |-- stats/YYYY.csv    # 연도별 실행 통계 (하루 한 줄)
-|   |-- dashboard/        # 대시보드용 월간 통계 JSON (index.json, months.json, YYYY/YYYY-MM.json)
+|   |-- dashboard/        # 대시보드용 월간 통계 JSON (index.json, YYYY/YYYY-MM.json)
 |   |-- logs/YYYY/MM/     # 연월별 단계 로그 (파일명이 날짜)
 |   |-- news/YYYY/MM/     # 연월별 리포트 (파일명이 날짜)
 |   `-- weekly/YYYY/YYYY-Www.md # 주간 리포트 (연도별 목록 index.md)

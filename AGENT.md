@@ -199,7 +199,7 @@
 ## 월간 통계 (`scripts/news_stats.py`)
 
 - 대시보드(https://underpage.github.io/dashboard 의 News 탭, 사이트 저장소 `underpage.github.io`의 `pages/dashboard.html`)가 브라우저에서 읽는 JSON을 만듦. 매달 2일 `monthly-stats.yml`이 실행, 끝난 달 전체를 점수표에서 다시 만듦. Gemini 호출 없음
-- 결과: `archive/dashboard/index.json`(달 목록), `months.json`(달별 분야, 회사 건수), `YYYY/YYYY-MM.json`(그달 기사 수, 분야 비중, 회사 언급과 앞 3개월 기준, 여러 날 이어진 사안). `archive/stats/YYYY.csv`(실행 통계)와는 다른 파일
+- 결과: `archive/dashboard/index.json`(달 목록), `YYYY/YYYY-MM.json`(그달 기사 수, 분야 비중, 회사 언급 수, 여러 날 이어진 사안). `archive/stats/YYYY.csv`(실행 통계)와는 다른 파일
 - 대상은 리포트에 실린 기사(요약, 목록). 시작일, 회사 사전, 사안 기준은 `config/news_stats.yml`. 점수표가 있는 2026-10-08부터, 분야 비중은 분야 열이 생긴 10-21부터
 - 사안은 점수표의 같은 사건, 같은 사안, 지난 사안, 지난 보도 링크로 이은 무리라서 연결이 길게 이어지면 다른 사건까지 묶일 수 있음
 - 수동 실행: `uv run --locked scripts/news_stats.py` (`RUN_DATE`로 기준 날짜 지정 가능, 그 전에 끝난 달까지)

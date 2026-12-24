@@ -4,8 +4,7 @@
 
 결과 (archive/dashboard/, 대시보드가 브라우저에서 읽음):
     index.json           있는 달 목록과 파일 경로, 분야 이름
-    months.json          달별 분야 건수와 회사 언급 수 (추이 그래프용)
-    YYYY/YYYY-MM.json    그달 상세: 기사 수, 분야 비중, 회사 언급과 비교 기준, 여러 날 이어진 사안
+    YYYY/YYYY-MM.json    그달 상세: 기사 수, 분야 비중, 회사 언급 수, 여러 날 이어진 사안
 
 대상 기사는 리포트에 실린 기사(결정이 요약 또는 목록)다. 설정은 config/news_stats.yml.
 월간 워크플로(.github/workflows/monthly-stats.yml)가 매달 실행한다. 날마다 돌릴 필요는 없다.
@@ -35,7 +34,7 @@ PARTICLES = "의|가|이|은|는|와|과|에|을|를|도|로|으로|에서|에�
 def load_config(path=CONFIG_PATH):
     with open(path, encoding="utf-8") as f:
         config = yaml.safe_load(f) or {}
-    for key in ("start", "story_min_days", "story_max", "base_months", "entities"):
+    for key in ("start", "story_min_days", "story_max", "entities"):
         if key not in config:
             raise ValueError(f"{path}: {key}가 없습니다.")
     if not isinstance(config["entities"], dict) or not all(isinstance(v, list) and v for v in config["entities"].values()):
@@ -125,7 +124,7 @@ def build_stories(rows, reported, min_days):
 
 
 def build(rows, config, until):
-    """until 전에 끝난 달마다 상세 dict를 만든다. 반환: (index, months, {달: 상세})"""
+    """until 전에 끝난 달마다 상세 dict를 만든다. 반환: (index, {달: 상세})"""
     patterns = {name: compile_terms(terms) for name, terms in config["entities"].items()}
     reported = [row for row in rows if row.get("결정") in REPORTED and row.get("링크")]
     log_days = sorted({row["_day"] for row in rows})
@@ -136,7 +135,7 @@ def build(rows, config, until):
         text = f"{row.get('제목', '')} {row.get('번역 제목', '')}"
         mentions[row["_day"]].update(name for name, pattern in patterns.items() if pattern.search(text))
 
-    details, month_rows = {}, []
+    details = {}
     for month in months:
         first, last = month_range(month)
         days = [day for day in log_days if day[:7] == month]
@@ -147,20 +146,9 @@ def build(rows, config, until):
         count = collections.Counter()
         for day in days:
             count.update(mentions[day])
-        # 비교 기준: 앞 base_months개월(달력 기준)에 로그가 있는 날의 하루 평균 x 그달 로그가 있는 날 수
-        base_start = datetime.date.fromisoformat(first)
-        for _ in range(config["base_months"]):
-            base_start = (base_start - datetime.timedelta(days=1)).replace(day=1)
-        base_days = [day for day in log_days if str(base_start) <= day < first]
-        base_total = collections.Counter()
-        for day in base_days:
-            base_total.update(mentions[day])
-        companies = []
-        for name in config["entities"]:
-            base = round(base_total[name] / len(base_days) * len(days), 1) if base_days else None
-            if count[name] or (base or 0) >= 1:
-                companies.append({"name": name, "count": count[name], "base": base})
-        companies.sort(key=lambda c: (-c["count"], -(c["base"] or 0)))
+        # 많은 순, 같으면 설정 파일 순서
+        companies = sorted(({"name": name, "count": count[name]} for name in config["entities"] if count[name]),
+                           key=lambda c: -c["count"])
         in_month = [s for s in stories if any(day[:7] == month for day in s["days"])]
         in_month.sort(key=lambda s: (-sum(day[:7] == month for day in s["days"]), -len(s["days"]), -s["articles"]))
         details[month] = {
@@ -168,25 +156,20 @@ def build(rows, config, until):
             "articles": len(items), "summaries": sum(row["결정"] == "요약" for row in items),
             "has_field": bool(report), "field_from": min((row["_day"] for row in items if row.get("분야")), default=None),
             "fields": {"report": {f: report[f] for f in FIELDS}, "summary": {f: summary[f] for f in FIELDS}},
-            "companies": companies, "base_months": config["base_months"], "base_days": len(base_days),
+            "companies": companies,
             "stories": in_month[:config["story_max"]], "story_count": len(in_month),
         }
-        month_rows.append({"month": month, "days": len(days), "articles": len(items), "has_field": bool(report),
-                           "field_from": details[month]["field_from"], "report": details[month]["fields"]["report"],
-                           "summary": details[month]["fields"]["summary"], "companies": dict(count)})
     index = {"updated": str(until), "fields": FIELDS,
              "months": [{"month": m, "file": f"{m[:4]}/{m}.json"} for m in months]}
-    return index, {"months": month_rows}, details
+    return index, details
 
 
-def write(out_dir, index, months, details):
+def write(out_dir, index, details):
     os.makedirs(out_dir, exist_ok=True)
     for month, detail in details.items():
         os.makedirs(os.path.join(out_dir, month[:4]), exist_ok=True)
         with open(os.path.join(out_dir, month[:4], f"{month}.json"), "w", encoding="utf-8") as f:
             json.dump(detail, f, ensure_ascii=False, separators=(",", ":"))
-    with open(os.path.join(out_dir, "months.json"), "w", encoding="utf-8") as f:
-        json.dump(months, f, ensure_ascii=False, separators=(",", ":"))
     with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
 
@@ -197,11 +180,11 @@ def main():
     rows = read_rows(config["start"])
     if not rows:
         sys.exit(f"점수표가 없습니다: {os.path.join(DATA_DIR, 'logs')} ({config['start']} 이후)")
-    index, months, details = build(rows, config, until)
+    index, details = build(rows, config, until)
     if not details:
         sys.exit(f"{until} 전에 끝난 달이 없습니다 (시작 {config['start']}).")
     out_dir = os.path.join(DATA_DIR, "dashboard")
-    write(out_dir, index, months, details)
+    write(out_dir, index, details)
     print(f"{len(details)}개월 ({', '.join(details)}) -> {out_dir}")
 
 
