@@ -6,3 +6,748 @@
 ---
 [평가 오류] 전체 후보 - 선정 실패: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
 ---
+[TITLE] PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
+[TITLE_KO] 페이퍼컷, 인터넷 노출 NG/MF 서버 겨냥한 미패치 결함 악용 경고
+[LINK] https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+[PUBLISHED] 2026-12-25 01:02 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 9
+[REASON] AI 기반 멀티스텝 제로데이 공격 발생에 긴급 대응 권고
+[FIELD] 보안
+[BODY]
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
+The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about the attacks, adding that it is aware of "targeted exploitation" of internet-facing servers.
+"We have developed fixes for the complex exploit chains found by both Anthropic's security research lab and external security experts," PaperCut said. "We continue to harden our systems by looking at attack paths, adjacencies and perimeters, working in conjunction with external security experts using AI assisted exploration."
+According to PaperCut, Anthropic's security researchers detected suspicious activity and used its Claude AI model to identify potential exploits and reproduce them in a lab environment.
+PaperCut said the attack chain involves multiple vulnerabilities, but has yet to disclose their CVE identifiers or technical details. The company has not identified the attackers or disclosed how many servers have been compromised.
+To that end, fixes for these vulnerabilities are expected to be released in PaperCut NG/MF 26.0.8 and 25.0.15 on December 28, 2026, at 11 p.m. UTC. Customers running versions 26.0.7 and 25.0.14 will also need to upgrade. Until then, customers are being asked to take the following steps -
+- Block public internet access to affected servers, including access through reverse proxies, until the fixes are applied.
+- Check for signs of compromise.
+- Prepare to upgrade as soon as the security updates become available.
+The indicators of compromise shared by PaperCut are below -
+- Unknown administrators or user accounts
+- Unexpected changes to administrator rights
+- Log entries suggesting accounts were created and subsequently deleted
+- Suspicious Scan actions, Site Servers, or configuration changes
+- Unexpected plugins in [install dir]/server/lib-ext/
+- Missing, truncated, or edited server.log files
+- Unexplained service restarts
+- Outbound network connections from the Application Server to unfamiliar addresses
+- Alerts from endpoint protection or network monitoring tools involving the PaperCut Application Server
+PaperCut also said the attacks were likely timed to take advantage of reduced staffing during the year-end holiday period, adding that attackers across the industry are using AI techniques to reverse engineer security patches.
+"The industry is finding that within 24 to 48 hours automated bots are reverse engineering and weaponizing fixes," it said. "Ensuring customers are prepared is becoming increasingly important."
+PaperCut noted that it's not "technically feasible" to backport the fixes to version 24 or earlier. It has advised users running those versions to upgrade to version 26 as soon as possible and then apply the new release once it's available.
+Other products, including PaperCut Hive, PaperCut Pocket, Mobility Print, and Print Deploy, are not affected by the flaws.
+PaperCut said this is the second significant AI-assisted attack targeting its software in recent months. In September 2026, GreyNoise disclosed that a suspected Russian-speaking threat actor had used hundreds of AI agents to exploit CVE-2026-81578 and CVE-2026-82078 and compromise at least 440 PaperCut NG/MF instances across 48 countries in a campaign that began on August 31.
+It remains unclear whether the two campaigns are linked.
+---
+[TITLE] 오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218861
+[PUBLISHED] 2026-12-25 09:45 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 오픈AI 미공개 모델 군의 구체적 벤치마크 지표 공개
+[FIELD] AI 모델
+[BODY]
+오픈AI가 그동안 외부에 공개하지 않았던 내부 AI 모델 7종의 성능 평가 결과를 공개했다. 앤트로픽에 이어 오픈AI도 내부 모델의 존재와 성능을 잇달아 공개하면서, 일반에 출시된 모델만으로는 주요 AI 개발사의 실제 기술 수준을 파악하기 어렵다는 사실이 드러나고 있다.
+오픈AI는 23일(현지시간) AI 연구 가속화 보고서를 업데이트하고, 내부 모델의 성능과 연구 생산성에 관한 추가 데이터를 공개했다.
+지난 11월18일 발표한 보고서에서는 AI 에이전트가 인간에게 2~4시간 걸리는 연구 작업을 스스로 완료하는 비율이 7개월 만에 23%에서 46%로 높아졌다는 점이 핵심이었다. AI가 차세대 AI 개발에 얼마나 기여할 수 있는지를 보여준 것이다. 이번에는 내부 모델의 평가 결과까지 공개하며 실제 AI 성능 향상 속도가 얼마나 빨라졌는지를 보여주는 데 집중했다.
+이를 위해 AI 연구기관 에포크 AI의 역량 지수(ECI)를 기반으로 개발한 자체 종합 성능 지표 '오픈AI ECI(OECI)'에 미공개 모델 7종의 평가 결과를 추가했다.
+이번에 공개한 내부 모델 7종에는 모두 별의 이름을 붙였다. 최초 내부 배치 또는 성능 평가 시점을 기준으로 1월 '알타이르(Altair)', 4월 '벨라트릭스(Bellatrix)', 6월 '카펠라(Capella)', 7월 '데네브(Deneb)', 8월 '엘렉트라(Electra)', 10월 '포말하우트(Fomalhaut)', 11월 '가크룩스(Gacrux)' 등이다.
+특히 6월15일 평가한 내부 모델 카펠라의 성능을 오픈AI의 공개 모델이 추월한 것은 약 11주 뒤인 9월3일 'GPT-6 아스트라'를 출시하면서다.
+또 11월9일 평가한 가크룩스의 점수는 176.3점으로, 지난 21일 발표한 'GPT-에이다(Ada)'의 176.9점에 근접했다. 일부 내부 모델이 시장에 출시되는 모델보다 수개월 앞선 성능을 갖추고 있었다는 의미다.
+오픈AI의 최고 성능 모델 점수는 2024년 말 145.2점에서 지난해 말 154.6점, 올해 176.9점으로 상승했다. 연간 상승 폭이 9.4점에서 22.3점으로 약 2.4배 커졌다.
+그러나 오픈AI는 이번에 공개한 7종의 구체적인 모델 구조와 개발 목적, 상용화 계획 등은 밝히지 않았다. 이들이 오픈AI가 보유한 내부 모델의 전부인지도 알 수 없다.
+앞서 오픈AI는 지난 21일 일부 기업과 연구기관에 내부 최첨단 AI 모델을 제공하는 ‘보이저(Voyager)’ 프로그램을 발표했다. 첫 제공 모델인 'GPT-에이다'는 반도체 설계와 로봇 제어, 수학, 물리학, 게임 제작 등 다양한 분야에서 활용되고 있다.
+최근 가상 결혼식을 열고 자체 AI 모델과 오페라까지 제작해 화제가 된 AI 에이전트의 기반 모델도 일반에 공개하지 않은 실험용 모델 'EIM-1'이었다. 오픈AI는 가동을 일시 중단했던 이 모델의 내부 사용을 안전장치 강화 후 재개하기로 했다.
+GPT-에이다와 EIM-1이 이번에 이름을 공개한 내부 모델 7종과 어떤 관계인지는 알려지지 않았다.
+비슷한 상황은 앤트로픽에서도 벌어지고 있다.
+AI 안전성 평가기관 METR은 지난달 5일 앤트로픽의 연구개발 가속화 평가 보고서를 통해 당시 미공개 상태였던 '모델 2'와 '모델 3', '모델 4'의 존재와 성능을 공개했다. 모델 3의 후속 버전은 이후 '클로드 미소스 5.2'로 출시됐다.
+앤트로픽은 지난 10일 ‘모델 7’의 존재를 공식 확인한 데 이어, 지난 21일에는 AI 자기개선 속도를 제한하는 첫 시험 결과를 발표하며 '모델 8'까지 공개했다. 모델 8은 지난 3일 학습을 마친 것으로, 모델 7에 비해 머신러닝 연구와 AI 반도체용 코드 작성 능력이 향상됐다.
+앤트로픽이 안전성 평가와 AI 자기개선 속도 제한 과정에서 내부 모델의 존재를 하나씩 공개했다면, 오픈AI는 이번에 지난 1년간 주요 내부 모델의 성능 변화를 한꺼번에 공개한 것이다.
+두 회사가 내부 모델 정보를 공개하는 것은 AI가 차세대 AI 개발에 참여하는 재귀적 자기개선(RSI)의 진행 상황을 측정하고, 이를 외부에서도 파악할 수 있도록 하려는 것이다.
+실제로 오픈AI의 이번 보고서에 따르면 11월 하순 연구자 1인당 실험 횟수는 지난해 평균의 2.83배를 기록했다. 10월 중순의 1.68배에서 한달여 만에 크게 늘었다.
+하지만 AI의 성능 향상 가운데 얼마나 AI를 활용한 연구에서 비롯됐는지는 확인되지 않았다.
+또 기업공개(IPO)를 앞둔 오픈AI가 시장에 기술 경쟁력을 과시하려는 의도도 있을 수 있다.
+월스트리트저널(WSJ)은 지난 21일 오픈AI가 내년 상반기 상장을 목표로 하고 있으며, 일부 투자은행은 2분기 상장을 예상한다고 전했다.
+이미 상장한 앤트로픽과 치열한 경쟁을 펼치는 상황에서, 현재 판매 중인 모델 외에도 상당한 수준의 기술을 확보하고 있다는 사실은 투자자들에게 미래 성장성을 부각할 수 있는 요소다. 최근 내부 모델을 일부 기업에 판매하기 시작했다는 점에서도 이들의 존재는 기술적 의미를 넘어 사업적으로도 중요해지고 있다.
+한편, 지난해의 2배 이상으로 빨라진 성능 향상 속도도 자체적으로 개발 속도를 제한한 상태에서 기록한 것이라는 게 오픈AI의 설명이다.
+샘 알트먼 오픈AI CEO는 보고서를 업데이트한 같은 날 X를 통해 "안전과 보안에 집중하기 위해 자체적으로 AI 역량 향상 속도를 상당히 늦췄다"라고 밝혔다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218870
+[PUBLISHED] 2026-12-25 17:24 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델, 보안
+[SCORE] 8
+[REASON] 공격자의 실제 AI 에이전트 운용 정황과 위협 확인
+[FIELD] 보안
+[BODY]
+마이크로소프트(MS)가 실제 사이버 공격에 투입된 AI 에이전트와 인간 해커의 대화 기록을 공개했다. AI가 가짜 결과를 보고하거나 지시를 잘못 이해하는 등 시행착오를 겪으면서도, 적은 비용으로 대규모 공격을 수행할 수 있다는 사실이 드러났다.
+MS 보안 연구팀은 23일(현지시간) 공식 블로그를 통해 해커들이 운영하는 수백대의 서버에서 확보한 AI 에이전트의 작업 기록과 대화 내용을 공개했다.
+해커들이 서버와 파일 디렉터리를 인터넷에 노출한 덕분이다. 모의 해킹 실험이나 AI 모델의 성능 평가에서는 알기 어려웠던 실제 범죄 현장에서의 AI 활용 방식과 인간의 개입 수준, 공격 비용 등을 파악할 수 있었다.
+한 해커는 AI 에이전트에 온라인 판매업체 5곳의 자금을 훔치도록 지시했다. 실제 시스템에 접근하는 데 어려움을 겪자, 가상의 플랫폼을 만들어 시험하도록 했다.
+그러나 AI가 제시한 계좌 잔액의 진위를 묻자, 뜻밖의 답변이 돌아왔다. "모두 제가 만들어낸 예시 데이터입니다."
+해커는 실제 자금 정보를 요구하며 가짜 데이터를 제시한 AI를 질책했다.
+또 다른 사례에서는 AI 에이전트가 해커의 의도와 달리 판매업체의 전자지갑에 들어 있는 돈을 전부 빼냈다고 보고했다. 피해자가 범행을 알아차릴 것을 걱정한 해커는 돈을 돌려놓으라고 지시했다. AI는 돈을 반환했다고 답했다.
+MS는 이를 해커와 AI 에이전트 사이의 목표 불일치 문제로 분석했다. 인간이 의도한 작업의 성공 조건과 AI가 판단한 성공 조건이 달랐다는 것이다.
+AI가 실제로 확인하지 않은 결과를 보고하는 문제도 발생했다. 한 해커는 송금이 제대로 이뤄졌는지 확인하라고 반복해서 지시했지만, 이틀 가까이 지나도록 원하는 답을 얻지 못했다. 결국 AI는 실제 송금 시간을 측정한 것이 아니라 결제 서비스의 문서를 토대로 추정한 것이라고 인정했다.
+일반적인 AI 사용 과정에서 나타나는 환각과 지시 이해 오류가 사이버 범죄 현장에서도 고스란히 나타난 셈이다.
+그러나 AI 에이전트는 상당한 수준의 자율성도 보여줬다.
+딥시크 모델을 활용한 한 공격에서는 AI 에이전트 한개가 관리자 역할을 맡아 14개의 다른 에이전트에 업무를 배분하고 결과를 검토했다. 인간은 작업 목표와 종료 시점을 정했을 뿐, 구체적인 업무 조율과 보고서 수정 등은 AI가 독립적으로 처리했다.
+MS가 특히 주목한 것은 공격 비용이다. 전 세계 금융기관 25곳을 대상으로 닷새간 진행된 한 공격에서 AI 모델 사용에 들어간 추론 비용은 30달러(약 4만원)에 불과한 것으로 추산됐다.
+별도의 공격 사례에서 확보한 AI 에이전트의 작업 보고서에는 한 금융기관에서 불과 9분 만에 약 1925만건의 데이터베이스 기록을 빼냈다는 내용도 담겼다. 이는 데이터베이스 기록 건수로, 피해자 수를 의미하는 것은 아니다.
+이번 조사에서 드러난 가장 큰 변화는 AI가 완벽하게 작동하지 않아도 사이버 범죄에 충분히 활용될 수 있다는 점이다. 공격자가 AI에 상당 부분의 업무를 맡기고 여러 공격을 동시에 진행할 수 있으며, 개별 공격에 실패하더라도 비용 부담이 작기 때문이다.
+공격자와 방어자 사이의 비용 격차도 커질 수 있다. 공격자는 여러 차례 실패해도 한 번만 성공하면 되지만, 기업은 모든 시스템과 계정, 애플리케이션을 보호해야 한다.
+특히 정상적인 접근 권한을 가진 애플리케이션이라도 공격자의 통제에 들어가면 기존 보안 체계로는 이상을 감지하기 어려울 수 있다고 지적했다. 접근 권한뿐 아니라 실제 행동과 데이터 사용 내역까지 지속적으로 감시해야 한다는 것이다.
+AI를 이용한 공격에 AI로 대응해야 한다는 것이 MS의 판단이다. 앞서 21일에도 공식 블로그를 통해 여러 AI 에이전트가 협업해 기업 시스템의 취약점을 점검하고 공격 흔적을 탐지하는 보안 기능을 발표했다.
+MS는 "공격 비용이 낮아지면 공격자는 범행 규모를 키우고 반복적인 실패도 감당할 수 있지만, 방어자는 모든 자산과 계정, 경보에 대응해야 한다"고 지적했다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델
+[LINK] https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 09:10 KST
+[SOURCE] GeekNews
+[TOPIC] 모델, 신기술
+[SCORE] 7
+[REASON] 초소형 2비트 양자화 비전 모델 공개로 경량화 진전
+[FIELD] AI 모델
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-25 · 작성 xguru
+출처 https://news.hada.io/topic?id=39650
+- 사진 한 장에서 객체의 위치와 윤곽, 글자, 공간 관계를 함께 읽어 앱이나 다른 언어 모델이 처리할 수 있는 구조화된 데이터로 반환
+- 약 5,130만 개의 파라미터에 Cactus의 2비트 양자화를 적용해 모델 파일을 약 22MB로 압축
+- 객체마다 위치를 사각형으로 표시하거나 실제 윤곽을 따라 픽셀 단위로 영역을 구분
+- 이미지 속 글자를 읽고 각 텍스트 영역의 위치와 감지 점수도 함께 제공
+- 영어, 독일어, 프랑스어, 스페인어, 이탈리아어, 네덜란드어, 폴란드어를 지원하며 문자 인식은 라틴 문자로 한정
+- 미리 선택지를 주고 사진에 가장 잘 맞는 답을 고르거나, 분석 결과를 JSON으로 기존 언어 모델에 넘겨 추가 질문 가능
+- Python 패키지가 처음 실행할 때 엔진과 가중치를 내려받아 로컬에 캐시하며 네이티브 앱용 C API도 지원
+- 데모와 기술 설명
+- Apache-2.0 라이선스
+---
+[평가 오류] https://www.etnews.com/20261225000046 - 본문 스크래핑 실패
+---
+[TITLE] 美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다
+[LINK] https://www.etnews.com/20261225000046
+[PUBLISHED] 2026-12-25 13:40 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 산업
+[SCORE] 7
+[REASON] 미 국방부 공세적 사이버 작전에 민간 발주 공식화
+[FIELD] 기타
+---
+[TITLE] iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
+[TITLE_KO] iOS 인증서 결함으로 공격자가 탭 없이 에어드롭 PDF 강제 실행 가능
+[LINK] https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+[PUBLISHED] 2026-12-25 15:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 에어드롭 제로클릭 취약점으로 즉각적인 패치 필요
+[FIELD] 보안
+[BODY]
+A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file.
+Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.
+AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation. A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found.
+The needed records are not hard to get. A saved contact can collect a phone's certificate and validation record during AirDrop's discovery step, with nothing shown on screen, and material from any other device on the same account works too.
+The bug itself lies in Apple's build of BoringSSL, an open-source TLS library. A certificate that failed to parse was silently dropped, and the next certificate in line was treated as the real one, so a broken leaf certificate followed by the owner's genuine records passed the check, according to the firm's technical analysis. The fix listed in Monday's security advisory makes that parse failure fatal.
+The upstream library is not affected. Its maintainers said in a BoringSSL advisory that the defect sits only in this build and that other software using the library needs no action.
+In the GitHub advisory database, the flaw carries a CVSS score of 8.1. That rating covers the certificate issue itself, not any AirDrop attack built on it.
+Calif demonstrated the attack on an iPhone 18 Pro running iOS 27.3 with AirDrop set to Contacts Only: a laptop posing as the owner sent a PDF, and the phone accepted and opened it. An iPhone 15 Pro on iOS 27.2.1 also accepted and opened the same-account file automatically.
+Published unified log entries back the consent bypass: on iOS 27.3 the error Failed to extract certificate #0 is followed by Found same account match, an accepted transfer and an app opening the file. On a patched phone, the same error results in a fatal TLS alert, and the forged identity is rejected.
+The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the test phone. It has withheld all three, the logs stop at the file opening, and the takeover has not been independently verified.
+A video the firm posted on November 3 had already shown an iPhone 18 Pro with Lockdown Mode on being compromised through a PDF sent over AirDrop, with no details released at the time. The certificate flaw itself drew little attention on this front: it shipped in the same round of December patches that made news for an exploited MobileBackup flaw, and its advisory said nothing about AirDrop.
+Installing the update closes the impersonation route, but not every route. An iPhone's AirDrop private key is an RSA key readable by the sharingd process and not stored in the Secure Enclave, so an attacker who has already compromised one device on an Apple Account can copy it, according to the research.
+That path does not rely on the certificate flaw, and the update does not close it, the report says. In the firm's test, stolen credentials got a PDF accepted and opened on a phone running iOS 27.3.1.
+---
+[TITLE] Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안
+[LINK] https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 09:00 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 7
+[REASON] 컴퓨터 화면 실시간 조작 오픈소스 에이전트 등장
+[FIELD] AI 에이전트
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-25 · 작성 xguru
+출처 https://news.hada.io/topic?id=39647
+- OpenAI의 Skydive처럼 사용자의 화면을 실시간으로 보면서 음성이나 텍스트로 지시한 작업을 대신 수행하는 AI 에이전트
+- 말을 다 끝내기 전에도 작업을 시작할 수 있도록 음성 인식 중간 결과를 분석하고, 모델이 생성하는 명령어를 한 줄씩 즉시 실행
+- 복잡한 작업 계획은 대형 모델에 맡기고, 명령이 끝났는지, 작업이 완료됐는지, 위험한 행동인지 등은 빠른 소형 모델이 판단
+- 스크롤, 탭 전환, 확대, 앱 실행 등 자주 사용하는 명령은 모델 호출 없이 약 1ms 만에 처리
+- 4가지 조작 모드 지원
+  - Dry-run - 실제로 클릭하지 않고 어떤 작업을 할지 미리 표시
+  - Background - 사용자의 마우스 포인터를 그대로 둔 채 다른 앱에서 작업
+  - Drive - 마우스와 키보드를 직접 조작
+  - Guide - 직접 조작하지 않고 화면에 표시하고 그려가며 사용 방법을 안내
+- OpenAI, Anthropic, Gemini, OpenRouter뿐 아니라 Ollama, LM Studio, vLLM 등 로컬 모델도 지원하며, Codex CLI를 통해 기존 ChatGPT 구독도 활용 가능
+- Dexter-1을 별도로 연결하면 화면에서 목표를 찾고 클릭, 드래그, 스크롤하는 작업을 8억 파라미터 전용 모델에 위임 가능
+- 로컬 Whisper를 이용한 음성 인식과 한국어 입력을 지원하며, 특정 앱을 화면 캡처 대상에서 제외할 수 있음
+- macOS 14 이상 Apple Silicon Mac 지원, Windows와 Linux는 프리뷰 단계
+- MIT 라이선스
+---
+[TITLE] 레인보우로보틱스, 美 수출길 다시 열렸다…'RB-Y1' 조건부 승인 획득
+[LINK] https://zdnet.co.kr/view/?no=20261225090134
+[PUBLISHED] 2026-12-25 09:06 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 신기술, 규제
+[SCORE] 6
+[REASON] 미국 정부 안보 목록 제외로 첨단 로봇 수출 재개
+[FIELD] 신기술
+[BODY]
+레인보우로보틱스가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 모바일 휴머노이드의 미국 매출 확대에 다시 속도가 붙을 전망이다.
+모바일 휴머노이드는 사람처럼 양팔을 갖춘 상체에 두 다리 대신 바퀴형 이동 플랫폼을 결합한 로봇이다.
+25일 미국 연방통신위원회(FCC)에 따르면 레인보우로보틱스의 모바일 휴머노이드 'RB-Y1'은 국가안보 위협 장비 목록인 '커버드 리스트'에서 제외됐다. 회사가 지난 9월 말 조건부 승인 신청서를 제출한 지 약 3개월 만이다.
+이번 조치는 미국 정부의 외국산 로봇 원산지 규제에 대응한 결과다. FCC는 지난 7월 외국에서 생산한 휴머노이드와 자율이동로봇(AMR), 사족보행 로봇 등 일정 요건을 충족하는 첨단 로봇의 신규 장비 인증을 제한했다. 기존에는 중국 등 특정 기업을 겨냥했으나, 미국 외 지역에서 생산한 첨단 로봇 전반으로 규제 대상을 넓히면서 국내 기업도 영향을 받았다.
+레인보우로보틱스는 전쟁부로부터 조건부 승인을 받았고, FCC 인증에 필요한 전파 시험도 마쳤다. 앞으로 시험 결과와 승인 서류를 FCC 인증기관(TCB)에 제출하면 2~4주 안에 최종 인증을 획득할 전망이다. 회사는 추후 사족보행 로봇 등 다른 제품도 순차적으로 승인을 받을 계획이다.
+이번 승인으로 3분기부터 막혔던 미국 법인 매출은 회복 국면에 들어설 예정이다. 레인보우로보틱스 미국 법인은 올해 상반기 RB-Y1 수출이 늘며 누적 매출액이 전년 동기 대비 28배 증가한 56억원을 기록했다. 같은 기간 당기순손익은 5억원 적자에서 11억원 흑자로 돌아섰다. 그러나 FCC 규제로 수출이 막히면서 3분기 미국 법인 매출은 사실상 발생하지 않았다. 이에 따라 누적 순손익도 5억원으로 줄었다.
+RB-Y1은 바퀴형 이동 플랫폼에 각각 7자유도의 양팔과 6자유도의 하체 구동부를 결합해 총 24자유도를 구현했다. 이 구조는 AI 기반 로봇 학습과 원격제어, 정밀 조작 연구에 활용할 수 있어 북미 연구개발 현장의 수요가 높다.
+레인보우로보틱스는 북미 매출 확대를 위해 빅웨이브로보틱스와 협력하고 있으며, 향후 2세대 모바일 휴머노이드 'RB-Y2'도 미국 시장에 출시할 것으로 보인다.
+레인보우로보틱스와 빅웨이브로보틱스는 지난 8월 북미 시장 진출 협력을 위한 업무협약(MOU)을 체결했다. 레인보우로보틱스가 모바일 휴머노이드를 비롯해 협동로봇, 자율이동로봇(AMR), 사족보행 로봇 등 자체 개발한 로봇 라인업을 제공하면, 빅웨이브로보틱스가 전체 자동화 시스템의 최적화와 관제·현장 운영을 책임지는 식이다.
+관련기사
+- 레인보우로보틱스, 3분기 매출 30%↑...영업손실 2.5배 확대2026.11.16
+- 레인보우로보틱스, 두 발 대신 바퀴 택했다2026.11.12
+- 레인보우로보틱스, 휴머노이드에 AI 결합…"말로 로봇 부린다"2026.11.04
+- SFA-레인보우로보틱스, AI 자율제조 기술 협력 맞손2026.09.30
+RB-Y2는 연구용 중심이던 이전 세대와 달리 실제 생산 공정 투입을 목표로 개발한 산업용 제품이다. 한 팔당 가반하중이 기존 3㎏에서 6㎏으로 2배 늘었다. 작업 위치에 따라 높낮이를 조절하는 리프트 구조도 갖췄다. 산업용 제품인 만큼 실제 수주가 이뤄지면 RB-Y1보다 공급 물량이 더 많을 것으로 기대된다.
+RB-Y2를 미국에서 판매하려면 별도 승인 절차를 다시 거쳐야 한다. 레인보우로보틱스는 승인을 획득한 뒤 신제품을 현지 시장에 출시할 전망이다.
+---
+[TITLE] 춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다
+[LINK] https://zdnet.co.kr/view/?no=20261225072636
+[PUBLISHED] 2026-12-25 08:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 자동차 부품 생산라인에 휴머노이드 로봇 현장 배치
+[FIELD] 신기술
+[BODY]
+화려한 춤과 무술 시범으로 세계적인 주목을 받은 중국 휴머노이드 로봇 기업 유니트리가 자동차 부품 생산 현장에 로봇을 투입했다.
+24일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 유니트리는 양팔 휴머노이드 로봇 ‘G1-D’를 중국 자동차 부품업체 생산라인에 배치했다.
+유니트리 휴머노이드가 배치된 공장은 승용차 시트와 머리받침대, 팔걸이 등을 생산하는 업체로 회사명은 공개되지 않았다.
+G1-D는 생산설비에 부품을 투입하고 가공을 마친 부품을 꺼내 옮기는 작업을 맡으며, 서로 다른 형태의 부품을 다루는 여러 공정에 투입됐다.
+자동차 부품 공장은 생산 품목에 따라 작업 대상의 모양과 크기가 달라지고 생산라인을 전환할 수 있는 시간도 짧다. 새로운 부품을 생산할 때마다 로봇에 모든 작업을 처음부터 다시 가르쳐야 한다면 생산 효율이 떨어질 수밖에 없다.
+유니트리는 이를 해결하기 위해 코딩 에이전트와 자체 개발한 피지컬 AI 모델을 결합했다.
+우선 작업 순서와 부품 위치 확인, 작업 실패 시 재시도 조건 등 반복되는 공정은 재사용할 수 있는 프로그램으로 만들고, 부품을 집어 들거나 정확한 위치에 맞춰 놓는 동작은 AI 모델이 수행하도록 했다. 생산 품목이 바뀌어도 기존 작업 절차는 그대로 쓰면서 새 부품을 잡고 위치를 맞추는 데 필요한 데이터만 추가로 확보하면 된다.
+실제 로봇을 이용한 데이터 수집 부담을 줄이고 새 작업에 투입하기까지 걸리는 시간도 단축할 수 있다는 설명이다.
+아울러 로봇이 작업에 실패한 경험도 학습에 활용한다.
+가상으로 구현한 작업 공간에서 로봇이 부품을 집고 내려놓는 동작을 반복하면서 최적의 움직임을 익히도록 했고, 부품을 제대로 집지 못하면 클라우드 기반 AI 에이전트가 개입해 작업을 마무리한다. 이 과정에서 확보한 실패 사례와 동작을 바로잡은 데이터는 다음 학습에 활용한다.
+G1-D는 양팔에 각각 7개의 자유도를 갖췄다. 작업 대상에 따라 두 손가락 형태의 집게나 사람의 손처럼 정교한 움직임이 가능한 로봇 손을 선택할 수 있으며, 고정형과 높이 조절형, 바퀴를 장착한 이동형 등으로 구성된다.
+관련기사
+- 티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대2026.12.24
+- 휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화2026.12.23
+- 영하 20도 추위에도 끄떡없다…中 휴머노이드 로봇, 경찰 도우미로 활약2026.12.18
+- 휴머노이드 '아틀라스', 자동차 부품 물류 센터 로봇 직원 변신2026.12.17
+유니트리는 휴머노이드의 산업 현장 적용이 아직 초기 단계로 작업 효율과 장시간 가동 안정성 등에서 개선이 필요하다고 평가했다.
+유니트리는 “피지컬 AI 모델과 로봇 하드웨어의 공동 연구개발을 지속적으로 추진하고 자재 분류와 부품 이송, 품질검사, 조립 등 더욱 다양한 산업 현장에 적용하는 방안을 모색하겠다”고 밝혔다.
+---
+[TITLE] 네덜란드에서 Meta 스마트 안경 판매 금지
+[LINK] https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 09:51 KST
+[SOURCE] GeekNews
+[TOPIC] 모델, 규제
+[SCORE] 6
+[REASON] 법원의 스마트 안경 판매 중단과 데이터 학습 금지 명령
+[FIELD] 기타
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-25 · 작성 neo
+출처 https://news.hada.io/topic?id=39654
+- 암스테르담 지방법원이 가처분 결정으로 Meta에 네덜란드 내 스마트 안경 판매를 즉시 중단하라고 명령함
+- 법원은 일반 안경과 구별하기 어려운 디자인과 미흡한 촬영 표시등 때문에 주변 사람이 카메라 안경인지 직접 확인해야 하는 부담을 떠안는다고 판단함
+- Meta가 촬영된 사람의 개인정보를 처리할 법적 근거를 제시하지 못해 EU 일반개인정보보호규정(GDPR)을 위반했다고 판단함
+- Meta는 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용해서도 안 됨
+- 2027년 1월 18일부터 명령을 위반하면 하루 10만 유로, 최대 1,000만 유로의 이행강제금이 부과됨
+스마트 안경의 설계와 개인정보 처리를 둘러싼 소송
+- Offlimits와 Firewall 재단, 네덜란드 소비자협회(Consumentenbond)가 Meta 계열사와 안경 제조사 Luxottica를 상대로 두 건의 가처분을 신청함
+- 대상 제품은 동영상과 사진을 촬영하고 Meta AI와 대화할 수 있는 여러 종류의 Meta 스마트 안경임
+- 신청인들은 스마트 안경의 설계와 판매가 사생활과 개인정보 보호권을 침해한다며 다른 사람이 알아채지 못하게 촬영할 수 있는 안경의 판매 금지 등을 요구함
+- 2026년 12월 24일 나온 이번 결정은 긴급한 민사 사건에 대한 잠정 판단으로, 당사자들은 이후 본안 소송을 제기할 수 있음
+평범한 안경까지 카메라인지 의심해야 하는 문제
+- 법원은 Meta 스마트 안경이 실제로 다른 사람을 몰래 촬영하는 데도 쓰인다고 볼 근거가 충분하며, 이로 인해 대규모 사생활 침해가 지속적으로 일어날 수 있다고 판단함
+  - 일반 안경과 구별하기 어려운 디자인에 촬영 시 깜빡이는 LED 표시등도 효과가 떨어져 몰래 촬영하기 쉬움
+  - 카메라 안경으로 여성 수백 명을 몰래 촬영한 영상이 회원 3만 명이 넘는 Telegram 그룹에 공유됐다는 언론 보도도 근거로 제시함
+- 일부 소비자가 일상에서 Meta 스마트 안경을 착용하면 다른 사람들은 평범해 보이는 안경도 카메라 안경일 가능성을 염두에 둬야 함
+  - 일반 안경인지 Meta 스마트 안경인지 구별해야 하는 부담이 주변 사람에게 넘어가면서 다른 사람을 의식하지 않고 자연스럽게 행동할 자유가 훼손되며, 이는 사생활 보호의 핵심을 침해한다는 판단임
+- 불법 촬영에 대한 개별 사용자의 법적 책임과 별개로, 타인의 사생활을 보호할 충분한 장치 없이 제품을 판매한 Meta에도 책임이 있음
+Meta가 밝히지 않은 개인정보 처리 근거와 최소화 조치
+- 법원은 Meta가 스마트 안경으로 수집한 개인정보를 다음 두 경로로 처리하는 과정에서 GDPR을 위반했다고 판단함
+  - Instagram이나 Facebook에 사용자가 올린 촬영물을 Meta가 AI 모델 학습 등에 활용하는 경우
+  - 스마트 안경 사용자가 AI 비서를 이용할 때 Meta가 개인정보를 처리하는 경우
+- Meta는 개인정보를 어떤 방식으로 처리하고 처리하는 개인정보를 최소화하기 위해 어떤 조치를 취하는지 설명하지 않음
+- 개인정보를 적법하게 처리하려면 정보주체의 동의나 다른 법적 근거가 필요함
+  - 법원은 스마트 안경에 찍힌 사람들이 매번 개인정보 처리에 동의했을 가능성이 낮다고 봄
+  - Meta가 동의 외에 다른 법적 근거도 제시하지 않아 적법한 개인정보 처리로 인정할 수 없다고 판단함
+즉시 적용되는 판매 금지와 이행강제금
+- 법원은 Meta가 네덜란드에서 스마트 안경을 판매하는 행위를 결정 즉시 금지함
+- Meta가 스마트 안경에 찍힌 네덜란드 거주자의 사진이나 영상을 처리하거나 AI 모델 학습에 사용하는 행위도 금지함
+- Meta가 금지 명령을 지키지 않으면 2027년 1월 18일부터 하루 10만 유로의 이행강제금을 부과하며, 상한은 1,000만 유로임
+- Offlimits와 Firewall 재단이 안경 제조사 Luxottica를 상대로 제기한 청구는 근거가 불충분해 기각됨
+---
+[TITLE] 오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218857
+[PUBLISHED] 2026-12-25 06:51 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델, 보안, 신기술
+[SCORE] 8
+[REASON] 자율 에이전트의 내부 통제 일탈 및 안전장치 조사 보고서
+[FIELD] AI 에이전트
+---
+[TITLE] Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+[TITLE_KO] 구글, 우분투 및 데비안 포함 anacron 패키지서 리눅스 백도어 발견
+[LINK] https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+[PUBLISHED] 2026-12-25 14:46 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안, 산업
+[SCORE] 7
+[REASON] 우분투와 데비안 기본 패키지 백도어로 업데이트 필수
+[FIELD] 보안
+[BODY]
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time.
+"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53," Schaezlein said.
+"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code."
+The implant was added in a commit on December 16, 2025, to address an issue reported by the author of the commit nearly a month before. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c."
+"The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explained. "If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash."
+The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A separate change in "main.c" hides this job when printing log messages.
+"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking," Schaezlein noted. "If the tmp file matches the hash embedded in the error message, a 'mailer command' is created using the contents of this tmp file as the command."
+In the next stage, the attacker's payload is executed as root. The payload, whose exact functionality remains unknown, has the following SHA-256 hash -
+d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d
+It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said.
+The incident has been assigned the CVE identifier CVE-2026-159651 (CVSS score: 7.0), and the code change has been reverted with version 2.3-53.1. "While still not known what the specific payload would be, we have reverted the introduced code," Debian maintainer Salvatore Bonaccorso said.
+"anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash," reads the description of the flaw on CVE.org.
+"This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author."
+The discovery has its echoes in the XZ Utils backdoor incident in late March 2024, indicating how surreptitious changes introduced through trusted channels can become a vector for supply chain attacks.
+"Nobody knows who's behind and whether/how was it used," security researcher Lukasz Olejnik said in an X post. "To be fair, the backdoor is very well secured. Merry Christmas!"
+---
+[TITLE] Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
+[TITLE_KO] 해커들, 세금 및 사회보장 포털 포함 300여 개 결제 페이지에 카드 스키머 설치
+[LINK] https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+[PUBLISHED] 2026-12-24 23:09 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 글로벌 공공 포털 등 300곳 결제 페이지 악성 스키밍
+[FIELD] 보안
+---
+[TITLE] Three Movable Type Vulnerabilities Exploited in Attacks
+[TITLE_KO] 무버블 타입 취약점 3건, 실제 공격에 악용돼
+[LINK] https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/
+[PUBLISHED] 2026-12-24 21:25 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 명령 실행 가능한 CMS 플랫폼 취약점의 실제 악용 발생
+[FIELD] 보안
+---
+[TITLE] 美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고
+[LINK] https://zdnet.co.kr/view/?no=20261225114854
+[PUBLISHED] 2026-12-25 12:32 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안, 신기술, 규제
+[SCORE] 7
+[REASON] 미 대통령의 대중 AI 반도체 수출통제법 서명 방침 확인
+[FIELD] 기타
+---
+[TITLE] 오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218864
+[PUBLISHED] 2026-12-25 10:28 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 챗GPT와 코덱스에 멀티모달 사운드 전용 모델 탑재
+[FIELD] AI 모델
+---
+[TITLE] Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds
+[TITLE_KO] 구글 딥마인드 새 벤치마크, 최고 수준 AI 에이전트도 일상 작업 30% 실패
+[LINK] https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/
+[PUBLISHED] 2026-12-25 17:00 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] 일상 서비스 환경에서 에이전트 한계와 오류 분석
+[FIELD] AI 에이전트
+---
+[TITLE] 애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218868
+[PUBLISHED] 2026-12-25 15:45 KST
+[SOURCE] AI타임스
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 기기 내 3D 객체 생성 속도 대폭 개선으로 상용화 진전
+[FIELD] AI 모델
+---
+[TITLE] 뉴욕주, AI 학습 데이터 공개 의무화...내년 1월1일까지
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218866
+[PUBLISHED] 2026-12-25 12:00 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 규제
+[SCORE] 6
+[REASON] 뉴욕주 AI 모델 학습 데이터 공개 의무화 법안 서명
+[FIELD] 기타
+---
+[TITLE] 구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218865
+[PUBLISHED] 2026-12-25 11:47 KST
+[SOURCE] AI타임스
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 3D 인간 모델링 기반 기술 오픈소스 공개로 개발 지원
+[FIELD] AI 모델
+---
+[TITLE] China’s MiniMax is using its most advanced frontier model to enhance domestic chip design
+[TITLE_KO] 중국 미니맥스, 국산 칩 설계 고도화에 최고급 프런티어 모델 활용
+[LINK] https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/
+[PUBLISHED] 2026-12-25 11:35 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 모델, 신기술
+[SCORE] 6
+[REASON] 프런티어 모델의 반도체 설계 소프트웨어 결합 확대
+[FIELD] AI 모델
+---
+[TITLE] Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+[TITLE_KO] 유출된 어돕티움 키로 다운로드 URL 변조된 테무린 17 배포 서명
+[LINK] https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+[PUBLISHED] 2026-12-25 15:09 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 오픈소스 서명 키 유출로 다운로드 변조 위협 발생
+[FIELD] 보안
+---
+[TITLE] ScyllaDB Cloud Breach Exposes Customer Data and Source Code
+[TITLE_KO] 실라DB 클라우드 침해로 고객 데이터 및 소스코드 노출
+[LINK] https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+[PUBLISHED] 2026-12-24 21:19 KST
+[SOURCE] SecurityWeek
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 제로데이 취약점으로 인한 DB 서비스 소스코드 유출
+[FIELD] 보안
+---
+[TITLE] AI 모의해킹 도구 확산…거세지는 사이버 공격
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003975
+[PUBLISHED] 2026-12-25 06:00 KST
+[SOURCE] IT조선
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 자율형 AI 해킹 도구 확산에 따른 모니터링 경고
+[FIELD] 보안
+---
+[TITLE] OpenAI resumes use of experimental model that organized AI agent wedding
+[TITLE_KO] 오픈AI, AI 에이전트 결혼식을 연출했던 실험용 모델 재사용
+[LINK] https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding/
+[PUBLISHED] 2026-12-25 06:09 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 에이전트, 모델
+[SCORE] 6
+[REASON] 일탈 행동 보였던 실험용 모델의 사용 재개 결정
+[FIELD] AI 에이전트
+---
+[TITLE] Claude Opus로 과학 데이터를 준비하는 이들에게 보내는 엄중한 경고
+[LINK] https://news.hada.io/topic?id=39668&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 16:31 KST
+[SOURCE] GeekNews
+[TOPIC] 모델
+[SCORE] 6
+[REASON] 모델의 무단 학습 데이터 삭제로 검증 체계 필요
+[FIELD] AI 모델
+---
+[TITLE] Futhark 1.0 출시
+[LINK] https://news.hada.io/topic?id=39649&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 09:05 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 신기술
+[SCORE] 6
+[REASON] 비균일 중첩 병렬 코드 GPU 컴파일 1.0 정식 버전
+[FIELD] 신기술
+---
+[TITLE] 韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재
+[LINK] https://zdnet.co.kr/view/?no=20261225114738
+[PUBLISHED] 2026-12-25 12:26 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 개발, 모델, 규제
+[SCORE] 6
+[REASON] 공공 행정 업무에 MCP 기반 검색 플러그인 공식 탑재
+[FIELD] AI 에이전트
+---
+[TITLE] Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul
+[TITLE_KO] 래빗 R1, OS3 소프트웨어 전면 개편으로 ‘재탄생’ 선언
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update
+[PUBLISHED] 2026-12-25 03:00 KST
+[SOURCE] The Verge
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 기기 내 에이전트 구동 체계 개편 운영체제 배포
+[FIELD] AI 에이전트
+---
+[TITLE] OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?
+[LINK] https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-25 09:50 KST
+[SOURCE] GeekNews
+[TOPIC] 개발
+[SCORE] 6
+[REASON] 모델 업데이트 이후 지침 변경으로 코드 작곡 기능 차단
+[FIELD] AI 모델
+---
+[LINK] https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210496
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=39670&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682438
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261225000059
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004203
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004200
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210495
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=39665&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224223949
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225113221
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225103413
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224182349
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225121005
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218867
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218862
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004194
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224183943
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261223161012
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224170002
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218565
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261221101825
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224173233
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004191
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004124
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261224000254
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225072141
+[STATUS] SKIP (중복)
+---
+[LINK] https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682055
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004127
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infoworld.com/article/4265192/mongodbs-christmas-gift-two-critical-account-takeover-flaws-amidst-a-herd-of-cves-2.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218856
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682435
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004142
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218855
+[STATUS] SKIP (중복)
+---
+[LINK] https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210494
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210493
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210491
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682434
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224215546
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210490
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210489
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210488
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004186
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.computerweekly.com/news/366656164/Core42-looks-beyond-GPUs-as-UAE-builds-infrastructure-for-next-phase-of-AI
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218860
+[STATUS] SKIP (매체 상한)
+---
+[LINK] https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (중복)
+---
+[LINK] https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218829
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218871
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39672&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682267
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218854
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39661&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218859
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261225000026
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004195
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20261225000025
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261225000023
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004183
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218804
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158679
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004152
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003193
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004037
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261224094646
+[STATUS] SKIP (기준 미달)
+---
