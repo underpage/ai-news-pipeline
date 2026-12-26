@@ -2,6 +2,7 @@
 #   name      리포트에 표시할 매체 이름
 #   url       RSS 또는 Atom 피드 주소
 #   naive_kst 발행일시에 시간대 표기가 없고 한국 시간으로 적는 피드면 true (생략하면 false)
+# RSS는 무료인데 기사 본문이 유료인 매체는 넣지 않는다 (요약할 본문을 못 받음). 예: The Decoder(2026-12 제외, THE DECODER+ 유료 기사 요약 불가 반복)
 feeds:
   # 국내
   - name: AI타임스
@@ -59,8 +60,6 @@ feeds:
   - name: InfoWorld
     url: https://www.infoworld.com/feed/
   # 해외: IT, 보안 매체
-  - name: The Decoder
-    url: https://the-decoder.com/feed/
   - name: TechCrunch
     url: https://techcrunch.com/category/artificial-intelligence/feed/
   - name: The Verge
