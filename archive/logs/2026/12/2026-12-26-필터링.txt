@@ -1,0 +1,516 @@
+[TITLE] 텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43427
+[PUBLISHED] 2026-12-26 10:47 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 컴퓨터 제어 능력을 갖춘 오픈 웨이트 멀티모달 모델 공개
+[FIELD] AI 모델
+[BODY]
+활성 파라미터 120억 개·100만 토큰 지원·컴퓨터 조작 성공률 74.9%…저비용 에이전틱 AI 경쟁 가속
+중국 텐센트(Tencent)가 문서 작성과 편집, 소프트웨어 개발, 컴퓨터 제어 등 일상적인 생산성 업무 수행 능력을 강화하면서 추론 비용을 낮춘 오픈 웨이트 인공지능(AI) 모델을 선보였다.
+텐센트 혼위안(Hunyuan) 연구팀은 24일(현지시간) 멀티모달 대형언어모델(LLM) ‘하이4.1 플래시(Hy4.1 flash)’를 공개했다. 지난 11월 출시한 하이4 플래시의 후속 모델로, 일상적인 생산성 업무와 프런트엔드 개발, 컴퓨터 조작 등 세 가지 핵심 영역에서 성능을 대폭 개선했다.
+특히 프레젠테이션 편집과 문서·스프레드시트 처리 능력을 강화했으며, 단일 프롬프트만으로 벡터 그래픽(SVG), 2D 애니메이션, 코드 기반 이미지 구현(Code2Img) 등 다양한 프런트엔드 작업을 수행할 수 있다.
+컴퓨터 사용 능력을 평가하는 벤치마크 ‘OSWorld 2.1’에서는 기존 모델의 68.1%보다 6.8%포인트 높은 74.9%의 작업 성공률을 기록했다. 모델 가중치는 허깅페이스(Hugging Face)와 깃허브(GitHub)를 통해 공개했으며, 출시와 동시에 추론 프레임워크 vLLM과 SGLang을 지원한다.
+하이4.1 플래시는 전문가 혼합(MoE·Mixture of Experts) 아키텍처를 기반으로 총 2200억 개의 파라미터를 갖췄으며, 토큰당 활성화되는 파라미터는 약 120억 개다. 텍스트와 이미지를 입력받아 텍스트를 생성하며, 최대 104만8576개 토큰의 컨텍스트 윈도를 지원한다.
+모델의 언어 처리 구조는 42개 계층으로 구성된다. 이 가운데 41개는 전문가 혼합 계층으로, 각 계층에 배치된 512개의 선택형 전문가 중 토큰마다 16개와 공유 전문가 1개를 활성화해 연산 효율성을 높인다.
+또한 희소 어텐션(Sparse Attention)과 슬라이딩 윈도 어텐션(Sliding Window Attention)을 결합한 하이브리드 구조를 적용했다. 모든 토큰 간의 관계를 일률적으로 계산하는 대신 필요한 정보에 선택적으로 접근하도록 설계해 긴 컨텍스트 처리에 따른 연산 부담을 줄인다.
+연속적인 언어 패턴을 효율적으로 활용하기 위한 엔그램(Engram) 임베딩 기술도 적용했다. 전체 모델 파라미터 가운데 엔그램에 할당된 규모는 635억 개에 달한다.
+추론 과정에서는 자체 추측 디코딩(Speculative Decoding) 기술인 ‘DFly2.1’을 활용한다. 토큰 후보를 미리 예측하는 과정에서 기존 모델의 키·값(KV) 캐시를 공유해 추가적인 메모리 사용 부담을 줄이고 장문 처리 효율성을 높였다.
+하이4.1 플래시의 핵심 경쟁력은 실제 업무 환경에서의 수행 능력과 경제성에 있다. 텐센트는 자체 AI 업무 지원 플랫폼 ‘워크버디(WorkBuddy)’의 에이전트 실행 환경을 강화학습 과정에 통합하고, 실제 업무 상황을 반영한 학습 데이터를 확대했다. 단순한 텍스트 생성이나 질의응답을 넘어 사용자의 업무 지시를 이해하고 필요한 작업을 수행하도록 후속 학습(Post-training)을 고도화한 것이다.
+프런트엔드 개발 분야에서는 자연어 지시를 기반으로 작동하는 웹 인터페이스를 구현하는 능력을 높였다. 텐센트의 자체 평가에 따르면 벡터 그래픽, 2D 애니메이션, 코드 기반 이미지 구현, 시각 디자인 등 일부 작업에서는 플래그십 모델인 하이4의 성능도 넘어섰다.
+워크버디에 적용된 컴퓨터 조작 기능은 웹사이트 탐색, 온라인 양식 작성, 파일 정리 등 반복적인 디지털 업무의 자동화를 지원한다. 여러 애플리케이션을 연계하는 복합 작업과 전문적인 업무 처리 능력은 여전히 개선 과제로 남아 있다.
+가격 경쟁력도 주목된다. 하이4.1 플래시의 API 이용 요금은 100만 토큰당 입력 0.07달러, 출력 0.281달러, 캐시된 입력 0.003달러로 기존 모델과 동일하다. 성능을 개선하면서도 가격을 유지해 대규모 업무 자동화와 반복적인 AI 에이전트 실행에 따른 비용 부담을 낮추겠다는 전략이다.
+텐센트는 기본 BF16 가중치와 4비트 정수 양자화(INT4) 모델을 함께 공개했다. 로컬 컴퓨팅 환경에서 활용할 수 있는 GGUF 양자화 모델과 기업 및 개발자가 특정 업무에 맞춰 모델을 최적화할 수 있는 미세조정(Fine-tuning) 개발 환경도 제공한다.
+공개 모델에는 아파치 2.0 라이선스를 기반으로 별도의 상업적 이용 조건을 추가한 ‘텐센트 하이 라이선스 1.0(Tencent Hy License 1.0)’이 적용된다. 일정 매출이나 이용자 규모를 초과하는 서비스형 모델(MaaS) 사업자는 별도의 라이선스를 취득해야 한다.
+하이4.1 플래시의 등장은 중국 AI 기업들의 오픈 웨이트 모델 경쟁이 모델 규모와 추론 성능을 넘어 실제 업무 수행 능력과 비용 효율성 중심으로 확대되고 있음을 보여준다. 특히 여러 차례의 추론과 외부 도구 호출을 반복하는 에이전틱 AI(Agentic AI) 환경에서는 모델의 지능뿐만 아니라 작업 완료율, 실행 속도, 토큰 소비량, 운영 비용이 핵심 경쟁 요소로 부상하고 있다.
+향후 글로벌 AI 시장에서도 단순히 더 높은 지능을 구현하는 모델보다 실제 업무를 얼마나 정확하고 신속하며 경제적으로 수행할 수 있는지를 입증하는 실용적 AI 모델 간의 경쟁이 한층 치열해질 전망이다.
+한편, 하이4.1 플래시의 자세한 아키텍처와 기술 사양, 모델 가중치 및 개발 환경은 깃허브(다운)와 허깅페이스(다운) 모델 카드를 통해 공개됐다. 추론 효율성과 로컬 실행 환경을 지원하는 INT4 양자화 모델(다운)과 GGUF 양자화 모델(다운)도 이용할 수 있다.
+---
+[TITLE] MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218878
+[PUBLISHED] 2026-12-26 10:49 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] 병렬 멀티 에이전트 구조로 코딩 생산성 대폭 개선
+[FIELD] AI 에이전트
+[BODY]
+AI 코딩 에이전트 한 개를 96시간 가동하는 것보다 16개를 6시간씩 동시에 가동하는 것이 더 높은 성능을 낸다는 연구 결과가 나왔다. 에이전트의 총 가동 시간을 늘리지 않고도 작업 분담과 협업 방식을 개선해 성능을 높일 수 있다는 것이다.
+마이크로소프트(MS) 연구진은 최근 여러 AI 코딩 에이전트가 자율적으로 협업하는 멀티 에이전트 시스템 '아젠시(Agensh) 1.5'를 공개했다.
+아젠시는 별도의 중앙 관리자 없이 여러 에이전트가 자율적으로 작업을 분담하는 개발 프레임워크다. 각 에이전트는 미완료 작업을 찾아 코드를 작성하고 결과를 공유한다. 코덱스와 클로드 코드, 깃허브 코파일럿 등 다양한 코딩 에이전트를 지원한다.
+연구진은 앞서 아젠시 1.0을 통해 최대 1024개 에이전트가 협업하는 실험을 진행했다. 이번에는 단순히 에이전트 수를 늘리는 데 그치지 않고, 장기간 진행되는 프로젝트에서 에이전트의 작업 효율과 협업 방식을 개선하는 데 초점을 맞췄다.
+기존 버전에서는 각 에이전트가 프로젝트가 끝날 때까지 같은 세션을 유지했다. 이 때문에 처음 맡은 영역의 코드를 계속 개선하는 데 집중하면서 다른 중요한 미완료 작업을 놓치는 문제가 있었다.
+새 버전에서는 에이전트가 담당 작업을 마치면 코드와 핵심 정보를 공유한 뒤 스스로 세션을 종료한다. 새로운 에이전트가 그 자리를 이어받아 남은 작업을 검토하는 방식이다. 또 다른 에이전트가 담당하는 영역에서도 개선점을 발견하면 이를 제안할 수 있도록 했다.
+연구진은 코딩 벤치마크 '프로그램벤치'의 가장 어려운 5개 과제에서 단일 에이전트를 96시간 가동하는 방식과 16개 에이전트를 6시간씩 동시에 가동하는 방식을 비교했다. 두 방식 모두 총 96시간의 에이전트 가동 시간을 투입했다.
+그 결과 '클로드 오퍼스 5.5'와 'GPT-6.1 솔' 모두 16개 에이전트를 6시간 가동했을 때 단일 에이전트를 96시간 가동했을 때의 테스트 통과율을 넘어섰다. 동일한 총 가동 시간을 투입하고도 실제 경과 시간을 16분의 1로 줄이는 동시에 성능을 높인 것이다.
+연구진은 아젠시 1.0과 1.5의 성능과 비용도 비교했다. 여러 에이전트를 동시에 가동하면 작업 중복이나 에이전트 간 정보 교환 등으로 추가 비용이 발생할 수 있기 때문이다.
+클로드 오퍼스 5.5 기반 에이전트 16개를 6시간씩 가동한 결과, 아젠시 1.5의 평균 테스트 통과율은 75.7%로 기존 버전의 75.0%를 앞섰다. 토큰 사용량을 기준으로 산정한 과제당 비용은 2542달러에서 2140달러로 약 16% 줄었다.
+GPT-6.1 솔을 활용한 같은 실험에서는 테스트 통과율이 43.9%에서 53.1%로 9.2%포인트 높아졌다. 하지만 비용도 408달러에서 670달러로 약 64% 증가했다. 협업 방식 개선에 따른 비용 절감 효과는 모델마다 달랐던 셈이다.
+또 코딩 벤치마크 '딥SWE'의 가장 어려운 20개 과제에서 에이전트 8개를 가동한 결과, 테스트 통과율이 기존 33.3%에서 43.3%로 10%포인트 높아졌다.
+이번 연구는 개별 AI 모델의 추론 시간을 늘리는 것 외에도 여러 에이전트에 작업을 분배하고 협업 방식을 개선하는 것이 AI의 문제 해결 능력을 높이는 방법임을 보여준다. 특히 장기간 진행되는 복잡한 작업에서 성능과 작업 시간, 비용을 함께 고려해 에이전트를 운용하는 것이 중요하다는 점을 시사한다.
+물론 제한된 벤치마크를 대상으로 한 실험으로, 모든 소프트웨어 개발 작업에서 멀티 에이전트 방식이 유리하다는 의미는 아니다. 실제 평가에서도 FFmpeg와 ctags 등 일부 과제의 특정 구간에서는 단일 에이전트가 더 높은 점수를 기록했다.
+아젠시 1.5는 오픈소스로 공개됐으며, 소스코드는 깃허브에서 확인할 수 있다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
+[TITLE_KO] 어드미너, 인증 전 RCE 치명적 결함 패치했으나 공식 도커 이미지는 여전히 취약
+[LINK] https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+[PUBLISHED] 2026-12-26 00:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 로그인 전 원격 코드 실행 취약점 패치 및 컨테이너 갱신 필요
+[FIELD] 보안
+[BODY]
+Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.
+The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.
+Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs.
+The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies.
+No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept.
+The flaw lies in the order in which Adminer does its work. It opens a connection to the database server that a visitor names before checking the login, and the password is checked only afterward, so a strong password does not block the attack.
+A NUL byte, a character that marks the end of a text string, placed in the database name does the rest. PHP cuts the connection string at that byte and a closing quote is lost, so the user name the visitor typed is read as connection options, according to the security advisory.
+One of those options makes OpenSSL load a file as a program library, and the visitor sends that file in the same request. In the published test, the uploaded file ran a test command as the adminer account inside the official image.
+Version 6.3.1 added a NUL check to the plain pgsql driver, but the PDO variant had none. A request parameter lets a visitor pick the PDO path even where both are installed. Version 6.3.4 puts the check in the shared PDO code, which the advisory says covers every PDO driver.
+Every Adminer release through 6.3.3 is in the affected range. The published attack needs four things to be true: the pdo_pgsql driver is present, the web server can open a connection out to a host the attacker controls, the temporary directory allows programs to run, and OpenSSL 3.x with engine support is in use.
+Both official 6.x Docker builds install that driver. The advisory reports the attack shown on the 6.3.3, 6.3.2, 5.4.2, and 5.0.6 images and, with 6.3.3, on Debian 13 under Apache with mod_php and under nginx with PHP-FPM.
+An organization that uses Adminer only for MySQL can still have the PostgreSQL driver installed. Whether the driver is present depends on the PHP runtime, not on which database the team uses.
+Code run this way runs as the web server's account, not as root. In the Docker image, that account owns the web directory, so an attacker could change Adminer itself and collect the database logins entered into it, the advisory says. No escape to the Docker host has been demonstrated.
+The flaw had no CVE number as of publication time. It is tracked as GHSA-ppcf-545x-q33p and, on the Packagist registry, as PKSA-spqx-vywz-bqz9, and it was reported by a researcher credited as thecasual.
+The same release separately fixes GHSA-g58q-jvwr-x3pg, a flaw in which importing a database dump could execute text from a table row as the administrator's own SQL on MySQL and MariaDB.
+What to do depends on how Adminer runs:
+- Replace the deployed PHP file with the 6.3.4 release or later, and look for any old copies kept under other filenames. The 5.x line is inside the affected range, and the project listed no fixed 5.x release at publication time.
+- Until the update is in place, limit who can access the login page at the network or web server level. "The login-ip plugin does not stop it," the advisory says, and it lists HTTP authentication in front of Adminer and blocking requests with %00 in the query string as options it has not tested.
+---
+[TITLE] Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진
+[LINK] https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 09:40 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 시스템 램 활용을 통해 대형 모델 추론 속도 개선
+[FIELD] 신기술
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-26 · 작성 xguru
+출처 https://news.hada.io/topic?id=39712
+- RTX 50 시리즈 등 NVIDIA Blackwell GPU에서 시스템 RAM까지 활용해 VRAM보다 큰 언어 모델을 실행할 수 있는 오픈소스 추론 엔진
+- MoE 모델이 토큰마다 일부 전문가(Expert)만 활성화하는 특성을 활용해, GPU 메모리에 들어가지 않는 전문가는 시스템 RAM에 두고 필요할 때 불러옴
+- RTX 5090 한 장에서 Qwen3.8-Flash-Next(NVFP4)를 실행한 자체 벤치마크에서 llama.cpp, Infernix, Strata 등 7개 추론 엔진 중 모든 테스트에서 가장 빠른 토큰 생성 속도를 기록
+  - 일반 텍스트 생성 시 초당 180토큰(Infernix 163, llama.cpp 39), 구조화된 출력은 초당 354토큰(Infernix 349, llama.cpp 39)
+  - 20만 토큰 분량의 프롬프트를 입력하고 첫 토큰을 받기까지 23.79초 소요
+- 여러 GPU에 전문가를 분산하거나 모델의 레이어를 나눠 실행하는 멀티 GPU 구성 지원
+- OpenAI와 Anthropic 호환 API를 제공해 기존 AI 애플리케이션과 연동할 수 있으며, 최대 64개 요청을 동시에 처리
+- Qwen4, DeepSeek-V4.1-Flash, Gemma 4, GLM-5.3-Flash, Mistral 5 Nano 등을 지원하며 모델에 따라 이미지와 동영상 입력도 가능
+- 모델 실행에 필요한 데이터를 단일 .basalt 파일로 패키징하며, 지원하는 GGUF 모델을 변환하는 도구도 제공
+- 내장 웹 콘솔에서 채팅과 벤치마크를 실행하고, 요청별 생성 속도와 컨텍스트 사용량, GPU와 RAM에서 전문가를 불러오는 비율 등을 실시간으로 확인 가능
+- 별도의 Basalt Desktop 앱은 하드웨어에 맞는 모델을 골라 설치·실행하고, SSH나 네트워크로 연결한 원격 GPU 머신도 이용 가능
+- Linux와 Windows를 지원하며 DGX Spark와 RTX Spark 등 Arm64 기반 Blackwell 시스템에서도 실행 가능
+- MIT 라이선스
+---
+[TITLE] Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+[TITLE_KO] 라자루스, 크롬 및 엣지 비밀번호 복호화 도구 포함해 재작성된 블라인딩캔 유포
+[LINK] https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+[PUBLISHED] 2026-12-25 19:01 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 브라우저 암호 복호화 기능 탑재된 재작성 백도어 위협 주의
+[FIELD] 보안
+[BODY]
+Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.
+"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls," Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week.
+BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020.
+Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured backdoor that contacts an external server to conduct system reconnaissance, file and process management, keylogging, clipboard and credential theft, and arbitrary code execution.
+The exact initial access vector used in the intrusion is unknown. That mechanism is used to launch malicious code inside of "svchost.exe" as a persistent service. The component is a reduced version of the backdoor, whose main responsibility is to stay connected to the command-and-control (C2) server and load the full backdoor.
+The service-hosted stager self-reports to the C2 server as a Loader, while the backdoor goes by the name Core. Communication with the C2 server occurs over HTTPS POST requests. The initial exchange involves the following steps -
+- The stager sends a "0x51" command to the server and expects to receive "0x51" as response with no data.
+- It generates a X25519 private key and sends the computed public key with command 0x1A after encrypting it with a hard-coded ChaCha20 key ("CeOu21OF24qC1e0MpN2Y51i4t6Y10kfC").
+- The server responds with its own 32-byte public key.
+- Both sides compute the shared secret, which replaces the hard-coded key for the rest of the session.
+- The stager sends a report containing system metadata using command "0x19."
+- The stager sends a "0x5C" command with no data to request tasks.
+"If none of the configured C2 servers answer after ten attempts, the stager retries using the system proxy settings instead of a direct connection, and then waits for the configured retry interval," Gen said.
+Besides 0x19, the malware supports three other commands -
+- 0x0F, to sleep for a given number of minutes
+- 0x13, to exit
+- 0x1C, to download a module and load it into memory
+The "0x1C" command is how BLINDINGCAN is delivered to the compromised host. A 64-bit DLL, it incorporates every feature built into the stager, but expands on its command set to support file management, process control, injection, persistence, execution of PE and DLL payloads, and plugin hosting.
+The backdoor, unlike the stager, uses libcurl instead of WinINet for transport and Native API calls in place of "ntdll.dll" exports for process injection, token manipulation, handle operations, and sleeping.
+For persistence, BLINDINGCAN creates a service in the privileged netsvcs group. Alternatively, when the backdoor is installed as a Local Security Authority (LSA) security package, its DLL is loaded by "lsass.exe" at the next boot, appending it to the "HKLM\SYSTEM\CurrentControlSet\Control\Lsa," the Windows Registry key that stores configuration settings for LSA.
+The latest version of the backdoor supports the same set of commands as its October 2025 counterpart, while writing three DLL sideloading footholds to disk -
+- %LOCALAPPDATA%\OpenAI\wkspbroker.exe and wininet.dll
+- %LOCALAPPDATA%\DnsCache\AppVShNotify.exe and sspicli.dll
+- %LOCALAPPDATA%\LINE\AppVShNotify.exe and sspicli.dll
+---
+[TITLE] Nvidia's open-source nano-code2video agent turns code into editable 3D scenes
+[TITLE_KO] 엔비디아의 오픈소스 나노-코드2비디오 에이전트, 코드를 편집 가능한 3D 장면으로 변환
+[LINK] https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/
+[PUBLISHED] 2026-12-26 03:45 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 코드를 편집 가능한 3D 장면으로 변환하는 에이전트 공개
+[FIELD] AI 에이전트
+[BODY]
+Nvidia's open-source nano-code2video agent turns code into editable 3D scenes
+Nvidia's "nano-code2video" generates editable 3D scenes directly from code. For a rally racing demo, AI agents built a car in Blender down to the chassis, simulated tire physics, and even showed muddy water being wiped off the windshield. Yukang Chen's team at Nvidia paired the agent harness with the publicly available GPT-6.3 Astra model.
+The result is on par with the rally scene OpenAI showed when it unveiled GPT-Ada, a model it hasn't released yet, Chen writes. Producing the video took 515 agents running for 33 hours, according to the team. Together, they consumed 6.28 billion tokens at a cost of $4,518.60.
+A new, always-on "nano-skill" aims to cut that overhead from the very first line of code. Chen says that with GPT-6.3 Astra, the skill cuts token costs by 69 percent, actual spending by 53 percent, and the amount of code by 51 percent without sacrificing video quality.
+The agent grew out of Nanolize, an Nvidia framework that uses AI agents to rewrite bloated code to save tokens. Rather than trimming code after the fact, the new "nano-skill" has agents write it as lean as possible from the start. The team has open-sourced both the skill and the code on GitHub.
+THE DECODER+
+Go deeper with THE DECODER+
+- All Plus articles and our complete archive
+- No banner ads
+- Six issues of Frontier Radar a year
+See all benefits
+- Use Ask AI to explore different perspectives and get answers about any article
+- Join the discussion in the comments
+Prices are in USD before tax. You may be charged in your local currency.
+Already a subscriber? Sign in
+---
+[TITLE] Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+[TITLE_KO] 연구자, CVE 없이 조용히 패치된 wolfSSL 클라이언트 인증서 우회 결함 3건 발견
+[LINK] https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+[PUBLISHED] 2026-12-25 18:15 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] TLS 라이브러리 인증 우회 취약점에 따른 임베디드 기기 패치 필요
+[FIELD] 보안
+[BODY]
+An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.
+The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices use in place of OpenSSL.
+Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through.
+Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that tracks wolfSSL fixes by CVE would not learn that client authentication was affected.
+Agarwal described the three bypasses in a disclosure post to the oss-security mailing list, with results from nginx 1.28.1 built against wolfSSL and configured with ssl_verify_client on, the setting that requires and verifies a client certificate.
+That verification is off by default, per the nginx documentation, and the project publishes integration patches to build nginx using the library instead of OpenSSL.
+In the first case, a certificate authority sent by the client stayed trusted after a failed connection until the server's worker process was replaced, the post says. On wolfSSL 5.9.4, the server answered that client's next request with HTTP 200 and recorded the verification as a success. On 5.9.6, both requests returned 400.
+In the second, certificates from the server's own chain counted as trusted issuers for clients. In the test, a client certificate issued under that unintended trust was accepted on 5.9.2 and rejected on 5.9.4.
+In the third, a session resumed under TLS 1.3 accepted a client's identity without proof that the client held the matching key. A request on 5.9.2 went through as another user, and on 5.9.4 the resumed handshake failed.
+The results come from one tested integration.
+No independent confirmation or reports of attacks had surfaced by publication, and the post says nothing about nginx built with OpenSSL.
+What Affected Teams Should Do
+The report gives these ranges, and the code changes behind the two 5.9.4 fixes appear in the 5.9.4 release notes as certificate parsing and handshake fixes.
+- Find the services where wolfSSL checks client certificates. Confirm the library, version, and build from deployment records or the supplier, because an nginx version on its own does not show exposure.
+- Move those services to wolfSSL 5.9.6 or a build that contains all three changes. A stock 5.9.4 build still carries the trust flaw the report describes.
+- Rebuild applications and container images that link wolfSSL statically, then restart the services so that old worker processes exit.
+Security fixes go to the current and the immediately prior stable release under the project's support policy. Older branches get fixes only under commercial support.
+The project's code history explains the chain fix: a chain-handling change in 5.9.4 keeps the certificates a server presents as its own chain out of the trust store. The report ties the resumption bypass to a set of handshake fixes in the same release, which among other changes stopped connections that use a pre-shared key from accepting certificate messages.
+The post points to a separate trust-store change for the trust flaw. It limits a certificate authority waived by an application's verify callback to that one certificate exchange, instead of adding it to the shared certificate manager.
+---
+[TITLE] "사람 상담원 연결해 주세요"…美 캘리포니아, AI 고객센터에 제동
+[LINK] https://zdnet.co.kr/view/?no=20261225143351
+[PUBLISHED] 2026-12-25 18:51 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 캘리포니아주 AI 고객센터 상담원 연결 의무화 법안 시행
+[FIELD] 기타
+[BODY]
+기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.
+24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.
+이에 따라 기업은 고객이 사람 상담원과의 대화를 요청하면 15분 이내에 연결하거나 1영업일 이내에 상담 일정을 잡도록 성실히 노력해야 한다.
+적용 대상은 미국 내 연간 총매출이 5억 달러(약 6675억원)를 초과하면서 캘리포니아주 소비자에게 AI 챗봇 상담 서비스를 제공하는 기업이다. 아마존과 월마트, 넷플릭스, 디즈니, 코스트코 등이 포함된다고 외신은 설명했다.
+기업은 고객에게 AI 챗봇과 대화하고 있다는 사실도 알려야 한다. 상담원 연결 이후에도 한 차례 대기 시간이 15분을 넘지 않고 전체 대기 시간이 1시간 이내가 되도록 노력해야 한다.
+법을 위반한 기업에는 최초 위반 시 건당 최대 5000달러(약 667만원), 이후 위반 시 최대 1만 달러(약 1335만원)의 벌금이 부과될 수 있다.
+기업들은 앞으로도 AI 챗봇을 고객 상담의 첫 단계에 활용할 수 있지만, 소비자가 원할 경우 사람 상담원과 직접 소통할 수 있는 수단을 마련해야 한다.
+외신은 기업들이 비용 절감과 업무 효율화를 위해 AI 고객 상담을 확대하면서 소비자들의 불만도 커지고 있다고 지적했다. AI가 고객의 문의를 제대로 이해하지 못하거나 같은 질문을 반복하는 상황에서 상담원 연결마저 어려워지는 사례가 발생하고 있기 때문이다.
+관련기사
+- 김지훈 LG헬로비전 "현장 기본기 다지고 AX 혁신"2026.12.15
+- 세라젬, 시니어 전용 고객센터 신설2026.12.02
+- AI가 고객센터 상담원 일자리 뺏을 줄 알았는데2026.10.30
+- KT, AI 고객센터 상담완결률 81%로 높였다2026.10.29
+캘리포니아주의 이번 조치가 미국 전역으로 확산할 가능성도 제기된다. 앞서 캘리포니아주가 여행 상품 가격에 세금과 수수료 등 필수 비용을 포함하도록 의무화하자 미국 크루즈 업계가 이를 전국적으로 도입한 바 있다.
+도미닉 미세란디노 RTM넥서스 최고경영자(CEO)는 “AI와 자동화는 고객 서비스를 개선하는 데 쓰여야 하며 도움을 받는 데 장애물이 돼서는 안 된다”며 “기업이 몇 초 만에 고객의 돈을 받을 수 있다면 문제가 발생했을 때도 도움을 줄 수 있어야 한다”고 말했다.
+---
+[TITLE] Jev 1.16 - 최소 24개월간 쓸 수 있는 첫 장기 지원 모델
+[LINK] https://news.hada.io/topic?id=39711&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 09:38 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 기업용 장기 지원 모델 출시로 의사결정 시스템 안정성 보장
+[FIELD] AI 모델
+[BODY]
+GeekNews긱뉴스는 개발, 기술, 스타트업 정보와 노하우, 세상의 재미난 것들을 좋아하는 사람들을 위한 뉴스 사이트 입니다.토픽
+발행 2026-12-26 · 작성 neo
+출처 https://news.hada.io/topic?id=39711
+- TypeSafe AI가 소프트웨어의 의사결정을 맡는 Jev 1.16을 첫 장기 지원 모델로 출시하고 최소 24개월간 같은 버전을 제공하기로 보장
+- 앞으로 일부 모델을 장기 지원 버전인 LTSafe로 지정하고, 지원 종료 최소 12개월 전에 공지
+- TypeSafe는 기존 모델에 맞춰 판단 임계값을 정밀하게 조정한 경우를 제외하면 거의 모든 용도에서 성능이 개선될 것으로 기대
+- 조직당 최대 100개 워크스페이스에 각각 단위 시간당 요청 한도와 지출 한도를 설정할 수 있으며, HIPAA 준수와 기업용 SSO도 지원
+- 2027년 1월 중순부터 기본 API의 처리 지역을 EU와 아시아태평양으로 확대할 예정이며, 미국 전용 엔드포인트는 토큰 비용을 10% 더 내면 이용 가능
+모델 버전을 수년간 유지하기 위한 LTSafe
+- TypeSafe는 소프트웨어 안에서 의사결정을 내리는 Jev를 시스템 1 모델(System One Model)로 분류
+- API로 모델을 제공할 때의 큰 단점은 개발자가 의존하는 모델이 바뀌거나 사라지면서 소프트웨어가 깨질 수 있다는 점
+- TypeSafe는 LLM 업계의 지원 종료 관행이 일반적인 프로덕션 소프트웨어와 크게 다르며, 신뢰성이 높은 모델일수록 더 오래 쓰일 것으로 봄
+- 여러 모델 버전에 추론 자원을 나눠 쓰면 운영 효율이 떨어짐
+  - TypeSafe는 비용 대비 성능을 유지하면서도 수년간 백그라운드에서 실행되는 소프트웨어를 지원하도록 추론 인프라를 대폭 재설계
+- 앞으로 출시할 모델 중 일부를 LTSafe로 지정해 소프트웨어에 장기간 내장하기 적합한 버전임을 표시
+  - 모델별로 제공 기간을 보장하고 지원 종료 최소 12개월 전에 공지
+  - 첫 LTSafe 모델인 jev-1.16.0 은 24개월간 제공을 보장하며, 사용량에 따라 더 오래 유지할 수도 있음
+- Jev에 시맨틱 버전 번호를 도입한 것도 처음부터 장기 지원을 염두에 둔 결정
+Jev 1.16의 성능과 이전 버전 지원 계획
+- TypeSafe는 개발자 및 고객과 함께 작업별 성능 편차를 줄이는 데 주력했으며, 거의 모든 용도에서 이전 모델보다 성능이 나을 것으로 기대
+  - 이전 모델에 맞춰 판단 임계값을 정밀하게 조정한 경우는 예외
+  - 이전 버전과 질적으로 큰 차이가 난다는 초기 사용 소감은 TypeSafe 팀 내부 평가이며, 이번 발표에는 벤치마크가 없음
+- 긴 컨텍스트와 이미지 처리 성능도 개선됐지만 여전히 Danger-Zone 으로 분류
+- Jev 1.16은 2026년 말까지 50% 할인 가격으로 제공
+- 큰 변수가 없다면 발표일인 2026년 12월 24일부터 한 달 안에 1.13과 1.14의 지원 종료를 예고할 예정
+- 1.15는 이전 모델보다 성능이 좋았지만 내부 버전으로만 유지
+  - 전 세계에서 빠르게 추론 서비스를 제공하려면 운영하는 모델 수를 줄이는 편이 유리하며, 1.15에도 추론 자원을 배분하면 다른 모델 사용자에게도 불리하다고 판단
+팀별 예산 관리와 기업용 기능
+- 조직마다 최대 100개 워크스페이스를 만들고 워크스페이스별로 단위 시간당 요청 한도와 지출 한도를 설정할 수 있음
+  - 팀별로 워크스페이스를 나누면 한 팀의 사용량이 다른 팀에 영향을 주지 않도록 관리 가능
+  - 프로덕션, 실험, 내부 프로젝트를 분리하고 조직 전체 지출에도 상한을 설정할 수 있음
+- 출시 초기부터 지원한 데이터 무보관(ZDR)에 더해 HIPAA 준수도 지원해 Jev로 보호 대상 건강정보(PHI)를 처리하는 애플리케이션을 개발할 수 있음
+- 업무 제휴 계약(BAA), 싱글 사인온(SSO), 더 높은 요청 한도는 기업용 요금제 상담을 통해 제공
+기본 API의 처리 지역을 미국 외로 확대
+- 모델 추론이 빨라지면서 물리적 거리에 따른 통신 지연이 주요 병목이 됐고, 이를 줄이기 위해 미국 밖으로 서비스 지역을 확대할 계획
+- 미국 전용 엔드포인트 api.us.typesafe.ai 는 이미 운영 중이며, 토큰 비용을 10% 더 내면 미국 내 처리를 보장
+- 기존 api.typesafe.ai 는 2027년 1월 중순부터 미국뿐 아니라 EU와 아시아태평양에서도 요청을 처리할 예정
+  - 정확한 일정은 새해에 확정하되, 미국 전용 엔드포인트로 전환할 시간이 최소 30일은 되도록 2027년 1월 16일 이전에는 변경하지 않음
+---
+[TITLE] "JEPA 해결했다"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218872
+[PUBLISHED] 2026-12-25 18:48 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 6
+[REASON] 가상 환경 학습 소형 모델의 실제 로봇 제어 가능성 시연
+[FIELD] 신기술
+[BODY]
+얀 르쿤이 제안한 차세대 AI 아키텍처 'JEPA'를 완전히 해결했다고 주장해 세계 AI 업계의 관심을 끌었던 중국 대학원생이 실제 로봇 시연 결과를 공개했다. 가상 환경에서만 학습한 소형 AI 모델로 실제 로봇의 정교한 작업을 수행하는 데 성공했지만, 이번 시연이 앞서 예고한 연구의 결과물인지는 밝히지 않았다.
+중국 저장대학교 박사과정 학생인 쑨쥔한은 23일 연구 프로젝트 페이지를 통해 로봇 제어 모델 '인택트 제로(INTACT-Zero)'의 실험 결과를 공개했다.
+이 모델의 매개변수는 약 1800만개로, 작업당 500~1000개의 시뮬레이션 작업 기록만으로 학습시켰다. 별도의 사전학습이나 실제 로봇 데이터를 이용한 추가 학습을 거치지 않았으며, 일반 소비자용 GPU인 엔비디아 'RTX 5060'에서도 추론에 걸리는 시간이 약 5밀리초(ms)에 불과하다는 설명이다.
+공개한 영상에서 로봇은 양팔을 이용해 루빅스 큐브의 한 면을 돌리거나 마커를 통에 꽂고, JEPA라는 글자가 적힌 블록을 순서대로 배열했다. 다른 기종의 로봇으로는 에어팟을 충전 케이스에 넣는 작업도 시연했다.
+특히 하나의 모델로 세 가지 작업을 수행하는 6분42초 분량의 무편집 영상을 공개했다. 로봇이 물체를 제대로 잡지 못하자 자세를 바꿔 다시 시도하거나, 사람이 물체의 위치를 바꿨을 때 이에 대응하는 모습도 담겼다.
+18M 500~1000simdata sim2real results.
+The one-shot demonstration videos of multiple repeated operations can be accessed at https://t.co/Ef8f75RadQ pic.twitter.com/UQI51eOxFT
+현재 로봇용 AI를 개발하는 데 가장 큰 어려움 중 하나는 학습 데이터 확보다. 인터넷에서 방대한 텍스트를 수집할 수 있는 LLM과 달리, 로봇은 물체를 집거나 옮기는 등 실제 행동에 관한 데이터를 확보해야 한다. 이를 위해 사람이 직접 로봇을 조작하며 데이터를 수집하는 데 상당한 시간과 비용이 들어간다.
+컴퓨터 속 가상 환경에서 이런 데이터를 대량으로 생성할 수도 있지만, 현실과 가상 환경의 물리적 특성이 달라 학습 결과를 실제 로봇에 그대로 적용하기는 어렵다. 쑨쥔한의 연구가 주목받는 이유는 이 문제를 적은 양의 데이터와 소형 AI 모델로 해결할 가능성을 보여줬기 때문이다.
+쑨쥔한이 세계 AI 업계의 관심을 끌기 시작한 것은 지난 13일이다. 그는 X를 통해 JEPA를 완전히 해결했으며, 새로운 AI 시대를 열 기술을 오픈소스로 공개하겠다고 밝혔다. 현재 AI 산업을 주도하는 LLM이 잘못된 길을 택했다는 주장도 내놓았다.
+구체적인 논문이나 실험 결과 없이 올린 짧은 글이었지만, JEPA를 처음 제안한 얀 르쿤이 눈 모양의 이모티콘으로 반응하면서 화제가 됐다.
+— Yann LeCun (@ylecun) December 13, 2026
+메타의 수석 AI 과학자를 지낸 르쿤은 지난 2022년 인간처럼 세계를 이해하고 행동할 수 있는 AI를 개발하기 위한 방법으로 JEPA(Joint Embedding Predictive Architecture)를 제안했다. LLM이 다음에 등장할 단어나 토큰을 예측하는 방식으로 학습한다면, JEPA는 이미지나 영상 등에 담긴 핵심 정보를 추출하고 이를 바탕으로 미래에 어떤 일이 일어날지를 예측하는 방식이다.
+예를 들어 탁자 위의 컵을 밀었을 때 영상의 모든 픽셀 변화를 예측하는 대신, 컵이 어느 방향으로 움직이고 탁자 끝에 도달하면 어떻게 될지를 파악하는 데 집중하는 것이다.
+르쿤은 이처럼 물리적 세계의 작동 원리를 학습하는 방식이 로봇이나 자율주행차는 물론 인간 수준의 AI를 개발하는 데 필요하다고 주장해 왔다.
+그러나 JEPA를 학습시키는 과정에서는 '표현 붕괴(representation collapse)'라는 문제가 발생할 수 있다. AI가 서로 다른 물체나 상황을 구분하는 데 필요한 정보를 학습하지 않고 비슷하거나 동일한 표현을 만들어내는 현상이다.
+쑨쥔한은 지난 7월 로봇의 행동 계획을 효율적으로 처리하는 인택트(INTACT)를 공개한 데 이어, 11월에는 표현 붕괴를 억제하는 기술인 SADL을 선보였다. 르쿤도 당시 SADL 연구 결과에 긍정적인 반응을 보였다.
+이미 관련 연구 성과를 발표해 온 인물이라는 점에서 쑨쥔한의 파격적인 주장은 단순한 과장으로만 받아들여지지 않았다.
+사우스차이나모닝포스트(SCMP)는 지난 15일 세계 AI 연구자들 사이에서 기대와 회의적인 반응이 동시에 나오고 있다고 전했다.
+베이징의 AI 기업가 맥스 류는 소형 AI 모델이 적은 양의 시뮬레이션 데이터로 물리적 세계의 특성을 학습하고 실제 로봇을 제어할 수 있다면, 대규모 모델과 방대한 데이터에 의존하는 기존 방식과 다른 피지컬 AI 개발 경로가 열릴 수 있다고 평가했다.
+그러나 일부 연구자는 JEPA가 하나의 구체적인 기술적 문제가 아니라 AI를 설계하는 방식이라는 점에서 '완전히 해결했다'는 표현 자체가 적절하지 않다고 지적했다. 르쿤도 이후 실제 연구 결과를 토대로 판단해야 한다며 신중한 태도를 보였다.
+이번 로봇 시연 공개 이후에도 논쟁은 이어지고 있다.
+중국 기술 전문 매체 인포큐는 24일 실제 실험 결과를 제시했다는 점에서는 진전이 있었지만, 아직 오픈소스 공개 약속을 이행했다고 볼 수는 없다고 지적했다. 실험을 재현하는 데 필요한 학습 코드와 모델 가중치가 공개되지 않았으며, 작업별 전체 성공률과 기존 로봇 제어 기술과의 비교 결과도 제시하지 않았다는 것이다.
+JEPA 관련 연구를 추적하는 기술 사이트 JEPA.fyi도 25일 검증 자료를 업데이트하며 실제 로봇 시연은 의미 있는 성과지만, 쑨쥔한이 지난 13일 예고한 연구와 이번 시연의 관계를 밝히지 않았다고 지적했다.
+결국 이번 기술이 주목받는 것은 소형 AI 모델과 적은 양의 가상 데이터만으로도 실제 로봇의 정교한 행동을 구현할 가능성을 보여줬기 때문이다.
+그러나 특정 작업을 수행하는 로봇을 만드는 것과 다양한 상황에 대응할 수 있는 범용 AI를 개발하는 것은 별개의 문제다. 쑨쥔한의 주장이 AI 개발 방식을 바꿀 만한 성과인지는 논문과 코드가 공개된 뒤에야 판단할 수 있을 것으로 보인다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use
+[TITLE_KO] 플래시CUA, 오픈AI 스카이다이브 대안으로 빠른 오픈소스 컴퓨터 조작 도구 공개
+[LINK] https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/
+[PUBLISHED] 2026-12-26 04:35 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 7
+[REASON] 오픈 모델 기반의 실시간 컴퓨터 조작 에이전트 툴킷 공개
+[FIELD] AI 에이전트
+---
+[TITLE] Loyal Puli 1.5 - 도구 호출 성능을 높인 6.9GB 로컬 AI
+[LINK] https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 07:40 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 6
+[REASON] 극단적 양자화로 도구 호출 성능을 유지한 소형 로컬 모델
+[FIELD] AI 모델
+---
+[TITLE] 네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치
+[LINK] https://zdnet.co.kr/view/?no=20261225210458
+[PUBLISHED] 2026-12-25 21:12 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 개발, 보안, 규제
+[SCORE] 5
+[REASON] 클라우드 관리형 서비스 침해로 인한 관리자 계정 보안 강화
+[FIELD] 보안
+---
+[TITLE] 관세청 여행자 세관신고 웹 뚫렸다…86만명 개인정보 유출
+[LINK] https://zdnet.co.kr/view/?no=20261225215652
+[PUBLISHED] 2026-12-25 22:07 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 보안, 규제
+[SCORE] 5
+[REASON] 세관신고 웹 해킹으로 대규모 여행자 정보 유출 대응 필요
+[FIELD] 보안
+---
+[TITLE] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
+[TITLE_KO] 인터폴 주도 사이버 사기 작전으로 1억 4,200만 달러 압수 및 용의자 5,760명 특정
+[LINK] https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
+[PUBLISHED] 2026-12-26 07:10 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안, 규제
+[SCORE] 5
+[REASON] 국제 공조를 통한 대규모 사이버 금융 사기 조직 단속
+[FIELD] 보안
+---
+[TITLE] Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
+[TITLE_KO] 해커들, 코인베이스 입금 처리 버그 악용해 회사 자금 탈취
+[LINK] https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+[PUBLISHED] 2026-12-26 02:19 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 5
+[REASON] 암호화폐 거래소의 입금 처리 로직 결함 패치 및 점검 필요
+[FIELD] 보안
+---
+[TITLE] AI agents still struggle to turn meeting videos into finished file edits, study shows
+[TITLE_KO] 연구 결과, AI 에이전트는 회의 영상을 완성된 파일 수정으로 전환하는 데 여전히 어려움 겪어
+[LINK] https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/
+[PUBLISHED] 2026-12-25 19:15 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 모델
+[SCORE] 5
+[REASON] 회의 영상 기반 파일 자동 편집 작업에서 에이전트 한계 확인
+[FIELD] AI 에이전트
+---
+[TITLE] Cinetic - 코딩 에이전트가 코드로 제품 출시 영상과 모션 그래픽을 제작하는 오픈소스 스킬
+[LINK] https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 09:00 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발
+[SCORE] 5
+[REASON] 에이전트가 코드로 영상과 모션을 자동 제작하는 도구 공개
+[FIELD] AI 에이전트
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210498
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261226111754
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261226113643
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218879
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210497
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39717&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39716&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225163819
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218869
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43426
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39710&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261226004358
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39707&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218876
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39704&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=39702&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218874
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003850
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004154
+[STATUS] SKIP (제외)
+---
+[LINK] https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004208
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225205751
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158692
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225180934
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225172700
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218882
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218847
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218875
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004107
+[STATUS] SKIP (제외)
+---
+[LINK] https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+[STATUS] SKIP (제외)
+---
+[LINK] https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218873
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004207
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261225174544
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682460
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682459
+[STATUS] SKIP (사전 제외: 주가)
+---

@@ -1,0 +1,192 @@
+[TITLE] 텐센트, 2200억 파라미터 ‘하이4.1 플래시’ 오픈 웨이트 공개…사무 업무부터 컴퓨터 제어까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43427
+[PUBLISHED] 2026-12-26 10:47 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 컴퓨터 제어 능력을 갖춘 오픈 웨이트 멀티모달 모델 공개
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 텐센트 혼위안 연구팀이 생산성 업무와 컴퓨터 조작 성능을 개선하고 추론 비용을 낮춘 2200억 파라미터 오픈 웨이트 모델 '하이4.1 플래시'를 공개했다.
+- 전문가 혼합(MoE) 아키텍처 기반의 이 모델은 컴퓨터 사용 벤치마크인 OSWorld 2.1에서 74.9% 작업 성공률을 기록했으며 최대 100만 토큰 컨텍스트를 지원한다.
+- 가중치와 INT4 양자화 모델이 오픈소스로 공개되었으며, 저비용 에이전트 실행 환경을 통해 실용적 AI 경쟁을 가속할 전망이다.
+
+#긍정
+---
+[TITLE] MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218878
+[PUBLISHED] 2026-12-26 10:49 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] 병렬 멀티 에이전트 구조로 코딩 생산성 대폭 개선
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 마이크로소프트 연구진이 여러 AI 코딩 에이전트가 자율적으로 협업하는 오픈소스 멀티 에이전트 시스템 '아젠시 1.5'를 공개했다.
+- 에이전트가 작업 완료 후 세션을 종료하고 후속 에이전트가 작업을 이어받는 방식을 적용해 16개 에이전트 6시간 가동 성능이 단일 에이전트 96시간 가동 결과를 추월했다.
+- 이는 모델 추론 시간 증가뿐만 아니라 병렬 작업 분배와 협업 구조 개선이 AI 에이전트의 개발 생산성을 대폭 높일 수 있음을 시사한다.
+
+#긍정
+---
+[TITLE] Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
+[LINK] https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+[PUBLISHED] 2026-12-26 00:53 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 로그인 전 원격 코드 실행 취약점 패치 및 컨테이너 갱신 필요
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+Adminer, 치명적인 사전 인증 RCE 취약점 수정했으나 공식 도커 이미지는 여전히 취약한 버전 제공
+
+**[영문 3줄 요약 (Original)]**
+- Adminer released version 6.3.4 to fix a critical pre-authentication remote code execution flaw in its PostgreSQL connection handling that received a 9.8 severity score.
+- The vulnerability allows an unauthenticated visitor to execute arbitrary code via a NUL byte injection in the database name before login credentials are verified.
+- The official Docker image still points to the vulnerable version 6.3.2, requiring users to manually update PHP files or restrict network access to the login page.
+
+**[국문 3줄 요약 (Translated)]**
+- Adminer가 심각도 9.8점인 PostgreSQL 연결 처리 과정의 치명적인 사전 인증 원격 코드 실행 취약점을 수정한 6.3.4 버전을 출시했다.
+- 이 취약점은 로그인 자격 증명을 검증하기 전에 데이터베이스 이름에 NUL 바이트를 주입해 계정이 없는 방문자도 임의 코드를 실행할 수 있도록 허용한다.
+- 공식 Docker 이미지는 여전히 취약한 6.3.2 버전을 가리키고 있어, 사용자는 PHP 파일을 직접 교체하거나 로그인 페이지에 대한 네트워크 접근을 제한해야 한다.
+
+#부정
+---
+[TITLE] Basalt - GPU 메모리보다 큰 LLM을 빠르게 실행하는 Blackwell 전용 추론 엔진
+[LINK] https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 09:40 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 시스템 램 활용을 통해 대형 모델 추론 속도 개선
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 엔비디아 블랙웰 GPU에서 시스템 RAM을 활용해 VRAM보다 큰 대형 언어 모델을 고속 실행할 수 있는 오픈소스 추론 엔진 Basalt가 공개되었다.
+- MoE 모델에서 비활성화된 전문가를 시스템 RAM에 보관하고 필요 시 호출하는 방식으로 단일 RTX 5090 환경에서 기존 엔진을 넘어서는 초당 토큰 생성 속도를 기록했다.
+- 멀티 GPU 구성과 OpenAI 및 Anthropic 호환 API를 지원하여 제한된 하드웨어 자원에서도 대규모 모델과 멀티모달 추론 환경을 효율적으로 구축할 수 있게 돕는다.
+
+#긍정
+---
+[TITLE] Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+[LINK] https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+[PUBLISHED] 2026-12-25 19:01 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] 브라우저 암호 복호화 기능 탑재된 재작성 백도어 위협 주의
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+라자루스, 크롬 및 엣지 비밀번호 복호화 도구를 포함하여 재작성된 BLINDINGCAN 배포
+
+**[영문 3줄 요약 (Original)]**
+- Cybersecurity researchers discovered that the North Korea-linked Lazarus Group deployed a completely rewritten version of the BLINDINGCAN backdoor targeting a machine in Japan.
+- The new version implements modern cryptography such as X25519 and ChaCha20 along with libcurl and Native API calls to evade detection while conducting credential theft and remote access tasks.
+- The malware secures persistence via privileged services or LSA packages and establishes DLL sideloading footholds across multiple application directories.
+
+**[국문 3줄 요약 (Translated)]**
+- 사이버 보안 연구원들은 북한 연계 라자루스 그룹이 일본 내 시스템을 겨냥해 완전히 재작성된 BLINDINGCAN 백도어의 새 버전을 배포한 사실을 발견했다.
+- 새 버전은 자격 증명 탈취 및 원격 접근 작업을 수행하면서 탐지를 피하기 위해 X25519와 ChaCha20 같은 최신 암호화, libcurl, 네이티브 API 호출을 사용한다.
+- 이 악성코드는 특권 서비스나 LSA 패키지를 통해 지속성을 확보하며 여러 애플리케이션 디렉터리에 걸쳐 DLL 사이드로딩 거점을 형성한다.
+
+#부정
+---
+[TITLE] Nvidia's open-source nano-code2video agent turns code into editable 3D scenes
+[LINK] https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/
+[PUBLISHED] 2026-12-26 03:45 KST
+[SOURCE] The Decoder
+[TOPIC] 에이전트, 개발
+[SCORE] 6
+[REASON] 코드를 편집 가능한 3D 장면으로 변환하는 에이전트 공개
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+엔비디아의 오픈소스 nano-code2video 에이전트, 코드를 편집 가능한 3D 장면으로 변환
+
+**[영문 3줄 요약 (Original)]**
+- Nvidia open-sourced nano-code2video, an agent system that generates editable 3D scenes directly from code.
+- The framework utilized 515 agents running for 33 hours with GPT-6.3 Astra to create a detailed Blender rally racing simulation featuring physics and procedural effects.
+- An integrated nano-skill allows agents to write lean code from the start, reducing token costs by 69 percent and overall spending by 53 percent without sacrificing output quality.
+
+**[국문 3줄 요약 (Translated)]**
+- 엔비디아가 코드를 편집 가능한 3D 장면으로 직접 변환하는 에이전트 시스템인 nano-code2video를 오픈소스로 공개했다.
+- 이 프레임워크는 GPT-6.3 Astra 기반의 에이전트 515개를 33시간 동안 가동하여 물리 시뮬레이션과 절차적 효과를 갖춘 정교한 블렌더 랠리 레이싱 장면을 제작했다.
+- 통합된 나노 스킬(nano-skill)을 통해 에이전트가 처음부터 간결한 코드를 작성하도록 유도함으로써 영상 품질 저하 없이 토큰 비용을 69%, 실제 지출을 53% 절감했다.
+
+#긍정
+---
+[TITLE] Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+[LINK] https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+[PUBLISHED] 2026-12-25 18:15 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 6
+[REASON] TLS 라이브러리 인증 우회 취약점에 따른 임베디드 기기 패치 필요
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+연구원, CVE 추적 없이 모두 패치된 wolfSSL 클라이언트 인증서 우회 취약점 3건 발견
+
+**[영문 3줄 요약 (Original)]**
+- Security researcher Abhinav Agarwal disclosed three vulnerabilities in the wolfSSL TLS library that allow bypasses of client certificate authentication.
+- The flaws allowed unauthorized clients to pass mutual TLS verification due to improper handling of untrusted certificate authorities, server chain trust leakage, and flawed TLS 1.3 session resumption.
+- All three vulnerabilities were addressed in wolfSSL 5.9.4 and 5.9.6 without dedicated CVE identifiers, requiring organizations using embedded devices or nginx builds to verify versions manually and update to 5.9.6.
+
+**[국문 3줄 요약 (Translated)]**
+- 보안 연구원 아비나브 아가르왈이 클라이언트 인증서 인증을 우회하는 wolfSSL TLS 라이브러리의 취약점 3건을 공개했다.
+- 이 결함들은 신뢰할 수 없는 인증 기관의 부적절한 처리, 서버 체인 신뢰 유출, 결함이 있는 TLS 1.3 세션 재개로 인해 권한 없는 클라이언트가 상호 TLS 검사를 통과하도록 허용했다.
+- 세 취약점은 전용 CVE 식별자 없이 wolfSSL 5.9.4 및 5.9.6에서 모두 수정되었으므로, 임베디드 기기나 nginx 빌드를 사용하는 조직은 수동으로 버전을 확인하고 5.9.6으로 업데이트해야 한다.
+
+#부정
+---
+[TITLE] "사람 상담원 연결해 주세요"…美 캘리포니아, AI 고객센터에 제동
+[LINK] https://zdnet.co.kr/view/?no=20261225143351
+[PUBLISHED] 2026-12-25 18:51 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 캘리포니아주 AI 고객센터 상담원 연결 의무화 법안 시행
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 미국 캘리포니아주가 소비자의 상담원 연결 권리를 보장하는 '인간 상담 서비스 권리법(AB 1609)'을 내년 1월 1일부터 시행한다.
+- 연 매출 5억 달러 초과 기업은 AI 챗봇 사용 사실을 고지해야 하며, 고객 요청 시 15분 이내 상담원 연결이나 1영업일 이내 일정 예약을 이행하지 않으면 벌금을 부과받는다.
+- AI 도입 확대로 인한 소비자 불만을 줄이기 위한 이번 규제는 기업의 무분별한 상담 자동화에 제동을 걸고 미국 전역으로 확산될 가능성이 있다.
+
+#부정
+---
+[TITLE] Jev 1.16 - 최소 24개월간 쓸 수 있는 첫 장기 지원 모델
+[LINK] https://news.hada.io/topic?id=39711&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-26 09:38 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 모델
+[SCORE] 6
+[REASON] 기업용 장기 지원 모델 출시로 의사결정 시스템 안정성 보장
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- TypeSafe AI가 소프트웨어 의사결정용 모델 Jev 1.16을 출시하며 최소 24개월간 동일 버전을 유지하는 첫 장기 지원(LTSafe) 정책을 도입했다.
+- 잦은 모델 폐기로 인한 소프트웨어 중단 문제를 해결하기 위해 추론 인프라를 재설계하고, 지원 종료 12개월 전 사전 공지 체계를 수립했다.
+- 워크스페이스별 지출 한도 설정과 HIPAA 준수 등 기업용 기능을 강화하여 상용 프로덕션 환경에서 AI 모델 의존 시스템의 안정성을 보장한다.
+
+#긍정
+---
+[TITLE] "JEPA 해결했다"던 중국 연구자, 가상 데이터만으로 실제 로봇 제어
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218872
+[PUBLISHED] 2026-12-25 18:48 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 6
+[REASON] 가상 환경 학습 소형 모델의 실제 로봇 제어 가능성 시연
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 중국 저장대 쑨쥔한 연구원이 사전학습 없이 소규모 가상 시뮬레이션 데이터만으로 학습한 로봇 제어 모델 '인택트 제로'의 실제 시연 결과를 공개했다.
+- 약 1800만 파라미터 크기의 이 모델은 소비자용 GPU에서 5밀리초 수준으로 빠르게 추론하며 양팔 로봇의 정교한 물체 조작과 위치 변화 대응을 수행했다.
+- 대규모 데이터 없이 피지컬 AI를 구현할 대안적 가능성을 보여주었으나, 학습 코드와 가중치가 공개되지 않아 실제 JEPA 해결 여부와 범용성에 대한 검증은 과제로 남아 있다.
+
+#중립
+---
