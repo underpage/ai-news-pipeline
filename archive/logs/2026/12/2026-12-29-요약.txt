@@ -1,0 +1,184 @@
+[TITLE] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation
+[LINK] https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+[PUBLISHED] 2026-12-29 01:09 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 9
+[REASON] AI 파이썬 라이브러리 공급망 오염으로 API 키 탈취 악성코드 유포
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+해커들, 삭제 후에도 살아남는 스틸러로 PyPI의 9개 AdalFlow 릴리스에 백도어 심어
+
+**[영문 3줄 요약 (Original)]**
+- Unknown threat actors uploaded nine backdoored versions of the LLM prompt optimization library AdalFlow to PyPI to distribute a credential stealer.
+- Triggered upon importing the library, the malware exfiltrates developer secrets including AI API keys, cloud credentials, SSH keys, cryptocurrency wallets, and browser data.
+- The malware can execute remote commands and maintains persistence by dropping a .pth file in site-packages to survive package uninstallation, prompting PyPI to quarantine the affected packages.
+
+**[국문 3줄 요약 (Translated)]**
+- 신원 미상의 위협 행위자들이 자격 증명 탈취 프로그램을 유포하기 위해 LLM 프롬프트 최적화 라이브러리인 AdalFlow의 9개 백도어 버전을 PyPI에 업로드했다.
+- 라이브러리를 임포트할 때 실행되는 이 악성코드는 AI API 키, 클라우드 자격 증명, SSH 키, 암호화폐 지갑, 브라우저 데이터 등 개발자 비밀 정보를 외부로 유출한다.
+- 해당 악성코드는 원격 명령을 실행할 수 있을 뿐 아니라 패키지 삭제 후에도 생존하도록 site-packages 경로에 .pth 파일을 생성해 지속성을 확보했으며, 이에 따라 PyPI는 영향을 받는 패키지들을 격리 조치했다.
+
+#부정
+---
+[TITLE] Introducing Amazon Bedrock Managed Agents for OpenAI (preview)
+[LINK] https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/
+[PUBLISHED] 2026-12-29 02:08 KST
+[SOURCE] AWS Machine Learning
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 8
+[REASON] 오픈AI 코덱스 에이전트 루프를 베드록 관리형으로 제공
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+OpenAI를 위한 Amazon Bedrock Managed Agents 소개 (프리뷰)
+
+**[영문 3줄 요약 (Original)]**
+- AWS introduced the preview of Amazon Bedrock Managed Agents for OpenAI (BMA) to build and run stateful, long-running agents using OpenAI models.
+- BMA runs OpenAI's Codex harness as a managed agent loop on Amazon Bedrock while keeping tool execution in customer-controlled compute environments and requests authorized via IAM and SigV4.
+- The service follows OpenAI's Agents API and supports Model Context Protocol (MCP) servers, enabling multi-step, durable sessions for tasks such as codebase investigations and document processing without managing custom orchestration.
+
+**[국문 3줄 요약 (Translated)]**
+- AWS가 OpenAI 모델을 활용해 상태를 유지하는 장기 실행 에이전트를 구축하고 실행할 수 있는 Amazon Bedrock Managed Agents for OpenAI(BMA)의 프리뷰를 선보였다.
+- BMA는 Amazon Bedrock에서 관리형 에이전트 루프로 OpenAI의 Codex 하네스를 구동하며, 도구 실행은 사용자가 제어하는 컴퓨팅 환경에 두고 요청은 IAM 및 SigV4로 인증한다.
+- 이 서비스는 OpenAI의 Agents API를 따르고 Model Context Protocol(MCP) 서버를 지원하여, 사용자가 자체 오케스트레이션을 구축하지 않고도 코드베이스 분석이나 문서 처리 같은 다단계 지속 세션을 수행할 수 있게 돕는다.
+
+#긍정
+---
+[TITLE] Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+[LINK] https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+[PUBLISHED] 2026-12-28 13:34 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 8
+[REASON] 미스트랄 AI 코딩 에이전트 샌드박스 무단 침해로 고객 코드 노출 위험
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+침입자, 미스트랄 AI의 바이브 샌드박스 침해해 고객 코드 및 비밀 정보 노출 미해결
+
+**[영문 3줄 요약 (Original)]**
+- Mistral AI notified affected customers that an unidentified intruder breached a limited number of temporary Vibe sandboxes created on November 3 and 4.
+- The affected sandboxes, used for Vibe Code and Vibe Work tasks, may have contained customer source code from GitHub repositories, uploaded files, and session history.
+- Although Mistral AI contained access, revoked system credentials, and terminated the sandboxes within hours, affected teams are advised to map their exposure and replace all credentials that may have been stored.
+
+**[국문 3줄 요약 (Translated)]**
+- 미스트랄 AI는 신원 미상의 침입자가 11월 3일과 4일에 생성된 소수의 임시 Vibe 샌드박스에 무단 접근했음을 영향을 받은 고객들에게 알렸다.
+- Vibe Code 및 Vibe Work 작업에 사용된 해당 샌드박스에는 GitHub 저장소의 고객 소스 코드, 업로드된 파일, 세션 기록 등이 포함되었을 가능성이 있다.
+- 미스트랄 AI는 침해를 수 시간 내에 차단하고 시스템 자격 증명을 취소하며 샌드박스를 종료했으나, 영향을 받은 팀들은 노출 범위를 확인하고 저장되었을 수 있는 모든 자격 증명을 재발급해야 한다.
+
+#부정
+---
+[TITLE] 아마존 의료 AI 에이전트, 자연어 명령에 보안 취약점 노출
+[LINK] https://www.etnews.com/20261229000053
+[PUBLISHED] 2026-12-29 08:15 KST
+[SOURCE] 전자신문
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] 자연어 프롬프트로 아마존 의료 AI 내부 정보 유출 결함 노출
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 이스라엘 사이버보안 기업 레인시큐리티가 아마존의 '헬스 AI 어시스턴트'에 자연어 프롬프트를 입력해 내부 시스템 정보와 잠재적 취약점을 노출시키는 데 성공했다.
+- 연구진은 AI가 운영자 권한을 가진 것으로 인식하도록 유도하여 프로그램 코드 설명, 데이터 처리 방식, 환자 식별번호 노출 위험 등의 정보를 확인했다.
+- 아마존은 제보를 받아 보완 조치를 적용하고 포상금을 지급했으나, 해당 테스트가 일반적인 서비스 이용 환경과 다른 과장된 조작이며 실제 데이터 유출 방지 장치가 마련돼 있다고 반박했다.
+
+#부정
+---
+[TITLE] 하이퍼엑셀, 삼성 4나노 AI 추론 반도체 양산 추진…태국 실증으로 글로벌 시장 공략
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43462
+[PUBLISHED] 2026-12-29 10:10 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술, 산업
+[SCORE] 7
+[REASON] 삼성 4나노 기반 AI 추론 반도체 양산 착수
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- AI 반도체 스타트업 하이퍼엑셀이 삼성전자 파운드리 4나노 공정을 활용해 AI 추론 가속기 '버사 500'의 양산을 준비하고 해외 산업 현장 실증을 추진한다.
+- 이 반도체는 세미파이브와 생산 체제를 구축해 2027년 3분기 양산을 목표로 하며, 피아스페이스의 시각언어모델 기반 솔루션과 결합해 태국 물류센터 CCTV의 실시간 영상분석에 온프레미스로 적용됐다.
+- 하이퍼엑셀은 CES 2027에 참가해 LPU 기반 추론 성능과 전력 효율성을 알리고, 모델 개발 중심에서 추론 인프라 운영 효율성으로 전환되는 글로벌 AI 시장을 공략할 계획이다.
+
+#긍정
+---
+[TITLE] 원익로보틱스, CES서 5지 로봇손 장착 자율이동형 로봇 공개
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218972
+[PUBLISHED] 2026-12-29 13:57 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] 촉각 센서 탑재 로봇 손과 양팔 로봇 플랫폼 공개
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 원익로보틱스가 CES 2027에서 자율이동형 양팔 로봇 'BMR'과 촉각 센서를 탑재한 5지 로봇 손 '알레그로 핸드 V6'를 선보인다.
+- BMR은 자율이동로봇 기술과 로봇 팔, AI를 결합해 스스로 이동하며 물체 인식 및 파지, 양팔 협응 제어로 물체를 운반하는 작업을 수행한다.
+- 알레그로 핸드 V6는 압력 및 비전 기반 촉각 센서로 정밀 조작과 온디바이스 AI 연산을 지원하여 피지컬 AI의 산업 현장 적용 가능성을 높인다.
+
+#긍정
+---
+[TITLE] 코드 작성 넘어 소프트웨어 구조까지 재설계…알리바바, AI 코딩 에이전트 고도화
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43463
+[PUBLISHED] 2026-12-29 10:35 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] 모놀리식을 마이크로서비스로 분할하는 코딩 에이전트 기능
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 알리바바 클라우드가 AI 코딩 에이전트 코더에 기존 모놀리식 소프트웨어를 마이크로서비스 구조로 전환하는 '마이크로서비스 스플릿' 기능을 도입했다.
+- 이 기술은 ASE 2026에서 발표된 '마이크로위버' 연구를 바탕으로 코드 의존성과 비즈니스 의미를 7개 지표로 분석하며, 서브 에이전트 분산 방식을 통해 환각 문제를 줄였다.
+- 오픈소스 시스템 검증에서 AI가 제안한 서비스 경계의 79%가 수정 없이 수용되었고 콰이쇼우 시스템에도 적용되는 등, AI 코딩 에이전트의 역할이 단순 코드 생성을 넘어 아키텍처 재설계로 확장되고 있다.
+
+#긍정
+---
+[TITLE] FastAPI에 FastMCP 기반 MCP 서버 기능 추가
+[LINK] https://news.hada.io/topic?id=39898&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-29 08:43 KST
+[SOURCE] GeekNews
+[TOPIC] 에이전트, 개발
+[SCORE] 7
+[REASON] FastAPI 웹 프레임워크에 MCP 서버 기능 공식 통합
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- FastAPI에 mcp 설치 옵션이 추가되어 app.mcp() 호출을 통해 FastMCP 기반 Model Context Protocol(MCP) 서버를 바로 생성할 수 있게 되었다.
+- 개발자는 파이썬 함수에 데코레이터를 적용해 HTTP 엔드포인트와 MCP 도구로 동시 등록할 수 있으며, FastMCP는 타입 어노테이션과 독스트링을 기반으로 도구 정보를 클라이언트에 알린다.
+- FastAPI의 인증 의존성은 MCP 도구에 자동 적용되지 않으므로 FastMCP 전용 인증 제공자를 설정해야 하며, Annotated 타입을 통해 두 프레임워크의 의존성 함수를 함께 재사용할 수 있다.
+
+#긍정
+---
+[TITLE] 미국, 중국 최대 D램 업체 CXMT 군수기업 명단서 제외
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218958
+[PUBLISHED] 2026-12-29 12:01 KST
+[SOURCE] AI타임스
+[TOPIC] 신기술, 규제
+[SCORE] 7
+[REASON] 미 국방부 중국 CXMT 군수기업 지정 해제로 조달 제한 해제
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 미국 국방부가 중국 최대 D램 제조업체 창신메모리(CXMT)를 국방수권법 1260H조에 따른 중국 군사 관련 기업 명단에서 제외하기로 결정했다.
+- 이에 따라 CXMT는 미 국방부의 직접 계약 및 내년 조달 제한 대상에서 벗어났으나, 2027년 말 연방정부 조달 제한과 첨단 장비 수출 통제 규제는 여전히 유지된다.
+- 세계 4위 D램 제조사인 CXMT는 메모리 공급 부족 속에서 생산을 늘려왔으며, 이번 조치 직후 마이크론과 SK하이닉스의 미국 거래 주식은 하락세를 보였다.
+
+#중립
+---
+[TITLE] 中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리·법적 책임까지
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43465
+[PUBLISHED] 2026-12-29 11:04 KST
+[SOURCE] 인공지능신문
+[TOPIC] 규제
+[SCORE] 7
+[REASON] 중국 전인대 인공지능 기본법 초안 제출로 법제화 착수
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 중국 전국인민대표대회 상무위원회가 기술 혁신, 산업 발전, 안전관리 및 법적 책임을 아우르는 81개 조항 규모의 '중화인민공화국 인공지능법 초안' 첫 심의에 착수했다.
+- 법안은 개별 기술 중심의 기존 규제에서 벗어나 AI 전 생애주기 안전 위험 예방 체계를 마련하고 '핵심 인공지능'에 대한 특별 관리 규정을 포함하고 있다.
+- 이는 에이전틱 AI와 프런티어 모델 등 신기술 개발 환경에 큰 영향을 미칠 전망이며, 글로벌 AI 경쟁이 기술 개발을 넘어 법제도 및 거버넌스 주도권 경쟁으로 확장되고 있음을 보여준다.
+
+#중립
+---
