@@ -1,0 +1,176 @@
+[TITLE] AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure
+[LINK] https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
+[PUBLISHED] 2026-12-31 10:14 KST
+[SOURCE] The Hacker News
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 8
+[REASON] AI 에이전트 하네스 결합 실제 침투 공격 확인
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+AI 보조 해커들, Halo2Shell 공개 수주일 전 HaloPSA 티켓 API 악용
+
+**[영문 3줄 요약 (Original)]**
+- An AI-assisted operation abused HaloPSA's anonymous ticket-creation API 24 days before details of the Halo2Shell exploit became public.
+- The activity used an AI agent harness named Numa to systematically probe 1,506 endpoints from the vendor's OpenAPI documentation and target unauthenticated write endpoints.
+- Security firm Lupovis noted that agentic threat actors can exhaustively probe vast API attack surfaces at low cost before vulnerabilities are publicly known.
+
+**[국문 3줄 요약 (Translated)]**
+- AI 보조 침투 작전이 Halo2Shell 익스플로잇 세부 정보가 공개되기 24일 전에 HaloPSA의 익명 티켓 생성 API를 악용했다.
+- 해당 활동은 Numa라는 AI 에이전트 하네스를 사용해 벤더의 OpenAPI 문서로부터 1,506개 엔드포인트를 체계적으로 탐색하고 비인가 쓰기 엔드포인트를 노렸다.
+- 보안 기업 Lupovis는 에이전트 기반 위협 행위자가 취약점이 공개되기 전에 적은 비용으로 방대한 API 공격 표면을 전수 조사할 수 있음을 보여준다고 언급했다.
+
+#부정
+---
+[TITLE] 텐센트, 코딩 에이전트를 로봇 두뇌로...클로드 코드·코덱스 구조 활용
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219027
+[PUBLISHED] 2026-12-30 17:10 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델, 신기술
+[SCORE] 7
+[REASON] 코딩 에이전트 추론 구조를 로봇 제어 프레임워크로 확장
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 텐센트가 클로드 코드와 코덱스 등 코딩 에이전트의 실행 환경(하네스)을 로봇 제어에 적용한 프레임워크 '하이파(Hypa)'를 공개했다.
+- 하이파는 로봇 사양 확인과 관절 상태 파악 등을 위한 5가지 도구를 추가해 AI가 직접 코드를 작성하고 동작을 지시하도록 설계됐다.
+- 함께 개발된 특화 모델 Hy4-하이파는 시뮬레이션 작업 성공률을 64.7%로 높이고 추론 비용을 기존 대비 약 59% 절감했다.
+
+#긍정
+---
+[TITLE] New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions
+[LINK] https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
+[PUBLISHED] 2026-12-30 20:42 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] AI 코딩 도구 인증정보 탈취 맥용 스틸러 발견
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[기사 제목 번역]**
+새로운 macOS RPG 스틸러, 비밀번호 탈취 및 브라우저 세션 가로채기를 위해 크롬 업데이트로 위장
+
+**[영문 3줄 요약 (Original)]**
+- A new macOS malware named RPG Stealer is masquerading as a Google Chrome update to harvest sensitive system and user data.
+- The infostealer targets developer credentials including Claude Code, Codex, and GitHub Copilot, alongside browser passwords, crypto wallets, and Keychain databases.
+- The attack employs a two-stage delivery using ClickFix commands and exploits social engineering to obtain Full Disk Access on macOS.
+
+**[국문 3줄 요약 (Translated)]**
+- 새로운 macOS 악성코드인 RPG 스틸러가 민감한 시스템과 사용자 데이터를 수집하기 위해 구글 크롬 업데이트로 위장하고 있다.
+- 해당 정보 탈취 악성코드는 브라우저 비밀번호, 암호화폐 지갑, 키체인 데이터베이스뿐만 아니라 Claude Code, Codex, GitHub Copilot 등 개발자 자격 증명도 표적으로 삼는다.
+- 이 공격은 ClickFix 명령을 이용한 2단계 전달 방식을 채택하고 사회공학 기법을 악용해 macOS에서 전체 디스크 접근 권한을 획득한다.
+
+#부정
+---
+[TITLE] 美, AI 위협에 기존 암호 교체 시한 최대 8년 단축
+[LINK] https://www.etnews.com/20261231000096
+[PUBLISHED] 2026-12-31 13:26 KST
+[SOURCE] 전자신문
+[TOPIC] 보안, 신기술
+[SCORE] 7
+[REASON] 보안 조직은 암호 체계의 PQC 조기 전환 대비
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 미국 정부가 AI 발전에 따른 암호 안전성 위협에 대응해 양자내성암호(PQC) 전환 일정을 기존 계획보다 최대 8년 단축했다.
+- NIST는 P-256과 Ed25519 등 384비트 미만 타원곡선암호의 단독 사용을 2028년부터 금지하고 즉시 전환을 권고했다.
+- 한국 정부 역시 주요 정보통신기반시설의 PQC 전환 일정을 앞당기면서 국내 주요 인프라의 암호 체계 전환 작업이 가속화될 전망이다.
+
+#중립
+---
+[TITLE] 정부, 금융·통신·공공 핵심 시스템 3천여 개 보안점검…2027년 1월 보안 특화 AI 투입
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210614
+[PUBLISHED] 2026-12-31 05:18 KST
+[SOURCE] 데일리시큐
+[TOPIC] 모델, 보안, 신기술, 규제
+[SCORE] 7
+[REASON] 금융 통신 공공 대상 보안 AI 투입 및 PQC 전환 가속
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 정부가 금융·통신·공공 핵심 정보시스템 3,000여 개에 대한 보안점검을 실시하고 2027년 1월부터 독자 개발한 사이버보안 특화 AI 모델을 조기 투입한다.
+- AI를 악용한 해킹 공격 고도화에 맞서 방어 체계에 AI 기술을 도입하고 해외 기관과의 보안 취약점 정보 공유 체계를 강화한다.
+- 주요 정보통신기반시설의 양자내성암호(PQC) 전환 목표 시점을 기존 2035년에서 2031년으로 4년 앞당겨 선제적 보안 강화에 나선다.
+
+#중립
+---
+[TITLE] 정부, 2조 파라미터급 프론티어 AI 개발에 4조 6450억 원 출자 추진
+[LINK] https://news.hada.io/topic?id=40050&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2026-12-31 11:36 KST
+[SOURCE] GeekNews
+[TOPIC] 모델, 신기술, 산업
+[SCORE] 6
+[REASON] 정부 2조 파라미터급 프론티어 AI 개발 출자 추진
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 과학기술정보통신부가 민관 합작 AI 기업 출범을 목표로 2조 파라미터급 프론티어 AI 개발에 총 4조 6,450억 원을 출자하기로 했다.
+- 참여 컨소시엄은 엔비디아 베라루빈 GPU 1만 장 확보 방안과 대규모 모델 개발 기술 및 인력 계획을 제시해야 하며 민간이 경영권을 갖는다.
+- 정부는 개발된 모델을 국방, 안보, 기간산업에 우선 적용하고 글로벌 최상위 개방형 및 비공개 모델과 경쟁할 수 있는 역량을 확보할 방침이다.
+
+#긍정
+---
+[TITLE] AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화
+[LINK] https://zdnet.co.kr/view/?no=20261231125628
+[PUBLISHED] 2026-12-31 13:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 규제
+[SCORE] 6
+[REASON] 에이전트 위험 작업에 사람 승인 강제화 도입
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 카카오가 AI 에이전트가 결제나 계약, 데이터 삭제 등 비가역적 작업을 수행할 때 반드시 사람의 승인을 거치도록 하는 안전 기준을 마련했다.
+- 신규 윤리 원칙 'SPIRIT'과 이행 체계 'NORMA'를 기반으로 에이전트 개발 시 자율성 수준과 최대 피해 범위 등을 사전에 기록하는 체크리스트를 적용했다.
+- 또한 기존 기술윤리 소위원회를 그룹과 카카오 단위로 확대 개편하여 에이전틱 AI 도입에 따른 서비스 위험 관리와 점검을 강화했다.
+
+#중립
+---
+[TITLE] “AI 개발 늦춰도 보안이 먼저”…다리오 아모데이, 앤트로픽의 2027년 최우선 전략 선언
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43506
+[PUBLISHED] 2026-12-31 10:41 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 보안, 산업
+[SCORE] 6
+[REASON] 앤트로픽 최고경영자의 모델 보안 최우선 전략 전환
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 앤트로픽 다리오 아모데이 CEO는 모델 개발 속도가 지연되더라도 보안을 2027년 최우선 경영 과제로 삼겠다고 선언했다.
+- 앤트로픽은 최고 수준의 AI 역량 개발 인력 일부를 보안 분야로 재배치했으며 차세대 모델의 사전학습을 연기하고 연산 환경 보안을 강화했다.
+- 아모데이는 산업 전반의 상향 보안 경쟁을 촉구하며 AI 연구개발에 투입되는 연산 자원 규모를 명확한 보안 기준 충족과 연계하는 입법을 지지했다.
+
+#중립
+---
+[TITLE] 논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43508
+[PUBLISHED] 2026-12-31 11:19 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트
+[SCORE] 6
+[REASON] 생명과학 연구 특화 AI 플러그인 에이전트 출시
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 문샷 AI가 문헌 검색부터 단백질 설계 및 논문 작성까지 지원하는 생명과학 연구 특화 AI 에이전트 '키미 라이프 사이언스 플러그인'을 공개했다.
+- 해당 도구는 20개의 전문 연구 스킬과 10개 이상의 주요 생명의학 데이터베이스를 연결해 AI가 필요한 분석 도구를 자율 선택해 수행하도록 구성됐다.
+- 문샷 AI는 연구기관이 자체 데이터를 기반으로 오픈 웨이트 모델을 추가 학습시켜 프런티어 모델보다 높은 과학 분석 성능을 확보할 수 있음을 입증했다.
+
+#긍정
+---
+[TITLE] "가상세계 프로그래밍하고 실제 로봇을 훈련한다"…바이트댄스, 월드모델 ‘시드월드’ 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43505
+[PUBLISHED] 2026-12-31 10:09 KST
+[SOURCE] 인공지능신문
+[TOPIC] 개발, 모델, 신기술
+[SCORE] 6
+[REASON] 바이트댄스 로봇 훈련용 프로그래밍 월드모델 공개
+[MODEL] gemini-3.8-flash
+[SUMMARY]
+**[국문 3줄 요약]**
+- 바이트댄스가 공간 구조와 물체 움직임, 사건 조건을 정밀하게 프로그래밍할 수 있는 월드모델 '시드월드 1.0 프리뷰'를 공개했다.
+- 이 모델은 4D 가상세계를 사실적으로 렌더링하고 로봇 시각·언어·행동모델(VLA)의 강화학습 시뮬레이터로 활용할 수 있도록 설계됐다.
+- 강화학습 연산량을 확대한 결과 실제 물리 환경에서 로봇의 작업 성공률이 42%에서 71%까지 향상되어 피지컬 AI 훈련 비용을 줄일 대안으로 주목받았다.
+
+#긍정
+---
