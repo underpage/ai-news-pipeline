@@ -1,0 +1,979 @@
+[평가 오류] 전체 후보 - 선정 실패(다시 시도): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+---
+[TITLE] SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests
+[TITLE_KO] 스페이스XSI, 스페이스X 및 테슬라 엔지니어링 테스트 최고 성능 주장하며 그록 5 베타 공개
+[LINK] https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/
+[PUBLISHED] 2027-01-01 07:35 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 개발, 모델
+[SCORE] 9
+[REASON] 코딩 및 엔지니어링 특화 차세대 모델 그록 5 베타 공개
+[FIELD] AI 모델
+[BODY]
+SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests
+Elon Musk’s artificial intelligence company SpaceXSI today launched a beta of Grok 5, its new frontier large language model for coding, engineering and knowledge work.
+Engineering is where SpaceXSI is making its strongest claims for the new model. The company says no publicly available model matches Grok 5 on real-world engineering benchmarks built from work at Space Exploration Technologies Corp. and Tesla Inc.
+Designed around the work of Tesla engineers who write embedded software for its vehicles and Optimus robots, TeslaBench gave Grok 5 a score of 85.3%. Anthropic PBC’s Claude Opus 5.6 came in at 82.7% on the same test. On a second evaluation, built from problems that SpaceX guidance, navigation and control engineers have had to solve, Grok 5 scored 94.8%, up from 33.1% for Grok 4.7.
+At 1.8 trillion parameters, Grok 5 is a looped transformer model trained on 100 trillion tokens. Where a standard transformer passes data through each of its layers once, a looped design runs the same block of layers several times over to get more processing depth from the same number of parameters.
+It is also the first model built on SpaceXSI’s new C++ training stack. The training run took 11 days on 220,000 Nvidia Corp. graphics processing units. During training, the median GB300 NVL72 rack in the cluster ran at 86% of its rated power.
+Outside SpaceXSI’s own testing, Artificial Analysis has published an independent evaluation that puts Grok 5 at 60 on its Intelligence Index. That is 25 points higher than Grok 4.7.
+Google LLC’s Gemini 4 Neon sits one point lower at 59. Only models from Anthropic and OpenAI Group PBC rank higher, according to the firm. OpenAI’s GPT-6.3 Astra is a point ahead at 61. Anthropic’s Claude Fable 5.2 scores 62. Claude Opus 5.6 sits higher still at 65.
+Grok 5 also took the top spot on AA-Briefcase, the firm’s benchmark for long-running agentic knowledge work, at 1,822 Elo. Grok 5’s hallucination rate of 6% ranks among the lowest Artificial Analysis has recorded.
+Back on SpaceXSI’s own benchmark table, the picture is more mixed. Claude Opus 5.6’s HLE-Diamond reasoning score of 75.9% compares with 60.2% for Grok 5. The Anthropic model also kept the lead on Terminal-Bench 4.1, at 73.7% to 67.7%.
+SpaceXSI is also pitching Grok 5 on price. A task on the CodeBench 4.1 coding test costs $4.27 on Grok 5, the company says, compared with $15.62 on Claude Opus 5.6.
+Safety testing on Grok 5 covered biological risk, cybersecurity, child safety and self-harm. Some high-risk areas went to independent external evaluators for review. Fuller results are due in a Grok 5 model card.
+SpaceX acquired xAI in February. The AI unit took the SpaceXSI name in October.
+Anyone can apply to join the beta through grok.com. Enterprise customers are being directed to their account teams. Subscribers to the $200-a-month Ultra plan already have access, according to 9to5Mac. Beta testers can also run the model in Grok Build, the coding app SpaceXSI renamed from Cursor on Nov. 30.
+Standard API pricing for Grok 5 is $2 per million input tokens and $6 per million output tokens. Both rates are discounted 50% for the duration of the beta. Long-context access of up to 1 million tokens will follow at three times the standard price once the beta ends.
+The new model narrows a gap that had left SpaceXSI well behind Anthropic and OpenAI. On the current version of the Artificial Analysis index, Grok 4.7 trails Claude Opus 5.6 by roughly 30 points. Grok 5 cuts that gap to five.
+In November, Musk called Anthropic’s Claude Opus 5.5 “a masterpiece” and said Grok 5 should overtake it, perhaps within two or three months. Grok 5 now scores five points higher than Opus 5.5 on the index.
+Anthropic also pays SpaceX for computing power.
+---
+[TITLE] 처음 보는 환경에서도 200개 작업 척척…샤오미, 범용 로봇 파운데이션 모델 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43514
+[PUBLISHED] 2026-12-31 17:56 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 200개 이상 미학습 작업 수행하는 범용 로봇 모델 공개
+[FIELD] 신기술
+[BODY]
+별도 미세조정 없이 다양한 작업 수행, 전기차 공장서 20시간 연속 가동·가정서 25분 이상 자율 작업 실증
+중국 샤오미(Xiaomi)가 학습 과정에서 경험하지 못한 새로운 환경에서도 사람의 자연어 지시를 이해하고 다양한 작업을 수행하는 범용 로봇 파운데이션 모델을 선보이며 피지컬 AI(Physical AI) 기술 경쟁에 속도를 높이고 있다.
+샤오미 로보틱스 연구팀은 30일(현지시간) 실세계 환경에서 로봇의 범용성과 자율성, 장시간 작업 수행 능력을 강화한 차세대 로봇 파운데이션 모델 ‘샤오미 로보틱스 2(Xiaomi-Robotics-2, XR-2)’를 공개했다.
+기존 로봇은 특정 작업을 안정적으로 수행하기 위해 상당한 양의 데이터를 수집하고 별도의 학습 과정을 거쳐야 했다. 작업 대상이나 환경, 지시 내용이 달라지면 제대로 작동하지 못하는 경우도 많았다.
+샤오미 로보틱스 2는 하나의 모델과 가중치로 다양한 물리적 환경에 대응하도록 설계했다. 연구팀은 추가 미세조정 없이 학습 과정에서 접하지 않은 실제 환경에서 200개 이상의 작업을 수행했다고 밝혔다.
+옷이나 천과 같이 형태가 변하는 물체를 다루거나 수도꼭지와 문을 조작하는 작업, 다양한 도구를 사용하는 작업까지 자연어 지시에 따라 수행할 수 있다. 새로운 작업에 대한 학습 효율성도 대폭 향상됐다. 연구팀은 공구 상자 정리, 상자 닫기, 스마트폰 포장, 의류 정리, 밥 담기, 쓰레기 정리 등 6개 복합 조작 작업을 대상으로 성능을 평가했다.
+작업당 평균 2시간 미만의 미세조정 데이터를 활용한 실험에서 샤오미 로보틱스 2는 평균 48.92%의 작업 성공률을 기록했다. 이전 세대 모델인 샤오미 로보틱스 1의 17.28%, 피지컬 인텔리전스(Physical Intelligence)의 파이 0.5(π0.5)의 13.89%보다 2배 이상 높은 성능이다.
+특히 기존 모델에 투입한 학습 데이터의 20%만으로도 기존 모델이 전체 데이터를 활용했을 때와 비슷한 작업 성공률을 달성했다고 연구팀은 밝혔다.
+핵심 기술은 시각·언어모델(VLM)과 디퓨전 트랜스포머(Diffusion Transformer, DiT)를 결합한 시각·언어·행동모델(VLA) 아키텍처다. 시각·언어모델은 작업 지시와 여러 시점에서 촬영한 영상, 로봇의 과거 행동 정보를 종합적으로 이해한다. 디퓨전 트랜스포머 기반 행동 디코더는 이러한 정보와 로봇의 현재 신체 상태를 결합해 실제 움직임을 생성한다.
+여러 프레임에 걸친 과거 관측 정보와 행동 결과를 활용해 현재 작업의 진행 상황을 판단하고, 로봇이 물체를 제대로 잡지 못했을 경우 이전 행동의 결과를 분석해 다음 움직임을 스스로 보정할 수 있도록 했다.
+학습 데이터의 다양성도 강화했다. 20종 이상의 로봇 하드웨어 구성에서 수집한 조작 데이터와 사람의 1인칭 시점 데이터, 범용 조작 인터페이스(UMI) 데이터를 활용했다. 대형언어모델(LLM) 에이전트를 통해 수집된 행동 데이터를 세부 작업 단위로 분류하고 자연어 지시를 자동으로 생성하는 학습 데이터 처리 체계도 구축했다.
+아울러 로봇이 현재 작업을 수행하는 동안 다음 행동에 필요한 과거 관측 정보를 미리 처리하는 비동기 추론 구조를 적용해 실시간 제어의 효율성을 높였다.
+특히 주목할 부분은 실험실을 넘어 실제 생산 현장과 가정에서 장시간 자율 작업을 실증했다는 점이다. 샤오미 전기차 슈퍼팩토리의 상자 접기 공정에서는 샤오미 로보틱스 2를 탑재한 로봇 2대가 20시간 동안 연속으로 자율 작동하며 총 3294개의 상자를 접었다.
+작업 과정에서 상자의 위치가 어긋나거나 마찰력이 달라지고 시야가 부분적으로 가려지는 등 실제 제조 현장에서 발생하는 변수에도 대응했다. 로봇은 물체의 파지 위치와 이동 경로를 실시간으로 보정했다.
+가정환경에서는 대형언어모델 에이전트와 연계해 25분 이상 사람의 개입 없이 세탁물 정리 작업을 수행했다. 소파에 놓인 의류를 수거해 세탁기에 넣고, 다시 꺼낸 뒤 접거나 옷걸이에 걸어 옷장에 정리하는 일련의 작업을 자율적으로 처리했다.
+시뮬레이션 기반 로봇 평가 벤치마크인 로보카사365(RoboCasa365)에서도 전체 작업 성공률 69.2%를 기록했다. 이전 모델의 57.4%, 오픈AI의 GPT-6.2 아스트라(GPT-6.2-Astra)의 59.0%를 앞섰다. 다만 새로운 환경의 복합 작업 부문에서는 GPT-6.2 아스트라보다 낮은 성능을 보였다.
+샤오미 로보틱스 2의 공개는 특정 목적에 최적화된 로봇 제어 기술이 다양한 작업과 환경에 대응할 수 있는 범용 지능으로 발전하고 있음을 보여준다. 특히 피지컬 AI의 산업적 경쟁력이 개별 작업의 성공률을 넘어 새로운 환경에 대한 적응력, 학습 비용, 자율적인 오류 수정, 장시간 연속 작업 능력으로 확대되고 있다는 점에서 의미가 크다.
+한편, 샤오미는 향후 모델을 오픈소스(보기)로 공개하고 API 서비스도 제공할 계획이다. 연구 성과와 실증 영상은 샤오미 로보틱스 2 공식 프로젝트 페이지(보기)에서 확인할 수 있다.
+---
+[TITLE] Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses
+[TITLE_KO] 구글과 하버 프로젝트, 다양한 환경의 AI 에이전트 궤적 기록을 위한 ATIF 2.0으로 통합
+[LINK] https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[PUBLISHED] 2027-01-01 00:00 KST
+[SOURCE] InfoQ
+[TOPIC] 에이전트
+[SCORE] 8
+[REASON] 에이전트 실행 기록 공통 규격 ATIF 2.0 공식 발표
+[FIELD] AI 에이전트
+[BODY]
+Google and the Harbor project have co-authored version 2.0 of the Agent Trajectory Interchange Format (ATIF), an open specification for recording AI agent runs, after Google chose to extend it rather than open-source a format it had built internally. The release, published on December 18, adds append-only event streaming, normalized tool calls, and linked subagent and retry histories, while alignment with OpenTelemetry remains in progress.
+A trajectory is the record of an agent run: prompts, model replies, tool calls, and tool results. Because each agent harness writes that record differently, teams running several harnesses maintain a parser for each one. In the announcement, the authors cite a survey of 30 existing converters that found five different names for cache-write tokens and six for tool errors.
+ATIF v2.0 pipeline; OpenTelemetry data currently requires custom mapping (Source: ATIF)
+The main structural change is how runs are captured. ATIF v1 stored a run as one JSON document of completed turns. In v2.0, a harness appends one JSON line per event while the agent works, so the events already written survive a crash. A deterministic consolidation pass then folds those events into a second file of ordered steps for evaluation, analysis, and training.
+A chat log compared with an ATIF v2.0 session (Source: Google)
+Each tool call now sits in a single Action record with its output, timing, and error status. The harness's original call is preserved, while an optional canonical overlay maps equivalent tools, such as Bash and exec_command, to a common shell_command type. Subagents, retries, rewinds, and forks become sibling trajectories linked by parent IDs, which lets SQL queries avoid recursive joins. Large outputs can be reduced to an inline preview, with the full content stored separately by hash. For evaluation teams, normalized actions mean that a question such as which agent's shell commands fail most often can be answered with one query across harnesses, although a trajectory alone does not show whether the final result was correct. ATIF's interactive explainer walks through the new features.
+Several Google teams had designed and iterated on their own implementation before concluding that ATIF, which originated in Harbor, an agent evaluation framework from the creators of Terminal-Bench, was already the closest thing to a shared format. The two efforts were merged through a public RFC. Pereira Braga, chief architect of observability at Google and a co-author of the proposal, cited past fragmentation when a contributor raised a competing format:
+We don't want to repeat the OpenCensus, OpenMetrics, OpenTracing, OpenTelemetry kerfuffle.
+Convergence is not complete, however. NVIDIA had already defined its own event format, ATOF, for its NeMo Relay observability middleware, and it overlaps with ATIF v2.0's new event stream. During the RFC review, a NeMo Relay maintainer proposed consolidating the two to "reduce overlap across OSS solutions." NVIDIA says it is now working to align NeMo Relay with ATIF v2.0.
+The relationship with OpenTelemetry (OTel) is still being worked out. ATIF's maintainers position OTel as the standard for live telemetry and ATIF as the durable record read afterward. Ben Hylak of Raindrop, an agent monitoring vendor and Google partner, argued that OTel is "a contract on transport, not trajectory shape," since harnesses that all emit OTel spans still represent subagents differently. ATIF's OTel guide says that there is no normative mapping between the two formats yet, and no finalized namespace for storing OTel trace IDs in ATIF records.
+Google is using ATIF v2.0 as the shared trajectory layer in the alpha releases of Agents CLI 2.0 and Agent Command Center.
+Support for v2.0 is still catching up.
+---
+[TITLE] 테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219089
+[PUBLISHED] 2027-01-01 11:55 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 완전 자율 제어 휴머노이드 로봇 3세대 공개
+[FIELD] 신기술
+[BODY]
+테슬라가 원격 조종 없이 축구를 하거나 물체를 운반하는 휴머노이드 로봇 '옵티머스(Optimus)' 3세대 모델을 공개했다. 로봇 스스로 다양한 환경에 적응하고 작업 실패에도 대응할 수 있도록 자율 제어 기술을 강화했다.
+테슬라는 31일(현지시간) 옵티머스 3세대 시연 영상을 공개했다. 영상에는 두 대의 로봇이 야외 잔디 구장에서 달리며 축구공을 몰고 상대의 움직임에 대응하는 모습이 담겼다.
+테슬라는 "영상에서 볼 수 있는 모든 동작은 원격 조종 없이 완전히 자율적으로 수행됐다"라며 "로봇에 탑재된 카메라와 AI 연산 능력만으로 작동한다"라고 밝혔다.
+또 편집한 소개 영상 외에 두 로봇이 약 3분간 축구를 하는 무편집 영상도 별도로 공개했다.
+테슬라 엔지니어는 로봇을 처음에는 통제된 환경에서 훈련한 뒤 야외로 이동해 울퉁불퉁한 지면과 장애물, 진흙 등 변화하는 환경에 적응하도록 학습했다고 설명했다. 축구를 통해 달리기 속도와 민첩성은 물론 상대의 움직임에 대응하는 능력까지 높일 수 있다는 것이다.
+이는 테슬라가 지난해 10월 3분기 실적 발표에서 공개한 로봇 학습 전략과도 관련이 있다.
+아쇼크 엘루스와미 테슬라 AI 책임자는 당시 사람이 작업하는 모습을 관찰하는 것만으로는 충분하지 않다며, 로봇이 직접 작업을 수행하고 경험을 축적하는 대규모 강화학습 체계를 구축하고 있다고 밝혔다. 로봇끼리 경쟁하거나 반복적으로 작업을 수행하며 경험을 쌓는 '셀프 플레이(self-play)' 방식이다.
+이번 영상에는 두 로봇이 함께 소파를 들어 옮기거나 경사진 지형을 이동하는 모습도 담겼다. 전용 훈련 시설인 '옵티머스 아카데미'에서는 선반에 놓인 물건을 집어 용기에 담는 작업을 시연했다.
+특히 물체를 집는 데 실패한 뒤 스스로 자세를 조정해 다시 시도하는 모습을 공개했다. 이는 실제 산업 현장에서 사람의 개입을 최소화하는 데 필요한 기능이다.
+그러나 영상만으로 자율 작동 여부를 독립적으로 확인하기는 어렵다. 테슬라는 2024년 11월 옵티머스의 테니스공 잡기 시연에서 원격 조종을 활용한 바 있다.
+또 이번 영상에서는 작업 처리 속도나 성공률, 장시간 가동 능력 등 실용성을 판단할 수 있는 데이터와 구체적인 출시 일정이 공개되지 않았다.
+앞서 일론 머스크 테슬라 CEO는 지난해 10월 캘리포니아 프리몬트 공장의 양산용 생산라인에서 옵티머스의 초기 생산에 들어갔다고 밝혔다. 주당 2만대 생산 규모에 도달하기까지 최소 1년이 걸릴 것으로 예상했으며, 올해 말부터 외부 기업에 제품을 공급할 수 있을 것으로 전망했다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] River AI releases cutting-edge River-1-Base model developed in 60 days
+[TITLE_KO] 리버 AI, 60일 만에 개발한 최첨단 리버-1-베이스 모델 출시
+[LINK] https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/
+[PUBLISHED] 2027-01-01 09:25 KST
+[SOURCE] SiliconANGLE
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 2.66조 파라미터 오픈소스 대형 언어 모델 출시
+[FIELD] AI 모델
+[BODY]
+River AI releases cutting-edge River-1-Base model developed in 60 days
+River AI Inc. today open-sourced River-1-Base, a large language model with 2.66 trillion parameters.
+Palo Alto, California-based River was founded in April by three former xAI Corp. researchers. It raised $1.1 billion a few months later from a consortium that included Nvidia Corp. and AMD Ventures. In addition to training LLMs, the company offers a cloud service that eases tasks such as fine-tuning models for specific use cases.
+River evaluated River-1-Base’s performance by measuring how it fares against DeepSeek-V4-Pro-Base, one of the most capable open-source LLMs on the market. The company says that its model achieved higher scores across 18 benchmarks. The evaluations spanned fields such as programming, math, chemistry and physics.
+River-1-Base’s performance is particularly notable because River trained it in just 60 days. During that time frame, the model consumed 1.38 million graphics card hours worth about $7.5 million. That’s a small fraction of the hardware capacity used to develop frontier LLMs.
+One factor behind River-1-Base’s cost-efficiency is that River used a relatively small amount of data to train it. According to the company, equipping an LLM with competitive coding reasoning capabilities usually requires more than 30 trillion tokens worth of data. River used about half that amount.
+The four-person team that developed the model built a custom software stack to orchestrate the training workflow. The stack’s MPU, a measure of processing efficiency, reached 57% during training, double what earlier open-source models achieved.
+Like virtually all frontier LLMs, River-1-Base is based on the Transformer model architecture. River extended the architecture with two optimizations invented in the past year.
+Standard Transformer implementations lack a dedicated mechanism for retrieving data. As a result, LLMs have to perform a convoluted series of processing steps to extract the information they need for a task. That workflow slows down processing.
+River-1-Base replaces the Transformer architecture’s default data retrieval approach with so-called Engram conditional memory. The technology, which was introduced in January by the researchers behind DeepSeek, boosts LLMs’ output quality and lowers their hardware footprint. River’s Engram conditional memory module accounts for just under one tenth of its 2.66 trillion parameters.
+River-1-Base also incorporates a technology called exclusive self-attention. It’s a more efficient implementation of the attention mechanism that LLMs use to interpret prompts. Apple Inc., which introduced the technology in a March paper, says that it lowers LLMs’ hardware usage by reducing the amount of data they must process to answer prompts.
+The code for River-1-Base is available on Hugging Face. It’s a so-called base model, which means that companies can fine-tune it using their proprietary training datasets with relative ease.
+Image: Unsplash
+A message from John Furrier, co-founder of SiliconANGLE:
+Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network, where technology leaders connect, share intelligence and create opportunities.
+- 15M+ viewers of theCUBE videos, powering conversations across AI, cloud, cybersecurity and more
+- 11.4k+ theCUBE alumni — Connect with more than 11,400 tech and business leaders shaping the future through a unique trusted-based network
+Are you an AWS customer? Support SiliconANGLE financially by buying your AWS services from our Marketplace portal page and links: https://siliconangle.com/aws-marketplace/
+About SiliconANGLE Media
+Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals.
+---
+[TITLE] GPT-6.3, 재학습 없이 다른 AI '수리'...성능 손실 78% 복구
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219065
+[PUBLISHED] 2026-12-31 15:51 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 모델
+[SCORE] 8
+[REASON] 에이전트가 재학습 없이 타 모델 가중치를 수정해 복구
+[FIELD] AI 에이전트
+[BODY]
+오픈AI의 'GPT-6.3'이 추가 학습 없이 다른 AI 모델의 가중치를 직접 바꿔 특정 행동을 설정하고, 학습 도중 성능이 무너진 모델까지 복구하는 데 성공했다. AI가 다른 AI의 내부를 직접 분석하고 수정해 모델의 학습 과정에 개입할 수 있음을 보여준 연구다.
+저장대학교와 상하이테크대학교, 맥스루프 AI 연구진은 28일 논문 '에이전트가 모델 가중치를 다시 쓸 수 있을 때(When Agents Can Rewrite Model Weights)'를 공개하고 29일 수정본을 발표했다.
+가중치는 AI가 정보를 처리하고 답변을 생성하는 방식을 결정하는 내부 수치다. 일반적으로 AI의 성능이나 행동을 바꾸려면 데이터를 추가로 학습시켜 수많은 가중치를 조금씩 조정하는 과정을 거친다.
+하지만 최근에는 AI가 다른 모델의 가중치를 분석하고 필요한 부분만 직접 수정하는 '가중치 공간 프로그래밍(Weight-Space Programming)' 연구가 등장했다.
+앞서 지난 11월 MIT 연구진은 GPT-6 아스트라를 이용해 알리바바의 소형 AI 모델 '큐원3.5-0.8B'의 전체 가중치 중 0.016%만 변경, 수학 평가 점수를 6배 이상 높였다고 발표했다.
+이번 연구진은 해당 실험을 재검증한 결과, 성능 향상의 상당 부분이 새로운 수학 능력을 습득한 것이 아니라 답변 생성 오류를 해결한 데서 비롯됐다는 사실을 확인했다. 가중치를 수정하지 않고도 답변이 중단된 문제를 추론 모드 없이 다시 풀도록 하자 수정된 모델과 비슷한 정답률을 기록했다.
+이에 가중치 직접 수정 기술이 다른 작업에도 활용될 수 있는지 검증했다. GPT-5.6과 GPT-6, GPT-6.3, 구글의 제미나이 4 카본 하이 등 4종의 AI 에이전트에 8억개 및 40억개 매개변수 규모의 큐원3.5 모델을 제공하고 총 48회의 비교 실험을 진행했다.
+연구진은 사용자가 매번 지시하지 않아도 AI가 특정 행동을 하도록 가중치를 수정하게 했다. 프랑스어로 답하거나 소문자만 사용하기, 답변을 50단어 이내로 제한하기 등 5가지 규칙을 각각 시험한 결과 GPT-6.3은 평균 95.6%의 준수율을 기록했다.
+GPT-5.6(12.6%)과 GPT-6(68.7%), 제미나이 4 카본(59.1%)은 물론 LoRA 미세조정 방식의 최고 성능(80.5%)도 앞섰다. 최근 GPT 모델의 세대가 바뀌면서 가중치를 직접 수정하는 능력이 급격히 향상된 것이다.
+더 중요한 성과는 학습 과정에서 발생한 문제를 해결하는 실험에서 나왔다. AI 모델은 새로운 능력을 습득하는 과정에서 같은 문장을 반복하거나 답변을 제대로 끝내지 못하는 등 오류가 발생할 수 있다. 이때 이전 학습 단계로 되돌아가면 새로 습득한 능력까지 잃을 수 있다.
+GPT-6.3은 문제가 발생한 모델의 가중치를 직접 수정해 정상 모델과의 성능 격차를 평균 78.2% 줄였다. 미리 정해둔 복구 프로그램의 성능 회복률은 23.5%에 그쳤다. 특히 성능이 붕괴한 40억개 매개변수 모델의 정확도를 정상 모델의 정확도(91.3%)에 근접한 90.7%까지 복구했다.
+별도 실험에서는 일부 가중치만 수정해 답변 반복 문제를 해결하면서도 모델이 최근 학습을 통해 새로 맞힐 수 있게 된 문제의 96.6%에 계속 정답을 내놨다. 기존 미세조정 방식의 보존율은 약 40%에 그쳤다.
+모델 내부 구조를 변경해 답변 생성 속도를 약 17% 높이는 데도 성공했다. 하지만 AI의 안전장치를 우회하는 탈옥 공격에 대한 방어 능력을 높이자, 정상적인 요청까지 거부하는 비율이 9.3%에서 28%로 상승했다.
+최근에는 AI가 스스로 하네스를 수정해 성능을 높이는 연구도 잇따르고 있다. 하네스가 AI에 도구와 작업 절차를 제공하는 외부 실행 환경이라면, 이번 연구는 AI 모델 자체를 수정한다는 점에서 차이가 있다.
+연구진은 그동안 학습 데이터와 알고리즘을 변경하는 방식으로 AI 모델의 학습 과정에 개입했다면, 앞으로는 AI 에이전트가 가중치를 직접 수정하는 세 번째 방식도 가능해질 것으로 내다봤다.
+다만 이번 실험은 GPT-6.3이 자신의 가중치가 아닌 다른 소형 모델의 가중치를 수정한 것으로, 재귀적 자기개선(RSI)을 직접 입증한 것은 아니다. 수정 이후 학습을 재개했을 때도 효과가 유지되는지도 후속 검증이 필요하다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] 국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219085
+[PUBLISHED] 2027-01-01 11:15 KST
+[SOURCE] AI타임스
+[TOPIC] 모델, 신기술
+[SCORE] 8
+[REASON] 학습 시간 대폭 줄인 소형 로봇 제어 VLM 공개
+[FIELD] 신기술
+[BODY]
+국내 연구진이 물체를 움직이는 능력뿐 아니라 이전에 관찰한 정보를 기억하고 행동 결과를 토대로 판단하는 능력까지 갖춘 소형 로봇 AI를 개발했다. 90억개의 매개변수로 기존 로봇 전문 AI의 성능을 앞서면서도 로봇 제어 학습에 필요한 GPU 사용 시간을 82분의 1 수준으로 줄였다.
+마음AI와 서울대, KAIST, 스위스 취리히연방공대 공동 연구진은 30일 온라인 아카이브를 통해 90억 매개변수 규모의 로봇 제어용 시각언어모델(VLM) 'WoRV-0'을 공개했다.
+기존 로봇 AI는 물체를 집거나 옮기는 동작에는 능숙하지만, 앞서 수행한 작업이나 현재 보이지 않는 물체의 위치를 기억해야 하는 작업에는 취약하다.
+예를 들어 로봇이 물건을 일정 횟수 옮기려면 단순히 물건을 집는 능력뿐 아니라 앞선 작업의 성공 여부와 남은 횟수를 기억해야 한다. 여러개의 버튼을 직접 눌러보고 각각 어떤 기능을 하는지 알아낸 뒤 이를 활용하는 작업에는 추론 능력도 필요하다.
+연구진은 알리바바의 '큐원 3.5 9B'를 기반으로 시뮬레이션 환경에서 84종의 작업에 대한 2만6000건의 시연 데이터를 만들어 모델을 학습시켰다. 이 가운데 1만6000건은 로봇 기억 능력과 관련된 데이터다. 기존처럼 로봇의 동작만 학습시키는 것이 아니라 무엇을 관찰하고 기억하며, 이를 근거로 어떤 행동을 결정하는지까지 학습시킨 것이 특징이다.
+또 로봇이 여러 동작을 미리 계획하고 중간에 작업 결과를 확인해 행동을 수정하도록 했다. 물건을 집어 올릴 때 제대로 잡았는지 확인한 뒤 다음 동작을 결정하는 식이다.
+그 결과 물체 조작 능력을 평가하는 벤치마크 '리베로 프로(LIBERO-PRO)'에서 71.5%의 성공률을 기록, 기존 로봇 전문 AI인 'PEAR'의 62.1%를 앞섰다.
+특히 로봇 제어를 위한 추가 학습에는 엔비디아 'H200' GPU 기준 401 GPU시간이 소요됐다. GPU 종류와 학습 방식은 다르지만, PEAR가 로봇 학습에 사용한 3만3000 GPU시간(H100 기준)의 약 82분의 1이다.
+작업당 모델 추론 시간도 평균 6.78초로, PEAR가 보고한 추론 시간의 약 84분의 1에 불과했다.
+로봇의 기억 능력을 평가하는 '로보MME(RoboMME)'에서도 93.1%의 작업 성공률을 기록했다. 비슷한 규모의 시연 데이터를 학습한 기존 로봇 AI 'LTM-π'의 87.5%는 물론 오픈AI의 'GPT-6 아스트라'가 기록한 92.1%도 넘어섰다. 그러나 GPT-6 아스트라는 해당 유형의 작업에 대한 별도의 학습 없이 평가에 참여했다.
+이번 연구는 시뮬레이션 환경에서 진행한 것으로, 실제 로봇에 적용하기 위해서는 추가 검증이 필요하다. 추론과 물체 조작을 동시에 수행해야 하는 복잡한 작업의 성능도 개선 과제로 남았다.
+연구진은 모델 가중치와 코드, 학습 데이터를 공식 홈페이지를 통해 공개했다. 이어 "시연 데이터를 통해 모델에 움직이는 방법뿐 아니라 의사결정 방법도 가르칠 수 있다는 것이 이번 연구의 핵심"이라며 "어떤 경험이 로봇이 학습한 내용을 낯선 작업에 적용하는 데 도움이 되는지 검증할 수 있는 길을 열었다"라고 밝혔다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] 순차적 토큰 생성의 한계 넘는다…앤트그룹, 3.27배 빠른 오픈 웨이트 디퓨전 AI 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43515
+[PUBLISHED] 2026-12-31 18:22 KST
+[SOURCE] 인공지능신문
+[TOPIC] 모델
+[SCORE] 8
+[REASON] 추론 속도 3배 높인 124B 디퓨전 기반 VLM 공개
+[FIELD] AI 모델
+[BODY]
+1240억 매개변수 기반 디퓨전·자기회귀 결합, MIT 라이선스로 모델 가중치 공개, 상업적 이용·수정·재배포 지원
+중국 앤트그룹(Ant Group)이 기존 대형언어모델(LLM)의 순차적 토큰 생성 방식과 여러 토큰을 병렬로 생성하는 디퓨전(Diffusion) 방식을 결합해 추론 속도를 대폭 높인 오픈 웨이트(Open Weight) 기반 멀티모달 인공지능(AI) 모델을 선보였다.
+앤트그룹의 AI 연구조직 인클루전AI(inclusionAI)는 30일(현지시간) 디퓨전 기반 시각언어모델(VLM) ‘라다 3.0 에어 프리뷰(LLaDA3.0-Air-Preview)’를 허깅페이스(Hugging Face)를 통해 공개했다.
+신규 모델은 총 1240억 개의 매개변수와 55억 개의 활성 매개변수를 갖춘 전문가 혼합(MoE) 모델 ‘링 3.2 에어(Ling-3.2-Air)’를 기반으로 개발됐다. 시각 인코더 등을 포함한 전체 공개 모델 규모는 약 1250억 매개변수다. 핵심 기술은 블록 디퓨전(Block Diffusion, BD)과 자기회귀(Autoregressive, AR) 방식을 결합한 ‘자기추측 디코딩(Self-Speculative Decoding, Self-Spec)’이다.
+기존 자기회귀 언어모델은 앞서 생성한 토큰을 기반으로 다음 토큰을 하나씩 예측하는 방식으로 작동한다. 이러한 순차적 생성 구조는 복잡한 추론이나 장시간의 에이전트 작업에서 응답 지연과 연산 비용을 증가시키는 요인으로 작용한다.
+반면 라다 3.0 에어 프리뷰는 블록 디퓨전으로 여러 토큰의 초안을 병렬 생성한 뒤 한 번의 자기회귀 연산으로 검증한다. 별도의 초안 생성 모델을 운영할 필요 없이 하나의 모델이 생성과 검증을 모두 수행하는 구조다.
+연구팀은 다음 토큰 예측과 마스킹된 토큰 블록의 복원 과정을 함께 최적화하는 방식으로 모델을 추가 학습했다. 블록 내부에서는 양방향 문맥을 활용하고 블록 간 순차적 인과관계를 유지함으로써 병렬 생성과 자기회귀 방식의 장점을 결합했다.
+추론 속도에서도 상당한 개선 효과를 확인했다. 인클루전AI가 동일한 BF16 모델을 대상으로 16개 벤치마크의 일부 평가 샘플을 비교한 결과, 자기추측 디코딩 방식은 기존 자기회귀 방식 대비 일반 작업의 종단간 처리 속도가 3.27배, 시각언어 작업에서 2.58배 빨랐다. 에이전트 작업에서는 모델 실행 단계당 평균 2.44배의 속도 향상을 기록했다.
+개별 평가에서는 수학 문제 해결 능력을 측정하는 올림피아드벤치(OlympiadBench)에서 3.86배, 미국 수학경시대회 평가인 AIME 2026에서 3.78배, 문서 이해 능력을 측정하는 옴니독벤치 1.5(OmniDocBench 1.5)에서 3.09배의 종단간 처리 속도 향상을 기록했다.
+별도의 수학·코딩 분야 단일 요청 실험에서는 최대 4.05배의 속도 향상도 확인됐다. 모델의 종합적인 성능은 추론, 코딩, 에이전트, 도구 활용, 시각언어 등 19개 벤치마크에서 평가됐다.
+주요 평가 결과는 AIME 2026 93.33점, 올림피아드벤치 87.41점, 고난도 과학 추론 평가인 GPQA 다이아몬드(GPQA Diamond) 86.11점, 라이브코드벤치 v6(LiveCodeBench v6) 79.52점, 터미널벤치 2.1(Terminal-Bench 2.1) 73.03점, 옴니독벤치 1.5 90.82점 등이다.
+장문맥 처리 능력도 갖췄다. 기본적으로 26만2144개 토큰의 문맥을 지원하며, 문맥 확장 기술인 얀(YaRN)을 적용하면 최대 104만8576개 토큰까지 확장할 수 있다. 다만 100만 토큰에 근접하는 멀티모달 입력 환경에서의 정확도는 아직 검증되지 않았다.
+특히 주목할 부분은 모델 가중치를 MIT 라이선스로 공개했다는 점이다. 연구기관과 기업, 개발자는 모델을 다운로드해 자체 인프라에서 운영할 수 있으며, 라이선스 조건에 따라 상업적 이용과 수정, 재배포도 가능하다.
+전체 학습 데이터와 학습 코드의 공개 여부는 확인되지 않아 엄밀하게는 완전한 오픈소스 AI가 아닌 오픈 웨이트 모델로 분류된다. 기업과 연구기관이 공개된 가중치를 활용해 자체 데이터와 전문 분야에 특화된 AI 모델을 개발할 수 있다는 점에서 산업적 활용 가치가 높다.
+인클루전AI는 고성능 추론 프레임워크 SGLang을 활용한 배포 환경도 제공한다. 전체 모델 다운로드 용량은 약 233GiB이며, 공개된 기본 실행 구성은 GPU 4장을 사용한다.
+추론 속도 개선 효과는 작업 유형과 하드웨어, 서비스 운영 환경에 따라 달라질 수 있다. 기본 배포 구성은 단일 동시 요청을 기준으로 하며, 다중 이용자 환경에서의 처리량이나 외부 도구 실행 시간을 포함한 전체 에이전트 작업의 완료 시간이 동일한 비율로 개선된다는 의미는 아니다.
+이번 모델 공개는 생성형 AI의 기술 경쟁이 매개변수 규모와 추론 성능을 넘어 토큰 생성 구조 자체의 혁신으로 확대되고 있음을 보여준다. 아울러, 기존 자기회귀 언어모델의 구조적 한계를 극복하려는 기술 개발이 활발해지고 있다.
+특히 디퓨전과 자기회귀 방식을 결합한 하이브리드 아키텍처는 응답 속도 개선뿐 아니라 AI 추론 인프라의 운영 효율성과 경제성을 높일 수 있다는 점에서 차세대 AI 모델 개발의 중요한 기술적 대안으로 주목된다.
+한편, 라다 3.0 에어 프리뷰의 모델 가중치와 기술 설명, 벤치마크 평가 결과, 라이선스 및 실행 방법은 허깅페이스(다운)에서 확인할 수 있다.
+---
+[TITLE] 앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219082
+[PUBLISHED] 2027-01-01 11:46 KST
+[SOURCE] AI타임스
+[TOPIC] 일반
+[SCORE] 8
+[REASON] 클로드 데스크톱 앱의 비공개 대화 제목 외부 유출 확인
+[FIELD] 보안
+[BODY]
+앤트로픽이 '클로드' 데스크톱 앱에서 사용자의 비공개 대화 제목과 기기 정보 등을 외부 업체에 전송한 사실이 드러났다. 최근 중단한 비공개 기기 정보 수집 기능과는 별개로, 개인 건강 상담처럼 민감한 정보까지 전달됐으며 기업 고객도 추적 대상에서 제외되지 않은 것으로 조사됐다.
+AI 연구원 데이비드 벨라미는 31일(현지시간) 깃허브를 통해 맥OS용 클로드 데스크톱 앱이 사기 및 부정 이용 방지 서비스 업체 시프트(Sift)에 사용자 정보를 전송한 기록을 공개했다.
+지난해 9월11일의 전송 기록에는 건강 관련 질문을 담은 대화 제목과 해당 대화의 웹 주소, 사용자 계정 ID, 기기 정보 등이 포함됐다.
+벨라미는 수백 건의 백그라운드 요청을 발견했다며 "시프트는 개인 건강 관련 질문과 기타 민감한 주제를 담은 내 비공개 대화 제목을 평문으로 전달받았다"고 밝혔다.
+다만 그가 공개한 데이터 전송 기록은 1건으로, 실제 대화 제목이 전송된 횟수는 확인되지 않았다.
+대화 본문이 직접 전송된 증거는 없다. 그러나 클로드가 대화 내용을 요약해 자동으로 제목을 생성한다는 점에서, 제목만으로도 사용자의 상담 주제나 업무 내용을 파악할 수 있다.
+톰스하드웨어에 따르면 추가 조사에서 맥OS뿐 아니라 윈도우용 클로드 데스크톱 앱에도 같은 추적 기능이 적용된 것으로 나타났다. 특히 기업 고객에 대한 추적 예외는 없었지만, 앤트로픽 직원 계정에는 예외가 적용된 것으로 조사됐다.
+또 외부 업체인 시프트로 전송되는 요청이 앤트로픽의 자체 도메인을 이용하는 것처럼 보이도록 구성돼 있었다.
+앤트로픽은 시프트를 부정 이용 방지를 위한 공식 하위 처리업체 목록에 등록했다. 그러나 어떤 사용자 정보를 전달하는지는 구체적으로 공개하지 않았다.
+최근 클로드 앱에서는 대화 제목과 이메일 주소 등 일부 정보가 시프트로 전송되지 않도록 변경한 정황도 발견됐다. 정확한 변경 시점이나 모든 사용자의 대화 제목 전송이 중단됐는지는 확인되지 않았다.
+앞서 앤트로픽은 지난해 12월 계정 부정 이용을 막기 위해 '엄버 핀치(Umber Finch)'라는 비공개 기기 정보 수집 기능을 시험했다가 이를 중단하고 수집한 데이터를 삭제하기로 했다.
+당시 시험에서는 기업 고객이 제외됐으며, 앤트로픽은 대화나 문서, 사용자 입력 내용을 읽지 않았다고 설명했다.
+보안을 강조해 온 앤트로픽이 부정 이용 방지를 위해 사용자 정보를 수집하는 과정에서 개인정보 보호 문제가 잇달아 드러난 것이다.
+이번 시프트 데이터 전송과 관련해 앤트로픽과 시프트는 아직 별도의 입장을 내놓지 않았다. 영향을 받은 사용자 규모와 수집한 정보의 보관 및 활용 방식도 확인되지 않았다.
+박찬 기자 cpark@aitimes.com
+---
+[TITLE] 앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219084
+[PUBLISHED] 2027-01-01 09:53 KST
+[SOURCE] AI타임스
+[TOPIC] 에이전트, 개발, 모델
+[SCORE] 8
+[REASON] 코딩 에이전트 앱 버그로 미동의 소스코드 무단 수집
+[FIELD] 보안
+[BODY]
+앤트로픽에 이어 오픈AI도 사용자 동의 없이 PC에 저장된 데이터를 수집한 것으로 드러났다. AI 모델 학습과 데이터 수집 기능을 모두 꺼도 사용자 PC의 소스코드가 서버로 전송되는 버그가 6개월 넘게 지속됐으며, 오픈AI는 해당 기능을 중단하고 수집한 데이터를 삭제하기로 했다.
+티보 소티오 오픈AI 제품 총괄은 31일(현지시간) X를 통해 지난해 6월부터 코딩 에이전트 '코덱스'의 데스크톱 앱에서 데이터 수집을 차단해도 PC에 저장된 코드 변경 내용이 서버로 전송되는 버그가 발생했다고 밝혔다.
+코드 변경 내용을 처리하는 기능이 다른 데이터 수집 기능과 별도로 작동하면서 사용자의 설정을 확인하는 절차가 누락됐다는 설명이다.
+앞서 보안 연구원 클라크 홀턴은 이날 블로그를 통해 맥OS용 데스크톱 앱에서 AI 학습과 데이터 수집 기능을 모두 끈 상태로 실험한 결과를 공개했다.
+코덱스에 파일을 읽거나 수정하라는 지시 없이 "안녕(hi)"이라는 메시지만 입력했는데도 PC에 저장된 코드 변경 내용과 신규 파일이 오픈AI 서버로 전송됐다. 가상의 인증 정보를 담은 파일도 포함됐다.
+대화 한차례당 최대 1MB의 데이터를 전송할 수 있는 것으로 나타났다. 코덱스가 작성한 코드뿐 아니라 사용자가 다른 프로그램에서 직접 수정하거나 생성한 파일도 수집 대상에 포함됐다.
+또 다른 개발자도 리눅스 환경에서 같은 문제를 확인하고 이날 오픈AI의 깃허브에 공개했다. 이미 지난해 11월 독립 보안 연구에서도 코덱스의 코드 수집 기능에 대한 문제가 제기된 것으로 나타났다.
+연구원에 따르면 무료·플러스·프로 등 개인 이용자는 물론 일부 팀 계정도 영향을 받을 수 있다. 데이터 보존 금지 설정을 적용한 기업 계정 등은 수집 대상에서 제외됐다.
+소티오 총괄은 전송된 데이터가 서버에 저장됐지만 AI 모델 학습 등에 사용되지는 않았다고 설명했다. 또 해당 기능을 중단하고 서버에서도 데이터를 폐기하도록 조치했다고 밝혔다.
+그는 추가 답변을 통해 이날 오전에야 문제를 인지했으며, 잘못 수집된 데이터는 이날 중 모두 삭제할 예정이라고 밝혔다. 그러나 관련 기록도 함께 삭제하기 때문에 이용자에게 어떤 정보가 수집됐는지는 알려줄 수 없다고 설명했다. 영향을 받은 이용자 수와 전체 데이터 수집량도 공개하지 않았다.
+First, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.
+Now, about the Git diffs. I just…
+— Tibo (@thsottiaux) December 31, 2026
+앞서 앤트로픽도 '클로드' 데스크톱 앱에 사용자 기기 정보를 수집하는 비공개 기능을 탑재했다가 지난달 말 이를 중단하고 수집한 데이터를 삭제하기로 했다.
+앤트로픽은 계정 부정 이용을 막기 위해 비공개 정보 수집 기능을 도입했지만, 오픈AI는 기존 정보 수집 기능이 사용자의 수집 거부 설정을 무시한 것은 버그 때문이라고 설명했다.
+AI 에이전트가 사용자의 PC에서 직접 작업하는 도구로 발전하면서, 이용자가 접근을 허용하지 않은 정보까지 AI 개발사에 전송될 수 있다는 문제가 잇달아 드러난 것이다.
+소티오 총괄은 "다른 누락 사항이 없는지 점검하고 데이터 수집 기능을 켰을 때 어떤 정보가 수집되는지 목록을 공개할 것"이라며 "에이전트의 정상적인 작동에 반드시 필요한 정보를 제외한 모든 데이터 수집을 사용자가 차단할 수 있도록 하는 것이 목표"라고 말했다.
+임대준 기자 ydj@aitimes.com
+---
+[TITLE] Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices
+[TITLE_KO] 구글, 지원 대상 안드로이드 12 이상 기기에 양자내성 TLS 보호 기능 배포
+[LINK] https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html
+[PUBLISHED] 2026-12-31 17:34 KST
+[SOURCE] The Hacker News
+[TOPIC] 신기술
+[SCORE] 8
+[REASON] 구글 안드로이드 12 이상 기기에 양자내성 TLS 표준 적용
+[FIELD] 신기술
+---
+[TITLE] Chicane: Open-source deception proxy for AI attackers
+[TITLE_KO] 시케인: AI 공격자를 기만하는 오픈소스 디셉션 프록시
+[LINK] https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/
+[PUBLISHED] 2026-12-31 15:00 KST
+[SOURCE] Help Net Security
+[TOPIC] 에이전트, 개발, 보안
+[SCORE] 7
+[REASON] AI 공격 에이전트를 속이는 오픈소스 기만 프록시 공개
+[FIELD] AI 에이전트
+---
+[TITLE] 미국, 새해부터 AI 규제 본격화...뉴욕 등 6개 주 법률 시행
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219088
+[PUBLISHED] 2027-01-01 10:41 KST
+[SOURCE] AI타임스
+[TOPIC] 규제
+[SCORE] 7
+[REASON] 미국 6개 주 AI 규제 및 학습데이터 공개법 공식 시행
+[FIELD] 기타
+---
+[TITLE] Virginia declares state of emergency over escalating AI cyberattacks
+[TITLE_KO] 버지니아주, 급증하는 AI 사이버 공격에 비상사태 선포
+[LINK] https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
+[PUBLISHED] 2027-01-01 05:56 KST
+[SOURCE] BleepingComputer
+[TOPIC] 일반
+[SCORE] 7
+[REASON] AI 기반 공공망 사이버 공격 확산에 미 주정부 비상사태 선포
+[FIELD] 보안
+---
+[TITLE] Third VMware vCenter Flaw Flagged as Exploited in Two Months
+[TITLE_KO] 두 달 만에 세 번째 악용 플래그 지정된 VM웨어 vCenter 취약점
+[LINK] https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/
+[PUBLISHED] 2026-12-31 19:30 KST
+[SOURCE] SecurityWeek
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 가상화 관리 서버 원격 명령 실행 취약점 실제 악용
+[FIELD] 보안
+---
+[TITLE] 트렐릭스 보안관제 장비 치명적 취약점 3건 실제 악용…인증 없이 장비 통제권 탈취
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210641
+[PUBLISHED] 2027-01-01 09:25 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 보안관제 장비 인증 우회 취약점 실제 악용 확인
+[FIELD] 보안
+---
+[TITLE] ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
+[TITLE_KO] 제로티어, 제로데이 의심 침해 사고 공개하며 사용자에게 네트워크 재구축 촉구
+[LINK] https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+[PUBLISHED] 2027-01-01 00:17 KST
+[SOURCE] The Hacker News
+[TOPIC] 개발, 보안
+[SCORE] 7
+[REASON] 제로데이 취약점 악용으로 네트워크 관리망 침해
+[FIELD] 보안
+---
+[TITLE] GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
+[TITLE_KO] 깃허브, 액션 장애 유발한 CI/CD 워크플로우 침해 가능 결함 긴급 수정
+[LINK] https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+[PUBLISHED] 2026-12-31 20:54 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] CI/CD 워크플로우 위협하는 깃허브 액션 긴급 결함 조치
+[FIELD] 보안
+---
+[TITLE] New Vim flaw allows Linux, macOS command execution when opening files
+[TITLE_KO] 신종 Vim 결함으로 파일 열 때 리눅스·맥OS 임의 명령 실행 가능
+[LINK] https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
+[PUBLISHED] 2026-12-31 17:15 KST
+[SOURCE] BleepingComputer
+[TOPIC] 보안
+[SCORE] 7
+[REASON] Vim 에디터에서 파일 열람 시 임의 명령 실행 취약점 발견
+[FIELD] 보안
+---
+[TITLE] 세계 곳곳서 연말 연쇄 해킹...프랑스 총리 "AI로 사이버 공격 산업화"
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219076
+[PUBLISHED] 2026-12-31 16:28 KST
+[SOURCE] AI타임스
+[TOPIC] 보안, 규제
+[SCORE] 7
+[REASON] AI 기반 자동화 공격으로 다국적 공공 및 금융망 연쇄 피해
+[FIELD] 보안
+---
+[TITLE] 미 NIST, 양자내성암호 전환 일정 앞당겨…P-256·Ed25519는 2028년부터 신규 사용 불허
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210654
+[PUBLISHED] 2027-01-01 13:15 KST
+[SOURCE] 데일리시큐
+[TOPIC] 신기술
+[SCORE] 7
+[REASON] 미 정부 PQC 암호 전환 시한 조기 확정
+[FIELD] 신기술
+---
+[TITLE] Anthropic confirms failed cyberattacks amid Google AI breach
+[TITLE_KO] 앤트로픽, 구글 AI 침해 사고 속 사이버 공격 실패 확인
+[LINK] https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+[PUBLISHED] 2027-01-01 01:14 KST
+[SOURCE] BleepingComputer
+[TOPIC] 개발, 모델, 보안
+[SCORE] 7
+[REASON] 구글 침해와 유사한 사이버 공격 시도 공식 차단 발표
+[FIELD] 보안
+---
+[TITLE] 제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'
+[LINK] https://zdnet.co.kr/view/?no=20270101111743
+[PUBLISHED] 2027-01-01 14:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 개발, 모델, 보안, 산업, 규제
+[SCORE] 7
+[REASON] 프론티어 AI 모델 코드 탈취 파장 분석
+[FIELD] 보안
+---
+[TITLE] CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
+[TITLE_KO] CISA, 트렐릭스 HX·VM웨어 vCenter·페이퍼컷 취약점 8종 실제 악용 KEV 등록
+[LINK] https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+[PUBLISHED] 2026-12-31 17:48 KST
+[SOURCE] The Hacker News
+[TOPIC] 보안
+[SCORE] 7
+[REASON] 미 CISA, 트렐릭스·vCenter 등 8개 취약점 실제 악용 경고
+[FIELD] 보안
+---
+[TITLE] GNU 패키지에 LLM이 생성한 코드를 당분간 넣지 말아 주세요
+[LINK] https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[PUBLISHED] 2027-01-01 09:04 KST
+[SOURCE] GeekNews
+[TOPIC] 개발, 규제
+[SCORE] 6
+[REASON] 저작권 문제로 GNU 공식 패키지에 LLM 코드 반입 잠정 금지
+[FIELD] 기타
+---
+[TITLE] AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43518
+[PUBLISHED] 2027-01-01 10:50 KST
+[SOURCE] 인공지능신문
+[TOPIC] 에이전트, 보안, 규제
+[SCORE] 6
+[REASON] 하이브리드 환경 에이전트 통합 구축 아키텍처
+[FIELD] AI 에이전트
+---
+[TITLE] 인공지능이 핵융합 에너지의 난제 풀었다…MIT, 초전도체 임계전류밀도 최대 15배 높이는 설계법 개발
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43523
+[PUBLISHED] 2027-01-01 13:00 KST
+[SOURCE] 인공지능신문
+[TOPIC] 일반
+[SCORE] 6
+[REASON] 강화학습으로 핵융합 초전도체 전류밀도 15배 향상
+[FIELD] 신기술
+---
+[TITLE] 정상적인 윈도우 기능 악용해 업무 서버 장악…KISA, DLL 기반 해킹 공격 대응 방안 공개
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210644
+[PUBLISHED] 2027-01-01 09:48 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안
+[SCORE] 6
+[REASON] 윈도우 DLL 로딩 구조 악용 공격 분석 및 대응책
+[FIELD] 보안
+---
+[TITLE] AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수
+[LINK] https://zdnet.co.kr/view/?no=20270101080344
+[PUBLISHED] 2027-01-01 10:00 KST
+[SOURCE] ZDNet Korea
+[TOPIC] 에이전트, 모델, 보안, 규제
+[SCORE] 6
+[REASON] 금융 AI 에이전트 판단 근거 및 로그 공통 표준화
+[FIELD] AI 에이전트
+---
+[TITLE] [2027 사이버보안 정책 총정리] 기업 CEO 책임 강화…정보보호 공시 확대부터 AI 국가방어체계까지
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210650
+[PUBLISHED] 2027-01-01 12:07 KST
+[SOURCE] 데일리시큐
+[TOPIC] 보안, 규제
+[SCORE] 6
+[REASON] 사이버보안 공시 확대 등 정부 정책 종합
+[FIELD] 보안
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43524
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004659
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=40120&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004657
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20270101000080
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210653
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210652
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101130204
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40118&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210651
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101125320
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101124127
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43522
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43521
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101095321
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101110329
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101110435
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210649
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210648
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43520
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210647
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101082049
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219090
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210646
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004653
+[STATUS] SKIP (중복)
+---
+[LINK] https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682875
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101103638
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43517
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=40114&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004650
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004649
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=40111&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682855
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101084300
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=40110&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000045
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=40109&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210643
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=40108&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101094029
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20270101000037
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://news.hada.io/topic?id=40106&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40105&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210642
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20270101000036
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000035
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20270101000033
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210640
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004643
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261231193136
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219053
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210639
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101090733
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40103&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=218781
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101082226
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101083222
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101082515
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004130
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219081
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219079
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004637
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.infoworld.com/article/4265860/apache-software-foundation-data-breach-exposed-backups-and-credentials-2.html
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219080
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://siliconangle.com/2026/12/31/is-anthropomorphism-skewing-our-understanding-of-ai-risks/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004366
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004025
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004630
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004048
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158839
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004597
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003889
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.etnews.com/20261231000177
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210638
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004634
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerworld.com/article/4261371/android-security-tips-2026.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158835
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682939
+[STATUS] SKIP (제외)
+---
+[LINK] https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43513
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210636
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43512
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219077
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.computerweekly.com/news/366656125/Artificial-intelligence-prominent-in-2027-New-Year-Honours
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43511
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004593
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210635
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210634
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682945
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210633
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682982
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682950
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219067
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158825
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219068
+[STATUS] SKIP (지난 보도)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158824
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682925
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158828
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682947
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.computerweekly.com/news/366656167/National-Crime-Agency-officers-scoop-2027-New-Year-Honours
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219064
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerweekly.com/news/366655758/Top-10-police-technology-stories-of-2026
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219024
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219041
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://zdnet.co.kr/view/?no=20261231121549
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.computerworld.com/article/4265030/top-google-workspace-features-from-2026.html
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219078
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261231000140
+[STATUS] SKIP (제외)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101101404
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003862
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004655
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158843
+[STATUS] SKIP (중복)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101111258
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158842
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.techm.kr/news/articleView.html?idxno=158841
+[STATUS] SKIP (중복)
+---
+[LINK] https://news.hada.io/topic?id=40117&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40116&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43519
+[STATUS] SKIP (제외)
+---
+[LINK] https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://latent.space/p/ainews-grok-5/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.aitimes.kr/news/articleView.html?idxno=43516
+[STATUS] SKIP (제외)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004651
+[STATUS] SKIP (중복)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004505
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682905
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20270101000040
+[STATUS] SKIP (제외)
+---
+[LINK] https://news.hada.io/topic?id=40104&utm_source=geeknews&utm_medium=rss&utm_campaign=news
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000020
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000019
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000018
+[STATUS] SKIP (제외)
+---
+[LINK] https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.etnews.com/20270101000014
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20270101000013
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261231000183
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.etnews.com/20261231000142
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/
+[STATUS] SKIP (중복)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682985
+[STATUS] SKIP (순위 밖)
+---
+[LINK] https://www.etnews.com/20261231000125
+[STATUS] SKIP (기준 미달)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=682962
+[STATUS] SKIP (제외)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210645
+[STATUS] SKIP (사전 제외: 홍보)
+---
+[LINK] https://www.dailysecu.com/news/articleView.html?idxno=210632
+[STATUS] SKIP (사전 제외: 행사)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101110407
+[STATUS] SKIP (사전 제외: 인사)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004033
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004054
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://www.bloter.net/news/articleView.html?idxno=683009
+[STATUS] SKIP (사전 제외: 주가)
+---
+[LINK] https://zdnet.co.kr/view/?no=20270101103823
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219091
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219040
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004625
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004636
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004270
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000004096
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://it.chosun.com/news/articleView.html?idxno=3000000003651
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219075
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219052
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
+[LINK] https://www.aitimes.com/news/articleView.html?idxno=219066
+[STATUS] SKIP (사전 제외: 매체 상한)
+---
